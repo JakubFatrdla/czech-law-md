@@ -5,7 +5,7 @@ tags:
 
 # Rejstřík předpisů
 
-Celkem 27,118 předpisů, z toho 10,372 zrušených — ty jsou označené ~~přeškrtnutím~~ a datem. **Nepracuj s nimi jako s platným právem.**
+Celkem 27,130 předpisů, z toho 10,372 zrušených — ty jsou označené ~~přeškrtnutím~~ a datem. **Nepracuj s nimi jako s platným právem.**
 
 Generuje `tools/rejstrik.py`, needituj ručně.
 
@@ -227,7 +227,15 @@ Nejnovější změny jsou v [[CHANGELOG]].
 - ~~[[212-2026|212/2026 Sb.]]~~ Nařízení vlády o mimořádném pracovním vízu pro státní příslušníky některých států pracující v zemědělství, potravinářství nebo lesnictví  — *zrušeno 2029-01-01*
 - [[213-2026|213/2026 Sb.]] Sdělení Ministerstva zahraničních věcí o sjednání Rámcové smlouvy mezi Českou republikou a Slovenskou republikou o přeshraniční spolupráci v oblasti zdravotnické záchranné služby
 - [[214-2026|214/2026 Sb.]] Vyhláška, kterou se mění vyhláška č. 122/2015 Sb., o způsobu vnějšího označení, služebních stejnokrojích a zvláštním barevném provedení a označení služebních vozidel, plavidel a letadel Policie České republiky a o prokazování příslušnosti k Policii České republiky (o policejním označení), ve znění pozdějších předpisů
+- [[215-2026|215/2026 Sb.]] Zákon, kterým se mění zákon č. 283/2021 Sb., stavební zákon, ve znění pozdějších předpisů, a další související zákony
 - [[216-2026|216/2026 Sb.]] Nařízení vlády, kterým se mění některá nařízení vlády související s opatřeními přijatými v souvislosti s ozbrojeným konfliktem na území Ukrajiny vyvolaným invazí vojsk Ruské federace
+- [[217-2026|217/2026 Sb.]] Zákon, kterým se mění zákon č. 257/2016 Sb., o spotřebitelském úvěru, ve znění pozdějších předpisů, a další související zákony
+- [[218-2026|218/2026 Sb.]] Zákon o opatřeních ke snížení nákladů na zavádění sítí elektronických komunikací s velmi vysokou kapacitou
+- [[219-2026|219/2026 Sb.]] Zákon, kterým se mění některé zákony v souvislosti s přijetím zákona o opatřeních ke snížení nákladů na zavádění sítí elektronických komunikací s velmi vysokou kapacitou
+- [[220-2026|220/2026 Sb.]] Zákon o ekodesignu výrobků a o výkonu státní správy v oblasti ekodesignu výrobků a o změně souvisejících zákonů (zákon o ekodesignu výrobků)
+- [[221-2026|221/2026 Sb.]] Zákon, kterým se mění zákon č. 13/1997 Sb., o pozemních komunikacích, ve znění pozdějších předpisů
+- [[222-2026|222/2026 Sb.]] Zákon, kterým se mění zákon č. 361/2000 Sb., o provozu na pozemních komunikacích a o změnách některých zákonů (zákon o silničním provozu), ve znění pozdějších předpisů, a další související zákony
+- [[223-2026|223/2026 Sb.]] Zákon, kterým se mění některé zákony na úseku vnitřní správy
 
 ## 2025
 
@@ -27398,6 +27406,7 @@ ke službě v bezpečnostních sborech
 - [[318-1920|318/1920 Sb.]] Zákon o o čestném daru prvnímu presidentu Československé republiky.
 - [[329-1920|329/1920 Sb.]] Zákon o převzetí a náhradě za zabraný majetek pozemkový (zákon náhradový).
 - [[378-1920|378/1920 Sb.]] Nařízení vlády republiky Československé, jímž se prozatím uvádí v platnost obchodní a celní úmluva se Švýcarskem.
+- [[379-1920|379/1920 Sb.]] Nařízení vlády republiky Československé, jímž se prozatím uvádí v platnost obchodní a celní úmluva s královstvím Srbů, Chorvatů a Slovinců.
 - [[445-1920|445/1920 Sb.]] Zákon, kterým se mění lhůta, stanovená v § 18 zákona ze dne 6. února 1920, čís. 114 Sb. z. a n., o sloučení sousedních obcí a osad s Prahou.
 - [[450-1920|450/1920 Sb.]] Opatření Stálého výboru Národního shromáždění republiky Československé podle § 54 ú tavní listiny o inkorporaci Vitorazska a Valčicka.
 - [[492-1920|492/1920 Sb.]] Vyhláška ministra vnitra v dohodě s ministrem věcí zahraničních o počátku účinnosti ústavního zákona ze dne 9. dubna 1920, č. 236 Sb. z. a n., o státním občanství a právu domovském.
@@ -27418,13 +27427,16 @@ ke službě v bezpečnostních sborech
 - [[215-1919|215/1919 Sb.]] Zákon o zabrání velkého majetku pozemkového.
 - ~~[[231-1919|231/1919 Sb.]]~~ Nařízení vlády o pojmenování bohoslovecké fakulty v Olomouci. — *zrušeno 1950-07-26*
 - ~~[[366-1919|366/1919 Sb.]]~~ Zákon o zmocnění pro vyhlášení amnestie v oboru poplatkovém. — *zrušeno 2024-01-01*
+- [[375-1919|375/1919 Sb.]] Zákon, kterým se zřizuje československá státní universita v Bratislavě.
 - [[387-1919|387/1919 Sb.]] Zákon, jímž se doplňují některá ustanovení zákona ze dne 16. dubna 1919, čís. 215 Sb. zák. a nař., o zabrání velkého majetku pozemkového.
 - [[407-1919|407/1919 Sb.]] Nařízení vlády o změně názvu Akademie umění v Praze.
 - [[423-1919|423/1919 Sb.]] Zákon, jímž opravuje se § 7 zákona ze dne 16. dubna 1919, č. 214 Sb. z. a n., o sloučení sousedních obcí s Olomoucem.
+- [[441-1919|441/1919 Sb.]] Zákon, kterým se zřizuje samostatná katolická fakulta bohoslovecká v Bratislavě.
 - [[460-1919|460/1919 Sb.]] Zákon, kterýmž se zřizuje samostatná československá státní „Vysoká škola zemědělská v Brně“.
 - ~~[[461-1919|461/1919 Sb.]]~~ Zákon, kterýmž zřizuje se československá státní „Vysoká škola obchodní v Praze“. — *zrušeno 2024-01-01*
 - [[462-1919|462/1919 Sb.]] Zákon o propůjčování míst legionářům.
 - ~~[[583-1919|583/1919 Sb.]]~~ Nařízení vlády, kterým se zřizuje odbor architektury na české vysoké škole technické v Brně. — *zrušeno 2024-01-01*
+- [[595-1919|595/1919 Sb.]] Nařízení vlády republiky Československé o pojmenování československé státní university v Bratislavě.
 - [[621-1919|621/1919 Sb.]] Zákon, kterým se mění zákon ze dne 2. listopadu 1918, čís. 8 Sb. z. a n., jímž se zrušuje zabavení jmění pro činy velezrádné.
 - ~~[[648-1919|648/1919 Sb.]]~~ Zákon, jímž zřizuje se v Praze státní konservatoř hudby. — *zrušeno 2024-01-01*
 - [[656-1919|656/1919 Sb.]] Vyhláška, že se opravuje tisková chyba v zákoně ze dne 18. listopadu 1919, č. 621 Sb. z. a n., kterým se mění zákon ze dne 2. listopadu 1918, č. 8 Sb. z. a n., jímž se zrušuje zabavení jmění pro činy velezrádné.

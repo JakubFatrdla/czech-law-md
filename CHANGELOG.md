@@ -3,6 +3,32 @@
 Co se kdy změnilo ve sbírce. Zapisuje `tools/changelog.py` po každé aktualizaci;
 strojový tvar téhož je v `.zmeny/posledni.json`.
 
+## 2026-11-23
+
+12 nových, 4 změněných.
+
+- **[[378-1920|378/1920 Sb.]]** Nařízení vlády republiky Československé, jímž se prozatím uvádí v platnost obchodní a celní úmluva se Švýcarskem. — znění k 0000-00-00
+- **[[130-2002|130/2002 Sb.]]** Zákon o podpoře výzkumu a vývoje z veřejných prostředků a o změně některých souvisejících zákonů (zákon o podpoře výzkumu a vývoje) — znění k 2026-11-01 (novelizuje: 342/2005 Sb., 413/2005 Sb., 227/2006 Sb., 81/2006 Sb., 171/2007 Sb., 124/2008 Sb.)
+- **[[393-2020|393/2020 Sb.]]** Vyhláška o digitální technické mapě kraje — znění k 2026-11-18 (novelizuje: 186/2023 Sb., 140/2024 Sb., 193/2026 Sb.)
+- **[[193-2026|193/2026 Sb.]]** Vyhláška, kterou se mění vyhláška č. 393/2020 Sb., o digitální technické mapě kraje, ve znění pozdějších předpisů — znění k 2026-11-18
+
+<details><summary>Nově přidáno (12)</summary>
+
+- [[375-1919|375/1919 Sb.]] Zákon, kterým se zřizuje československá státní universita v Bratislavě.
+- [[441-1919|441/1919 Sb.]] Zákon, kterým se zřizuje samostatná katolická fakulta bohoslovecká v Bratislavě.
+- [[595-1919|595/1919 Sb.]] Nařízení vlády republiky Československé o pojmenování československé státní university v Bratislavě.
+- [[379-1920|379/1920 Sb.]] Nařízení vlády republiky Československé, jímž se prozatím uvádí v platnost obchodní a celní úmluva s královstvím Srbů, Chorvatů a Slovinců.
+- [[215-2026|215/2026 Sb.]] Zákon, kterým se mění zákon č. 283/2021 Sb., stavební zákon, ve znění pozdějších předpisů, a další související zákony
+- [[217-2026|217/2026 Sb.]] Zákon, kterým se mění zákon č. 257/2016 Sb., o spotřebitelském úvěru, ve znění pozdějších předpisů, a další související zákony
+- [[218-2026|218/2026 Sb.]] Zákon o opatřeních ke snížení nákladů na zavádění sítí elektronických komunikací s velmi vysokou kapacitou
+- [[219-2026|219/2026 Sb.]] Zákon, kterým se mění některé zákony v souvislosti s přijetím zákona o opatřeních ke snížení nákladů na zavádění sítí elektronických komunikací s velmi vysokou kapacitou
+- [[220-2026|220/2026 Sb.]] Zákon o ekodesignu výrobků a o výkonu státní správy v oblasti ekodesignu výrobků a o změně souvisejících zákonů (zákon o ekodesignu výrobků)
+- [[221-2026|221/2026 Sb.]] Zákon, kterým se mění zákon č. 13/1997 Sb., o pozemních komunikacích, ve znění pozdějších předpisů
+- [[222-2026|222/2026 Sb.]] Zákon, kterým se mění zákon č. 361/2000 Sb., o provozu na pozemních komunikacích a o změnách některých zákonů (zákon o silničním provozu), ve znění pozdějších předpisů, a další související zákony
+- [[223-2026|223/2026 Sb.]] Zákon, kterým se mění některé zákony na úseku vnitřní správy
+
+</details>
+
 ## 2026-11-16
 
 1 nových, 94 změněných.
