@@ -5,7 +5,7 @@ tags:
 
 # Rejstřík předpisů
 
-Celkem 27,130 předpisů, z toho 10,372 zrušených — ty jsou označené ~~přeškrtnutím~~ a datem. **Nepracuj s nimi jako s platným právem.**
+Celkem 27,141 předpisů, z toho 10,372 zrušených — ty jsou označené ~~přeškrtnutím~~ a datem. **Nepracuj s nimi jako s platným právem.**
 
 Generuje `tools/rejstrik.py`, needituj ručně.
 
@@ -236,6 +236,17 @@ Nejnovější změny jsou v [[CHANGELOG]].
 - [[221-2026|221/2026 Sb.]] Zákon, kterým se mění zákon č. 13/1997 Sb., o pozemních komunikacích, ve znění pozdějších předpisů
 - [[222-2026|222/2026 Sb.]] Zákon, kterým se mění zákon č. 361/2000 Sb., o provozu na pozemních komunikacích a o změnách některých zákonů (zákon o silničním provozu), ve znění pozdějších předpisů, a další související zákony
 - [[223-2026|223/2026 Sb.]] Zákon, kterým se mění některé zákony na úseku vnitřní správy
+- [[224-2026|224/2026 Sb.]] Nález Ústavního soudu sp. zn. Pl. ÚS 3/26 ve věci návrhu na zrušení § 86 odst. 1 věty třetí zákona o obchodních korporacích, ve znění zákona č. 33/2020 Sb.
+- [[225-2026|225/2026 Sb.]] Vyhláška,  kterou se mění vyhláška č. 412/2021 Sb., o rozpočtové skladbě, ve znění pozdějších předpisů
+- [[226-2026|226/2026 Sb.]] Vyhláška, kterou se mění vyhláška č. 130/2024 Sb., o stanovení obecních stavebních úřadů, ve znění pozdějších předpisů
+- [[227-2026|227/2026 Sb.]] Sdělení Českého statistického úřadu o aktualizaci Mezinárodní statistické klasifikace nemocí a přidružených zdravotních problémů (MKN-10)
+- [[228-2026|228/2026 Sb.]] Sdělení Českého statistického úřadu o aktualizaci Národní klasifikace postavení v zaměstnání (NKPZ)
+- [[229-2026|229/2026 Sb.]] Sdělení Českého statistického úřadu o aktualizaci Klasifikace ekonomických činností (CZ-NACE)
+- [[230-2026|230/2026 Sb.]] Sdělení Českého statistického úřadu o aktualizaci Klasifikace zaměstnání (CZ-ISCO)
+- ~~[[231-2026|231/2026 Sb.]]~~ Nařízení vlády, kterým se vydává cenový výměr regulující ceny některých pohonných hmot pro období od 1. prosince 2026 do 31. prosince 2026  — *zrušeno 2027-01-01*
+- [[232-2026|232/2026 Sb.]] Vyhláška, kterou se mění vyhláška č. 254/2015 Sb., o stanovení výše paušální náhrady pro účely rozhodování o náhradě nákladů řízení v případech podle § 151 odst. 3 občanského soudního řádu a podle § 89a exekučního řádu
+- [[233-2026|233/2026 Sb.]] Vyhláška o provedení některých ustanovení zákona o správě informací o stavbě a vystavěném prostředí týkajících se správy informací o stavbě
+- [[234-2026|234/2026 Sb.]] Sdělení Ministerstva vnitra o vyhlášení opakovaného hlasování do zastupitelstev obcí
 
 ## 2025
 
@@ -655,7 +666,7 @@ Nejnovější změny jsou v [[CHANGELOG]].
 - [[414-2025|414/2025 Sb.]] Vyhláška o školitelích pro obory specializačního vzdělávání a pro nástavbové obory lékařů, zubních lékařů a farmaceutů
 - [[415-2025|415/2025 Sb.]] Sdělení Ministerstva zahraničních věcí o sjednání Smlouvy mezi Českou republikou a Kamerunskou republikou o zamezení dvojímu zdanění a zabránění daňovému úniku v oboru daní z příjmu
 - [[416-2025|416/2025 Sb.]] Vyhláška, kterou se mění vyhláška č. 280/2023 Sb., o podmínkách výkonu činností energetických specialistů
-- [[417-2025|417/2025 Sb.]] Nařízení k provedení zákona o jednotném měsíčním hlášení zaměstnavatele
+- [[417-2025|417/2025 Sb.]] Nařízení vlády k provedení zákona o jednotném měsíčním hlášení zaměstnavatele
 - ~~[[418-2025|418/2025 Sb.]]~~ Nařízení vlády o dalších kontaktních místech pro bydlení a o správních obvodech kontaktních míst pro bydlení  — *zrušeno 2026-09-01*
 - [[419-2025|419/2025 Sb.]] Sdělení Ministerstva financí o vyhlášení mezinárodních standardů interního auditu
 - [[420-2025|420/2025 Sb.]] Nařízení vlády, kterým se mění nařízení vlády č. 222/2010 Sb., o katalogu prací ve veřejných službách a správě, ve znění pozdějších předpisů, a nařízení vlády č. 302/2014 Sb., o katalogu správních činností, ve znění pozdějších předpisů
@@ -9723,7 +9734,7 @@ ke službě v bezpečnostních sborech
 - [[248-2008|248/2008 Sb.]] Zákon, kterým se mění zákon č. 340/2006 Sb., o činnosti institucí zaměstnaneckého penzijního pojištění z členských států Evropské unie na území České republiky a o změně zákona č. 48/1997 Sb., o veřejném zdravotním pojištění a o změně a doplnění některých souvisejících zákonů, ve znění pozdějších předpisů
 - [[249-2008|249/2008 Sb.]] Zákon, kterým se mění zákon č. 326/2004 Sb., o rostlinolékařské péči a o změně některých souvisejících zákonů, ve znění pozdějších předpisů
 - [[250-2008|250/2008 Sb.]] Zákon, kterým se mění některé zákony související s oblastí evidence obyvatel
-- ~~[[251-2008|251/2008 Sb.]]~~ Nález Ústavního soudu ze dne 20. května 2008 ve věci návrhu na zrušení některých částí zákona č. 261/2007 Sb., o stabilizaci veřejných rozpočtů, některých ustanovení zákona č. 48/1997 Sb., o veřejném zdravotním pojištění, ve znění zákona č. 261/2007 Sb., některých ustanovení zákona č. 551/1991 Sb., o Všeobecné zdravotní pojišťovně České republiky, ve znění zákona č. 261/ /2007 Sb., a některých ustanovení zákona č. 280/1992 Sb., o resortních, oborových, podnikových a dalších zdravotních pojišťovnách, ve znění zákona č. 261/2007 Sb. — *zrušeno 2024-01-01*
+- [[251-2008|251/2008 Sb.]] Nález Ústavního soudu ze dne 20. května 2008 ve věci návrhu na zrušení některých částí zákona č. 261/2007 Sb., o stabilizaci veřejných rozpočtů, některých ustanovení zákona č. 48/1997 Sb., o veřejném zdravotním pojištění, ve znění zákona č. 261/2007 Sb., některých ustanovení zákona č. 551/1991 Sb., o Všeobecné zdravotní pojišťovně České republiky, ve znění zákona č. 261/ /2007 Sb., a některých ustanovení zákona č. 280/1992 Sb., o resortních, oborových, podnikových a dalších zdravotních pojišťovnách, ve znění zákona č. 261/2007 Sb.
 - [[252-2008|252/2008 Sb.]] Úplné znění zákona č. 329/1999 Sb., o cestovních dokladech a o změně zákona č. 283/1991 Sb., o Policii České republiky, ve znění pozdějších předpisů, (zákon o cestovních dokladech), jak vyplývá z pozdějších změn
 - [[253-2008|253/2008 Sb.]] Zákon o některých opatřeních proti legalizaci výnosů z trestné činnosti a financování terorismu
 - [[254-2008|254/2008 Sb.]] Zákon, kterým se mění některé zákony v souvislosti s přijetím zákona o některých opatřeních proti legalizaci výnosů z trestné činnosti a financování terorismu

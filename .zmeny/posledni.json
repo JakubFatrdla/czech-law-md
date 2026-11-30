@@ -1,158 +1,272 @@
 {
- "datum": "2026-11-23",
+ "datum": "2026-11-30",
  "zaznamy": [
   {
    "novelizovano": [],
-   "citace": "378/1920 Sb.",
-   "nazev": "Nařízení vlády republiky Československé, jímž se prozatím uvádí v platnost obchodní a celní úmluva se Švýcarskem.",
+   "citace": "31989R0184",
+   "nazev": "",
    "druh": "změněný",
-   "soubor": "akony/1920/378-1920.md",
+   "soubor": "eu/1989/31989R0184.md",
+   "ucinnost_od": "",
+   "paragrafy": []
+  },
+  {
+   "novelizovano": [],
+   "citace": "31995R2695",
+   "nazev": "",
+   "druh": "změněný",
+   "soubor": "eu/1995/31995R2695.md",
+   "ucinnost_od": "",
+   "paragrafy": []
+  },
+  {
+   "novelizovano": [],
+   "citace": "32004R1849",
+   "nazev": "",
+   "druh": "změněný",
+   "soubor": "eu/2004/32004R1849.md",
+   "ucinnost_od": "",
+   "paragrafy": []
+  },
+  {
+   "novelizovano": [],
+   "citace": "32009R0717",
+   "nazev": "",
+   "druh": "změněný",
+   "soubor": "eu/2009/32009R0717.md",
+   "ucinnost_od": "",
+   "paragrafy": []
+  },
+  {
+   "novelizovano": [],
+   "citace": "u/1981/31981R3149.md",
+   "nazev": "",
+   "druh": "změněný",
+   "soubor": "u/1981/31981R3149.md",
+   "ucinnost_od": "",
+   "paragrafy": []
+  },
+  {
+   "novelizovano": [
+    "93/1992 Sb.",
+    "183/1993 Sb.",
+    "39/1993 Sb.",
+    "131/1994 Sb.",
+    "29/1996 Sb.",
+    "30/1996 Sb."
+   ],
+   "citace": "229/1991 Sb.",
+   "nazev": "Zákon o úpravě vlastnických vztahů k půdě a jinému zemědělskému majetku",
+   "druh": "změněný",
+   "soubor": "zakony/1991/229-1991.md",
+   "ucinnost_od": "2025-10-01",
+   "paragrafy": []
+  },
+  {
+   "novelizovano": [
+    "55/2000 Sb.",
+    "449/2000 Sb.",
+    "135/2000 Sb.",
+    "101/2002 Sb.",
+    "291/2002 Sb.",
+    "493/2005 Sb."
+   ],
+   "citace": "134/1998 Sb.",
+   "nazev": "Vyhláška Ministerstva zdravotnictví, kterou se vydává seznam zdravotních výkonů s bodovými hodnotami",
+   "druh": "změněný",
+   "soubor": "zakony/1998/134-1998.md",
+   "ucinnost_od": "2026-01-01",
+   "paragrafy": []
+  },
+  {
+   "novelizovano": [],
+   "citace": "253/2003 Sb.",
+   "nazev": "Zákon, kterým se mění zákon č. 95/1999 Sb., o podmínkách převodu zemědělských a lesních pozemků z vlastnictví státu na jiné osoby a o změně zákona č. 569/1991 Sb., o Pozemkovém fondu České republiky, ve znění pozdějších předpisů, a zákona č. 357/1992 Sb., o dani dědické, dani darovací a dani z převodu nemovitostí, ve znění pozdějších předpisů, ve znění zákona č. 253/2001 Sb., a některé další zákony",
+   "druh": "změněný",
+   "soubor": "zakony/2003/253-2003.md",
+   "ucinnost_od": "2013-01-01",
+   "paragrafy": [
+    "Čl. VI"
+   ]
+  },
+  {
+   "novelizovano": [],
+   "citace": "531/2005 Sb.",
+   "nazev": "Nález Ústavního soudu ze dne 13. prosince 2005, vyhlášený dne 20. prosince 2005, ve věci návrhu na zrušení § 13 odst. 6 a 7 zákona č. 229/1991 Sb., o úpravě vlastnických vztahů k půdě a jinému zemědělskému majetku, ve znění zákona č. 253/2003 Sb., a ustanovení čl. VI části třetí zákona č. 253/2003 Sb., kterým se mění zákon č. 95/1999 Sb., o podmínkách převodu zemědělských a lesních pozemků z vlastnictví státu na jiné osoby a o změně zákona č. 569/1991 Sb., o Pozemkovém fondu České republiky, ve znění pozdějších předpisů, a zákona č. 357/1992 Sb., o dani dědické, dani darovací a dani z převodu nemovitostí, ve znění pozdějších předpisů, ve znění zákona č. 253/2001 Sb., a některé další zákony",
+   "druh": "změněný",
+   "soubor": "zakony/2005/531-2005.md",
    "ucinnost_od": "0000-00-00",
    "paragrafy": []
   },
   {
    "novelizovano": [],
-   "citace": "375/1919 Sb.",
-   "nazev": "Zákon, kterým se zřizuje československá státní universita v Bratislavě.",
-   "druh": "nový",
-   "soubor": "zakony/1919/375-1919.md",
-   "ucinnost_od": "1919-07-11",
-   "paragrafy": []
-  },
-  {
-   "novelizovano": [],
-   "citace": "441/1919 Sb.",
-   "nazev": "Zákon, kterým se zřizuje samostatná katolická fakulta bohoslovecká v Bratislavě.",
-   "druh": "nový",
-   "soubor": "zakony/1919/441-1919.md",
-   "ucinnost_od": "1919-08-06",
-   "paragrafy": []
-  },
-  {
-   "novelizovano": [],
-   "citace": "595/1919 Sb.",
-   "nazev": "Nařízení vlády republiky Československé o pojmenování československé státní university v Bratislavě.",
-   "druh": "nový",
-   "soubor": "zakony/1919/595-1919.md",
-   "ucinnost_od": "1919-11-15",
-   "paragrafy": []
-  },
-  {
-   "novelizovano": [],
-   "citace": "379/1920 Sb.",
-   "nazev": "Nařízení vlády republiky Československé, jímž se prozatím uvádí v platnost obchodní a celní úmluva s královstvím Srbů, Chorvatů a Slovinců.",
-   "druh": "nový",
-   "soubor": "zakony/1920/379-1920.md",
+   "citace": "251/2008 Sb.",
+   "nazev": "Nález Ústavního soudu ze dne 20. května 2008 ve věci návrhu na zrušení některých částí zákona č. 261/2007 Sb., o stabilizaci veřejných rozpočtů, některých ustanovení zákona č. 48/1997 Sb., o veřejném zdravotním pojištění, ve znění zákona č. 261/2007 Sb., některých ustanovení zákona č. 551/1991 Sb., o Všeobecné zdravotní pojišťovně České republiky, ve znění zákona č. 261/ /2007 Sb., a některých ustanovení zákona č. 280/1992 Sb., o resortních, oborových, podnikových a dalších zdravotních pojišťovnách, ve znění zákona č. 261/2007 Sb.",
+   "druh": "změněný",
+   "soubor": "zakony/2008/251-2008.md",
    "ucinnost_od": "0000-00-00",
    "paragrafy": []
   },
   {
    "novelizovano": [
-    "342/2005 Sb.",
-    "413/2005 Sb.",
-    "227/2006 Sb.",
-    "81/2006 Sb.",
-    "171/2007 Sb.",
-    "124/2008 Sb."
+    "280/2013 Sb.",
+    "250/2014 Sb.",
+    "185/2016 Sb.",
+    "295/2017 Sb.",
+    "225/2017 Sb.",
+    "229/2019 Sb."
    ],
-   "citace": "130/2002 Sb.",
-   "nazev": "Zákon o podpoře výzkumu a vývoje z veřejných prostředků a o změně některých souvisejících zákonů (zákon o podpoře výzkumu a vývoje)",
+   "citace": "503/2012 Sb.",
+   "nazev": "Zákon o Státním pozemkovém úřadu a o změně některých souvisejících zákonů",
    "druh": "změněný",
-   "soubor": "zakony/2002/130-2002.md",
-   "ucinnost_od": "2026-11-01",
+   "soubor": "zakony/2012/503-2012.md",
+   "ucinnost_od": "2026-01-01",
    "paragrafy": []
   },
   {
    "novelizovano": [
-    "186/2023 Sb.",
-    "140/2024 Sb.",
-    "193/2026 Sb."
+    "232/2026 Sb."
    ],
-   "citace": "393/2020 Sb.",
-   "nazev": "Vyhláška o digitální technické mapě kraje",
+   "citace": "254/2015 Sb.",
+   "nazev": "Vyhláška o stanovení výše paušální náhrady pro účely rozhodování o náhradě nákladů řízení v případech podle § 151 odst. 3 občanského soudního řádu a podle § 89a exekučního řádu",
    "druh": "změněný",
-   "soubor": "zakony/2020/393-2020.md",
-   "ucinnost_od": "2026-11-18",
+   "soubor": "zakony/2015/254-2015.md",
+   "ucinnost_od": "2015-10-06",
    "paragrafy": []
   },
   {
-   "novelizovano": [],
-   "citace": "193/2026 Sb.",
-   "nazev": "Vyhláška, kterou se mění vyhláška č. 393/2020 Sb., o digitální technické mapě kraje, ve znění pozdějších předpisů",
+   "novelizovano": [
+    "402/2022 Sb.",
+    "348/2023 Sb.",
+    "385/2024 Sb.",
+    "105/2025 Sb.",
+    "336/2025 Sb.",
+    "225/2026 Sb."
+   ],
+   "citace": "412/2021 Sb.",
+   "nazev": "Vyhláška o rozpočtové skladbě",
    "druh": "změněný",
-   "soubor": "zakony/2026/193-2026.md",
-   "ucinnost_od": "2026-11-18",
+   "soubor": "zakony/2021/412-2021.md",
+   "ucinnost_od": "2026-01-01",
    "paragrafy": []
   },
   {
    "novelizovano": [],
-   "citace": "215/2026 Sb.",
-   "nazev": "Zákon, kterým se mění zákon č. 283/2021 Sb., stavební zákon, ve znění pozdějších předpisů, a další související zákony",
+   "citace": "417/2025 Sb.",
+   "nazev": "Nařízení vlády k provedení zákona o jednotném měsíčním hlášení zaměstnavatele",
+   "druh": "změněný",
+   "soubor": "zakony/2025/417-2025.md",
+   "ucinnost_od": "2026-01-01",
+   "paragrafy": []
+  },
+  {
+   "novelizovano": [],
+   "citace": "204/2026 Sb.",
+   "nazev": "Vyhláška, kterou se mění vyhláška č. 134/1998 Sb., kterou se vydává seznam zdravotních výkonů s bodovými hodnotami, ve znění pozdějších předpisů",
+   "druh": "změněný",
+   "soubor": "zakony/2026/204-2026.md",
+   "ucinnost_od": "2026-10-30",
+   "paragrafy": [
+    "Čl. I",
+    "Čl. II"
+   ]
+  },
+  {
+   "novelizovano": [],
+   "citace": "224/2026 Sb.",
+   "nazev": "Nález Ústavního soudu sp. zn. Pl. ÚS 3/26 ve věci návrhu na zrušení § 86 odst. 1 věty třetí zákona o obchodních korporacích, ve znění zákona č. 33/2020 Sb.",
    "druh": "nový",
-   "soubor": "zakony/2026/215-2026.md",
+   "soubor": "zakony/2026/224-2026.md",
    "ucinnost_od": "0000-00-00",
    "paragrafy": []
   },
   {
    "novelizovano": [],
-   "citace": "217/2026 Sb.",
-   "nazev": "Zákon, kterým se mění zákon č. 257/2016 Sb., o spotřebitelském úvěru, ve znění pozdějších předpisů, a další související zákony",
+   "citace": "225/2026 Sb.",
+   "nazev": "Vyhláška,  kterou se mění vyhláška č. 412/2021 Sb., o rozpočtové skladbě, ve znění pozdějších předpisů",
    "druh": "nový",
-   "soubor": "zakony/2026/217-2026.md",
+   "soubor": "zakony/2026/225-2026.md",
+   "ucinnost_od": "2026-11-24",
+   "paragrafy": []
+  },
+  {
+   "novelizovano": [],
+   "citace": "226/2026 Sb.",
+   "nazev": "Vyhláška, kterou se mění vyhláška č. 130/2024 Sb., o stanovení obecních stavebních úřadů, ve znění pozdějších předpisů",
+   "druh": "nový",
+   "soubor": "zakony/2026/226-2026.md",
    "ucinnost_od": "0000-00-00",
    "paragrafy": []
   },
   {
    "novelizovano": [],
-   "citace": "218/2026 Sb.",
-   "nazev": "Zákon o opatřeních ke snížení nákladů na zavádění sítí elektronických komunikací s velmi vysokou kapacitou",
+   "citace": "227/2026 Sb.",
+   "nazev": "Sdělení Českého statistického úřadu o aktualizaci Mezinárodní statistické klasifikace nemocí a přidružených zdravotních problémů (MKN-10)",
    "druh": "nový",
-   "soubor": "zakony/2026/218-2026.md",
+   "soubor": "zakony/2026/227-2026.md",
    "ucinnost_od": "0000-00-00",
    "paragrafy": []
   },
   {
    "novelizovano": [],
-   "citace": "219/2026 Sb.",
-   "nazev": "Zákon, kterým se mění některé zákony v souvislosti s přijetím zákona o opatřeních ke snížení nákladů na zavádění sítí elektronických komunikací s velmi vysokou kapacitou",
+   "citace": "228/2026 Sb.",
+   "nazev": "Sdělení Českého statistického úřadu o aktualizaci Národní klasifikace postavení v zaměstnání (NKPZ)",
    "druh": "nový",
-   "soubor": "zakony/2026/219-2026.md",
+   "soubor": "zakony/2026/228-2026.md",
    "ucinnost_od": "0000-00-00",
    "paragrafy": []
   },
   {
    "novelizovano": [],
-   "citace": "220/2026 Sb.",
-   "nazev": "Zákon o ekodesignu výrobků a o výkonu státní správy v oblasti ekodesignu výrobků a o změně souvisejících zákonů (zákon o ekodesignu výrobků)",
+   "citace": "229/2026 Sb.",
+   "nazev": "Sdělení Českého statistického úřadu o aktualizaci Klasifikace ekonomických činností (CZ-NACE) ",
    "druh": "nový",
-   "soubor": "zakony/2026/220-2026.md",
+   "soubor": "zakony/2026/229-2026.md",
    "ucinnost_od": "0000-00-00",
    "paragrafy": []
   },
   {
    "novelizovano": [],
-   "citace": "221/2026 Sb.",
-   "nazev": "Zákon, kterým se mění zákon č. 13/1997 Sb., o pozemních komunikacích, ve znění pozdějších předpisů",
+   "citace": "230/2026 Sb.",
+   "nazev": "Sdělení Českého statistického úřadu o aktualizaci Klasifikace zaměstnání (CZ-ISCO)",
    "druh": "nový",
-   "soubor": "zakony/2026/221-2026.md",
+   "soubor": "zakony/2026/230-2026.md",
    "ucinnost_od": "0000-00-00",
    "paragrafy": []
   },
   {
    "novelizovano": [],
-   "citace": "222/2026 Sb.",
-   "nazev": "Zákon, kterým se mění zákon č. 361/2000 Sb., o provozu na pozemních komunikacích a o změnách některých zákonů (zákon o silničním provozu), ve znění pozdějších předpisů, a další související zákony",
+   "citace": "231/2026 Sb.",
+   "nazev": "Nařízení vlády, kterým se vydává cenový výměr regulující ceny některých pohonných hmot pro období od 1. prosince 2026 do 31. prosince 2026 ",
    "druh": "nový",
-   "soubor": "zakony/2026/222-2026.md",
-   "ucinnost_od": "0000-00-00",
+   "soubor": "zakony/2026/231-2026.md",
+   "ucinnost_od": "2026-11-25",
    "paragrafy": []
   },
   {
    "novelizovano": [],
-   "citace": "223/2026 Sb.",
-   "nazev": "Zákon, kterým se mění některé zákony na úseku vnitřní správy",
+   "citace": "232/2026 Sb.",
+   "nazev": "Vyhláška, kterou se mění vyhláška č. 254/2015 Sb., o stanovení výše paušální náhrady pro účely rozhodování o náhradě nákladů řízení v případech podle § 151 odst. 3 občanského soudního řádu a podle § 89a exekučního řádu",
    "druh": "nový",
-   "soubor": "zakony/2026/223-2026.md",
+   "soubor": "zakony/2026/232-2026.md",
+   "ucinnost_od": "2026-11-26",
+   "paragrafy": []
+  },
+  {
+   "novelizovano": [],
+   "citace": "233/2026 Sb.",
+   "nazev": "Vyhláška o provedení některých ustanovení zákona o správě informací o stavbě a vystavěném prostředí týkajících se správy informací o stavbě",
+   "druh": "nový",
+   "soubor": "zakony/2026/233-2026.md",
+   "ucinnost_od": "2026-11-26",
+   "paragrafy": []
+  },
+  {
+   "novelizovano": [],
+   "citace": "234/2026 Sb.",
+   "nazev": "Sdělení Ministerstva vnitra o vyhlášení opakovaného hlasování do zastupitelstev obcí",
+   "druh": "nový",
+   "soubor": "zakony/2026/234-2026.md",
    "ucinnost_od": "0000-00-00",
    "paragrafy": []
   }

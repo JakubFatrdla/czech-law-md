@@ -23405,11 +23405,12 @@
   "zmena": "2024-05-22T21:17:42.351"
  },
  "134/1998 Sb.": {
-  "dokument_id": "2060751",
+  "dokument_id": "2081613",
   "nazev": "Vyhláška Ministerstva zdravotnictví, kterou se vydává seznam zdravotních výkonů s bodovými hodnotami",
+  "pristi_zneni_od": "2027-01-01",
   "soubor": "zakony/1998/134-1998.md",
   "ucinnost_od": "2026-01-01",
-  "zmena": "2025-11-11T17:00:53.580"
+  "zmena": "2026-11-23T18:04:44.942"
  },
  "134/1999 Sb.": {
   "dokument_id": "35259",
@@ -44215,12 +44216,12 @@
   "zmena": "2025-07-02T15:44:34.560"
  },
  "174/2026 Sb.": {
-  "dokument_id": "2078331",
+  "dokument_id": "2081939",
   "nazev": "Sdělení Českého statistického úřadu o aktualizaci Klasifikace hospitalizovaných pacientů (CZ-DRG)",
   "pristi_zneni_od": "",
   "soubor": "zakony/2026/174-2026.md",
   "ucinnost_od": "0000-00-00",
-  "zmena": "2026-09-30T14:35:23.814"
+  "zmena": "2026-11-25T15:46:02.626"
  },
  "175/1923 Sb.": {
   "dokument_id": "247",
@@ -57869,12 +57870,12 @@
   "zmena": "2025-07-08T16:25:04.078"
  },
  "204/2026 Sb.": {
-  "dokument_id": "2079131",
+  "dokument_id": "2081617",
   "nazev": "Vyhláška, kterou se mění vyhláška č. 134/1998 Sb., kterou se vydává seznam zdravotních výkonů s bodovými hodnotami, ve znění pozdějších předpisů",
-  "pristi_zneni_od": "",
+  "pristi_zneni_od": "2027-01-01",
   "soubor": "zakony/2026/204-2026.md",
-  "ucinnost_od": "0000-00-00",
-  "zmena": "2026-10-30T09:14:15.305"
+  "ucinnost_od": "2026-10-30",
+  "zmena": "2026-11-23T18:05:35.725"
  },
  "205/1946 Sb.": {
   "dokument_id": "61133",
@@ -65678,6 +65679,14 @@
   "ucinnost_od": "2025-07-01",
   "zmena": "2025-07-15T12:36:41.149"
  },
+ "224/2026 Sb.": {
+  "dokument_id": "2082021",
+  "nazev": "Nález Ústavního soudu sp. zn. Pl. ÚS 3/26 ve věci návrhu na zrušení § 86 odst. 1 věty třetí zákona o obchodních korporacích, ve znění zákona č. 33/2020 Sb.",
+  "pristi_zneni_od": "",
+  "soubor": "zakony/2026/224-2026.md",
+  "ucinnost_od": "0000-00-00",
+  "zmena": "2026-11-26T16:00:11.934"
+ },
  "225/1934 Sb.": {
   "dokument_id": "883",
   "nazev": "Vyhláška o rozšíření působnosti smlouvy mezi republikou Československou a Spojeným Královstvím Velké Británie a Irska ze dne 11. listopadu 1924 o právní pomoci ve věcech občanských na území Nového Foundlandu.",
@@ -65972,6 +65981,14 @@
   "soubor": "zakony/2025/225-2025.md",
   "ucinnost_od": "2026-01-01",
   "zmena": "2025-07-17T17:47:28.161"
+ },
+ "225/2026 Sb.": {
+  "dokument_id": "2081935",
+  "nazev": "Vyhláška,  kterou se mění vyhláška č. 412/2021 Sb., o rozpočtové skladbě, ve znění pozdějších předpisů",
+  "pristi_zneni_od": "2027-01-01",
+  "soubor": "zakony/2026/225-2026.md",
+  "ucinnost_od": "2026-11-24",
+  "zmena": "2026-11-25T14:45:24.079"
  },
  "226/1925 Sb.": {
   "dokument_id": "363",
@@ -66268,6 +66285,14 @@
   "ucinnost_od": "0000-00-00",
   "zmena": "2025-07-17T22:11:08.444"
  },
+ "226/2026 Sb.": {
+  "dokument_id": "2081831",
+  "nazev": "Vyhláška, kterou se mění vyhláška č. 130/2024 Sb., o stanovení obecních stavebních úřadů, ve znění pozdějších předpisů",
+  "pristi_zneni_od": "",
+  "soubor": "zakony/2026/226-2026.md",
+  "ucinnost_od": "0000-00-00",
+  "zmena": "2026-11-24T14:37:05.764"
+ },
  "227/1921 Sb.": {
   "dokument_id": "137",
   "nazev": "Vyhláška ministra průmyslu, obchodu a živností týkající se mimořádných opatření pro prioritní lhůty, stanovené v Pařížské smlouvě unijní k ochraně živnostenského vlastnictví ve prospěch příslušníků Spojených Států Amerických.",
@@ -66563,6 +66588,14 @@
   "soubor": "zakony/2025/227-2025.md",
   "ucinnost_od": "2026-01-01",
   "zmena": "2025-07-25T22:19:02.909"
+ },
+ "227/2026 Sb.": {
+  "dokument_id": "9156",
+  "nazev": "Sdělení Českého statistického úřadu o aktualizaci Mezinárodní statistické klasifikace nemocí a přidružených zdravotních problémů (MKN-10)",
+  "pristi_zneni_od": "",
+  "soubor": "zakony/2026/227-2026.md",
+  "ucinnost_od": "0000-00-00",
+  "zmena": "2026-11-25T08:24:16.809"
  },
  "228/1928 Sb.": {
   "dokument_id": "535",
@@ -66865,6 +66898,14 @@
   "ucinnost_od": "2026-01-01",
   "zmena": "2025-07-28T09:52:13.448"
  },
+ "228/2026 Sb.": {
+  "dokument_id": "9158",
+  "nazev": "Sdělení Českého statistického úřadu o aktualizaci Národní klasifikace postavení v zaměstnání (NKPZ)",
+  "pristi_zneni_od": "",
+  "soubor": "zakony/2026/228-2026.md",
+  "ucinnost_od": "0000-00-00",
+  "zmena": "2026-11-25T08:30:10.731"
+ },
  "229/1924 Sb.": {
   "dokument_id": "303",
   "nazev": "Úmluva mezi republikou Československou a královstvím Maďarským ze dne 8. března 1924 o vydání jmění poručenců a opatrovanců a sirotčích pokladen, jakož i o rozdělení jmění sirotčích pokladen, jichž úřední obvod byl státní hranicí rozdělen.",
@@ -66915,11 +66956,12 @@
   "zmena": "2024-05-22T17:13:52.195"
  },
  "229/1991 Sb.": {
-  "dokument_id": "1883355",
+  "dokument_id": "2081887",
   "nazev": "Zákon o úpravě vlastnických vztahů k půdě a jinému zemědělskému majetku",
+  "pristi_zneni_od": "",
   "soubor": "zakony/1991/229-1991.md",
   "ucinnost_od": "2025-10-01",
-  "zmena": "2025-09-02T08:13:54.692"
+  "zmena": "2026-11-24T20:18:14.486"
  },
  "229/1992 Sb.": {
   "dokument_id": "90139",
@@ -67158,6 +67200,14 @@
   "soubor": "zakony/2025/229-2025.md",
   "ucinnost_od": "2025-08-01",
   "zmena": "2025-08-04T14:41:46.080"
+ },
+ "229/2026 Sb.": {
+  "dokument_id": "9192",
+  "nazev": "Sdělení Českého statistického úřadu o aktualizaci Klasifikace ekonomických činností (CZ-NACE) ",
+  "pristi_zneni_od": "",
+  "soubor": "zakony/2026/229-2026.md",
+  "ucinnost_od": "0000-00-00",
+  "zmena": "2026-11-25T10:15:00.812"
  },
  "23/1926 Sb.": {
   "dokument_id": "443",
@@ -68219,6 +68269,14 @@
   "ucinnost_od": "2025-08-01",
   "zmena": "2025-08-04T15:51:59.390"
  },
+ "230/2026 Sb.": {
+  "dokument_id": "9178",
+  "nazev": "Sdělení Českého statistického úřadu o aktualizaci Klasifikace zaměstnání (CZ-ISCO)",
+  "pristi_zneni_od": "",
+  "soubor": "zakony/2026/230-2026.md",
+  "ucinnost_od": "0000-00-00",
+  "zmena": "2026-11-25T08:46:40.689"
+ },
  "231/1919 Sb.": {
   "dokument_id": "60089",
   "nazev": "Nařízení vlády o pojmenování bohoslovecké fakulty v Olomouci.",
@@ -68536,6 +68594,14 @@
   "ucinnost_od": "2025-07-10",
   "zmena": "2025-08-04T18:36:05.596"
  },
+ "231/2026 Sb.": {
+  "dokument_id": "9182",
+  "nazev": "Nařízení vlády, kterým se vydává cenový výměr regulující ceny některých pohonných hmot pro období od 1. prosince 2026 do 31. prosince 2026 ",
+  "pristi_zneni_od": "2026-12-01",
+  "soubor": "zakony/2026/231-2026.md",
+  "ucinnost_od": "2026-11-25",
+  "zmena": "2026-11-25T09:10:42.535"
+ },
  "232/1935 Sb.": {
   "dokument_id": "60363",
   "nazev": "Zákon o státní poctě prvnímu presidentu Československé republiky T. G. Masarykovi.",
@@ -68824,6 +68890,14 @@
   "ucinnost_od": "2026-01-01",
   "zmena": "2025-11-03T14:01:19.240"
  },
+ "232/2026 Sb.": {
+  "dokument_id": "9214",
+  "nazev": "Vyhláška, kterou se mění vyhláška č. 254/2015 Sb., o stanovení výše paušální náhrady pro účely rozhodování o náhradě nákladů řízení v případech podle § 151 odst. 3 občanského soudního řádu a podle § 89a exekučního řádu",
+  "pristi_zneni_od": "2027-01-01",
+  "soubor": "zakony/2026/232-2026.md",
+  "ucinnost_od": "2026-11-26",
+  "zmena": "2026-11-26T09:08:51.672"
+ },
  "233/1936 Sb.": {
   "dokument_id": "1021",
   "nazev": "Vládní vyhláška, kterou se uvádí v prozatímní platnost dodatková úmluva k obchodní dohodě mezi Československou republikou a republikou Rakouskou ze dne 4. května 1921 (č. 14/1921 Sb. z. a. n.), podepsaná dne 2. dubna 1936, se závěrečným protokolem z téhož dne a s dodatkovým protokolem ze dne 9. července 1936.",
@@ -69110,6 +69184,14 @@
   "soubor": "zakony/2025/233-2025.md",
   "ucinnost_od": "0000-00-00",
   "zmena": "2025-07-10T10:41:50.548"
+ },
+ "233/2026 Sb.": {
+  "dokument_id": "2082051",
+  "nazev": "Vyhláška o provedení některých ustanovení zákona o správě informací o stavbě a vystavěném prostředí týkajících se správy informací o stavbě",
+  "pristi_zneni_od": "2027-01-01",
+  "soubor": "zakony/2026/233-2026.md",
+  "ucinnost_od": "2026-11-26",
+  "zmena": "2026-11-27T09:44:33.929"
  },
  "234/1923 Sb.": {
   "dokument_id": "255",
@@ -69426,6 +69508,14 @@
   "soubor": "zakony/2025/234-2025.md",
   "ucinnost_od": "2026-01-01",
   "zmena": "2025-07-29T08:49:58.975"
+ },
+ "234/2026 Sb.": {
+  "dokument_id": "9210",
+  "nazev": "Sdělení Ministerstva vnitra o vyhlášení opakovaného hlasování do zastupitelstev obcí",
+  "pristi_zneni_od": "",
+  "soubor": "zakony/2026/234-2026.md",
+  "ucinnost_od": "0000-00-00",
+  "zmena": "2026-11-26T08:45:31.221"
  },
  "235/1936 Sb.": {
   "dokument_id": "1025",
@@ -76250,11 +76340,12 @@
   "zmena": "2024-05-23T00:24:05.170"
  },
  "253/2003 Sb.": {
-  "dokument_id": "116033",
+  "dokument_id": "2081893",
   "nazev": "Zákon, kterým se mění zákon č. 95/1999 Sb., o podmínkách převodu zemědělských a lesních pozemků z vlastnictví státu na jiné osoby a o změně zákona č. 569/1991 Sb., o Pozemkovém fondu České republiky, ve znění pozdějších předpisů, a zákona č. 357/1992 Sb., o dani dědické, dani darovací a dani z převodu nemovitostí, ve znění pozdějších předpisů, ve znění zákona č. 253/2001 Sb., a některé další zákony",
+  "pristi_zneni_od": "",
   "soubor": "zakony/2003/253-2003.md",
   "ucinnost_od": "2013-01-01",
-  "zmena": "2024-05-23T00:56:54.463"
+  "zmena": "2026-11-24T21:17:57.074"
  },
  "253/2004 Sb.": {
   "dokument_id": "40867",
@@ -76608,8 +76699,9 @@
   "zmena": "2024-05-23T06:32:33.335"
  },
  "254/2015 Sb.": {
-  "dokument_id": "144149",
+  "dokument_id": "9226",
   "nazev": "Vyhláška o stanovení výše paušální náhrady pro účely rozhodování o náhradě nákladů řízení v případech podle § 151 odst. 3 občanského soudního řádu a podle § 89a exekučního řádu",
+  "pristi_zneni_od": "2027-01-01",
   "soubor": "zakony/2015/254-2015.md",
   "ucinnost_od": "2015-10-06",
   "zmena": "2024-05-23T06:47:12.918"
@@ -126136,9 +126228,9 @@
   "zmena": "2024-05-22T10:12:44.019"
  },
  "412/2021 Sb.": {
-  "dokument_id": "2080417",
+  "dokument_id": "9140",
   "nazev": "Vyhláška o rozpočtové skladbě",
-  "pristi_zneni_od": "",
+  "pristi_zneni_od": "2027-01-01",
   "soubor": "zakony/2021/412-2021.md",
   "ucinnost_od": "2026-01-01",
   "zmena": "2026-11-06T15:36:21.595"
@@ -127026,11 +127118,12 @@
   "zmena": "2025-01-16T19:36:25.474"
  },
  "417/2025 Sb.": {
-  "dokument_id": "1128",
-  "nazev": "Nařízení k provedení zákona o jednotném měsíčním hlášení zaměstnavatele",
+  "dokument_id": "2081607",
+  "nazev": "Nařízení vlády k provedení zákona o jednotném měsíčním hlášení zaměstnavatele",
+  "pristi_zneni_od": "",
   "soubor": "zakony/2025/417-2025.md",
   "ucinnost_od": "2026-01-01",
-  "zmena": "2025-10-15T10:05:00.536"
+  "zmena": "2026-11-23T16:58:25.006"
  },
  "418/1990 Sb.": {
   "dokument_id": "85169",
@@ -146882,12 +146975,12 @@
   "zmena": "2024-05-23T03:57:48.438"
  },
  "503/2012 Sb.": {
-  "dokument_id": "2081327",
+  "dokument_id": "2081931",
   "nazev": "Zákon o Státním pozemkovém úřadu a o změně některých souvisejících zákonů",
   "pristi_zneni_od": "2027-01-01",
   "soubor": "zakony/2012/503-2012.md",
-  "ucinnost_od": "2026-11-01",
-  "zmena": "2026-11-09T08:45:28.875"
+  "ucinnost_od": "2026-01-01",
+  "zmena": "2026-11-25T08:01:33.759"
  },
  "503/2020 Sb.": {
   "dokument_id": "2055669",
@@ -151079,11 +151172,12 @@
   "zmena": "2024-05-23T02:01:08.288"
  },
  "531/2005 Sb.": {
-  "dokument_id": "42853",
+  "dokument_id": "2081895",
   "nazev": "Nález Ústavního soudu ze dne 13. prosince 2005, vyhlášený dne 20. prosince 2005, ve věci návrhu na zrušení § 13 odst. 6 a 7 zákona č. 229/1991 Sb., o úpravě vlastnických vztahů k půdě a jinému zemědělskému majetku, ve znění zákona č. 253/2003 Sb., a ustanovení čl. VI části třetí zákona č. 253/2003 Sb., kterým se mění zákon č. 95/1999 Sb., o podmínkách převodu zemědělských a lesních pozemků z vlastnictví státu na jiné osoby a o změně zákona č. 569/1991 Sb., o Pozemkovém fondu České republiky, ve znění pozdějších předpisů, a zákona č. 357/1992 Sb., o dani dědické, dani darovací a dani z převodu nemovitostí, ve znění pozdějších předpisů, ve znění zákona č. 253/2001 Sb., a některé další zákony",
+  "pristi_zneni_od": "",
   "soubor": "zakony/2005/531-2005.md",
   "ucinnost_od": "0000-00-00",
-  "zmena": "2024-05-22T10:06:32.277"
+  "zmena": "2026-11-24T22:23:29.688"
  },
  "531/2006 Sb.": {
   "dokument_id": "127441",

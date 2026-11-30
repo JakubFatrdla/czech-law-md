@@ -7922,7 +7922,7 @@ Předpisy, které pozbyly platnosti, jsou ~~přeškrtnuté~~ s datem. **Nepracuj
 - [[32009R0715R(01)|32009R0715R(01)]] Oprava nařízení Evropského parlamentu a Rady (ES) č. 715/2009 ze dne 13. července 2009 o podmínkách přístupu k
 - [[32009R0715R(03)|32009R0715R(03)]] Oprava nařízení Evropského parlamentu a Rady (ES) č. 715/2009 ze dne 13. července 2009 o podmínkách přístupu k
 - [[32009R0716|32009R0716]] NAŘÍZENÍ KOMISE (ES) č. 716/2009 ze dne 6. srpna 2009 o stanovení paušálních dovozních hodnot pro určení vstup
-- [[32009R0717|32009R0717]] NAŘÍZENÍ KOMISE (ES) č. 717/2009 ze dne 4. srpna 2009 o zařazení určitého zboží do kombinované nomenklatury PŘ
+- ~~[[32009R0717|32009R0717]]~~ NAŘÍZENÍ KOMISE (ES) č. 717/2009 ze dne 4. srpna 2009 o zařazení určitého zboží do kombinované nomenklatury PŘ — *pozbylo platnosti 2026-12-19*
 - [[32009R0718|32009R0718]] NAŘÍZENÍ KOMISE (ES) č. 718/2009 ze dne 4. srpna 2009 o zařazení určitého zboží do kombinované nomenklatury PŘ
 - ~~[[32009R0719|32009R0719]]~~ NAŘÍZENÍ KOMISE (ES) č. 719/2009 ze dne 6. srpna 2009, kterým se mění nařízení (ES) č. 1251/2008, pokud jde o  — *pozbylo platnosti 2021-04-20*
 - ~~[[32009R0720|32009R0720]]~~ NAŘÍZENÍ KOMISE (ES) č. 720/2009 ze dne 6. srpna 2009, kterým se mění nařízení (ES) č. 884/2006, kterým se sta — *pozbylo platnosti 2014-09-03*
@@ -17861,7 +17861,7 @@ Předpisy, které pozbyly platnosti, jsou ~~přeškrtnuté~~ s datem. **Nepracuj
 - ~~[[32004R1846|32004R1846]]~~ NAŘÍZENÍ KOMISE (ES) č. 1846/2004 ze dne 22. října 2004, kterým se mění nařízení (ES) č. 174/1999, kterým se s — *pozbylo platnosti 2006-08-31*
 - ~~[[32004R1847|32004R1847]]~~ NAŘÍZENÍ KOMISE (ES) č. 1847/2004 ze dne 22. října 2004, kterým se zahajuje postup přidělování vývozních licen — *pozbylo platnosti 2010-12-11*
 - [[32004R1848|32004R1848]] NAŘÍZENÍ KOMISE (ES) č. 1848/2004 ze dne 25. října 2004 o stanovení standardních dovozních hodnot pro určování
-- [[32004R1849|32004R1849]] NAŘÍZENÍ KOMISE (ES) č. 1849/2004 ze dne 21. října 2004 o zařazení určitého zboží do kombinované nomenklatury 
+- ~~[[32004R1849|32004R1849]]~~ NAŘÍZENÍ KOMISE (ES) č. 1849/2004 ze dne 21. října 2004 o zařazení určitého zboží do kombinované nomenklatury  — *pozbylo platnosti 2026-12-19*
 - ~~[[32004R1850|32004R1850]]~~ NAŘÍZENÍ KOMISE (ES) č. 1850/2004 ze dne 25. října 2004, kterým se mění nařízení (ES) č. 1117/2004 o stanovení — *pozbylo platnosti 2010-12-11*
 - ~~[[32004R1851|32004R1851]]~~ NAŘÍZENÍ KOMISE (ES) č. 1851/2004 ze dne 25. října 2004, kterým se mění příloha I nařízení Rady (EHS) č. 2377/ — *pozbylo platnosti 2009-07-05*
 - ~~[[32004R1852|32004R1852]]~~ NAŘÍZENÍ KOMISE (ES) č. 1852/2004 ze dne 25. října 2004, kterým se stanoví ceny producentů ve Společenství a d — *pozbylo platnosti 2010-12-11*
@@ -21739,7 +21739,7 @@ Předpisy, které pozbyly platnosti, jsou ~~přeškrtnuté~~ s datem. **Nepracuj
 - ~~[[31995R2626|31995R2626]]~~ Nařízení Komise (ES) č. 2626/95 — ze dne 10. listopadu 1995, — *pozbylo platnosti 2009-02-06*
 - ~~[[31995R2627|31995R2627]]~~ Nařízení Komise (ES) č. 2627/95 — ze dne 10. listopadu 1995, — *pozbylo platnosti 2008-06-05*
 - [[31995R2694|31995R2694]] Nařízení Komise (ES) č. 2694/95 — ze dne 21. listopadu 1995
-- [[31995R2695|31995R2695]] Nařízení Komise (ES) č. 2695/95 — ze dne 21. listopadu 1995,
+- ~~[[31995R2695|31995R2695]]~~ Nařízení Komise (ES) č. 2695/95 — ze dne 21. listopadu 1995, — *pozbylo platnosti 2026-12-19*
 - [[31995R2696|31995R2696]] Nařízení Komise (ES) č. 2696/95 — ze dne 21. listopadu 1995
 - [[31995R2700|31995R2700]] Nařízení Komise (ES) č. 2700/95 — ze dne 22. listopadu 1995,
 - ~~[[31995R2739|31995R2739]]~~ Nařízení Komise (ES) č. 2739/95 — ze dne 28. listopadu 1995, — *pozbylo platnosti 2003-09-04*
@@ -22807,7 +22807,7 @@ Předpisy, které pozbyly platnosti, jsou ~~přeškrtnuté~~ s datem. **Nepracuj
 - [[31989L0686R(02)|31989L0686R(02)]] Oprava směrnice Rady 89/686/EHS ze dne 21. prosince 1989 o sbližování právních předpisů členských států týkají
 - [[31989R0119|31989R0119]] Nařízení Komise (EHS) č. 119/89 — ze dne 19. ledna 1989,
 - [[31989R0120|31989R0120]] Nařízení Komise (EHS) č. 120/89 — ze dne 19. ledna 1989,
-- [[31989R0184|31989R0184]] Nařízení Komise (EHS) č. 184/89 — ze dne 25. ledna 1989
+- ~~[[31989R0184|31989R0184]]~~ Nařízení Komise (EHS) č. 184/89 — ze dne 25. ledna 1989 — *pozbylo platnosti 2026-12-19*
 - ~~[[31989R0213|31989R0213]]~~ Nařízení Komise (EHS) č. 213/89 — ze dne 27. ledna 1989, — *pozbylo platnosti 2012-02-20*
 - [[31989R0226|31989R0226]] Nařízení Komise (EHS) č. 226/89 — ze dne 26. ledna 1989
 - ~~[[31989R0231|31989R0231]]~~ Nařízení Komise (EHS) č. 231/89 — ze dne 30. ledna 1989, — *pozbylo platnosti 2005-12-14*
@@ -23533,7 +23533,7 @@ Předpisy, které pozbyly platnosti, jsou ~~přeškrtnuté~~ s datem. **Nepracuj
 - ~~[[31981R2930|31981R2930]]~~ Nařízení Komise (EHS) č. 2930/81 — ze dne 12. října 1981, — *pozbylo platnosti 2006-02-09*
 - [[31981R3020|31981R3020]] Nařízení Rady (EHS) č. 3020/81 — ze dne 19. října 1981,
 - ~~[[31981R3021|31981R3021]]~~ Nařízení Rady (EHS) č. 3021/81 — ze dne 19. října 1981, — *pozbylo platnosti 2023-02-11*
-- [[31981R3149|31981R3149]] Nařízení Komise (EHS) č. 3149/81 — ze dne 30. října 1981
+- ~~[[31981R3149|31981R3149]]~~ Nařízení Komise (EHS) č. 3149/81 — ze dne 30. října 1981 — *pozbylo platnosti 2026-12-19*
 - ~~[[31981R3237|31981R3237]]~~ Nařízení Komise (EHS) č. 3237/81 — ze dne 12. listopadu 1981, — *pozbylo platnosti 2023-12-27*
 - [[31981R3245|31981R3245]] Nařízení Rady (ES) č. 3245/81 — ze dne 26. října 1981
 - [[31981R3423|31981R3423]] Nařízení Komise (EHS) č. 3423/81 — ze dne 30. listopadu 1981

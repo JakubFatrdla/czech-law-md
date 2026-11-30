@@ -3,6 +3,42 @@
 Co se kdy změnilo ve sbírce. Zapisuje `tools/changelog.py` po každé aktualizaci;
 strojový tvar téhož je v `.zmeny/posledni.json`.
 
+## 2026-11-30
+
+11 nových, 15 změněných.
+
+- **[[31989R0184|31989R0184]]**
+- **[[31995R2695|31995R2695]]**
+- **[[32004R1849|32004R1849]]**
+- **[[32009R0717|32009R0717]]**
+- **[[31981R3149|u/1981/31981R3149.md]]**
+- **[[229-1991|229/1991 Sb.]]** Zákon o úpravě vlastnických vztahů k půdě a jinému zemědělskému majetku — znění k 2025-10-01 (novelizuje: 93/1992 Sb., 183/1993 Sb., 39/1993 Sb., 131/1994 Sb., 29/1996 Sb., 30/1996 Sb.)
+- **[[134-1998|134/1998 Sb.]]** Vyhláška Ministerstva zdravotnictví, kterou se vydává seznam zdravotních výkonů s bodovými hodnotami — znění k 2026-01-01 (novelizuje: 55/2000 Sb., 449/2000 Sb., 135/2000 Sb., 101/2002 Sb., 291/2002 Sb., 493/2005 Sb.)
+- **[[253-2003|253/2003 Sb.]]** Zákon, kterým se mění zákon č. 95/1999 Sb., o podmínkách převodu zemědělských a lesních pozemků z vlastnictví státu na jiné osoby a o změně zákona č. 569/1991 Sb., o Pozemkovém fondu České republiky, ve znění pozdějších předpisů, a zákona č. 357/1992 Sb., o dani dědické, dani darovací a dani z převodu nemovitostí, ve znění pozdějších předpisů, ve znění zákona č. 253/2001 Sb., a některé další zákony — znění k 2013-01-01; dotčeno: Čl. VI
+- **[[531-2005|531/2005 Sb.]]** Nález Ústavního soudu ze dne 13. prosince 2005, vyhlášený dne 20. prosince 2005, ve věci návrhu na zrušení § 13 odst. 6 a 7 zákona č. 229/1991 Sb., o úpravě vlastnických vztahů k půdě a jinému zemědělskému majetku, ve znění zákona č. 253/2003 Sb., a ustanovení čl. VI části třetí zákona č. 253/2003 Sb., kterým se mění zákon č. 95/1999 Sb., o podmínkách převodu zemědělských a lesních pozemků z vlastnictví státu na jiné osoby a o změně zákona č. 569/1991 Sb., o Pozemkovém fondu České republiky, ve znění pozdějších předpisů, a zákona č. 357/1992 Sb., o dani dědické, dani darovací a dani z převodu nemovitostí, ve znění pozdějších předpisů, ve znění zákona č. 253/2001 Sb., a některé další zákony — znění k 0000-00-00
+- **[[251-2008|251/2008 Sb.]]** Nález Ústavního soudu ze dne 20. května 2008 ve věci návrhu na zrušení některých částí zákona č. 261/2007 Sb., o stabilizaci veřejných rozpočtů, některých ustanovení zákona č. 48/1997 Sb., o veřejném zdravotním pojištění, ve znění zákona č. 261/2007 Sb., některých ustanovení zákona č. 551/1991 Sb., o Všeobecné zdravotní pojišťovně České republiky, ve znění zákona č. 261/ /2007 Sb., a některých ustanovení zákona č. 280/1992 Sb., o resortních, oborových, podnikových a dalších zdravotních pojišťovnách, ve znění zákona č. 261/2007 Sb. — znění k 0000-00-00
+- **[[503-2012|503/2012 Sb.]]** Zákon o Státním pozemkovém úřadu a o změně některých souvisejících zákonů — znění k 2026-01-01 (novelizuje: 280/2013 Sb., 250/2014 Sb., 185/2016 Sb., 295/2017 Sb., 225/2017 Sb., 229/2019 Sb.)
+- **[[254-2015|254/2015 Sb.]]** Vyhláška o stanovení výše paušální náhrady pro účely rozhodování o náhradě nákladů řízení v případech podle § 151 odst. 3 občanského soudního řádu a podle § 89a exekučního řádu — znění k 2015-10-06 (novelizuje: 232/2026 Sb.)
+- **[[412-2021|412/2021 Sb.]]** Vyhláška o rozpočtové skladbě — znění k 2026-01-01 (novelizuje: 402/2022 Sb., 348/2023 Sb., 385/2024 Sb., 105/2025 Sb., 336/2025 Sb., 225/2026 Sb.)
+- **[[417-2025|417/2025 Sb.]]** Nařízení vlády k provedení zákona o jednotném měsíčním hlášení zaměstnavatele — znění k 2026-01-01
+- **[[204-2026|204/2026 Sb.]]** Vyhláška, kterou se mění vyhláška č. 134/1998 Sb., kterou se vydává seznam zdravotních výkonů s bodovými hodnotami, ve znění pozdějších předpisů — znění k 2026-10-30; dotčeno: Čl. I, Čl. II
+
+<details><summary>Nově přidáno (11)</summary>
+
+- [[224-2026|224/2026 Sb.]] Nález Ústavního soudu sp. zn. Pl. ÚS 3/26 ve věci návrhu na zrušení § 86 odst. 1 věty třetí zákona o obchodních korporacích, ve znění zákona č. 33/2020 Sb.
+- [[225-2026|225/2026 Sb.]] Vyhláška,  kterou se mění vyhláška č. 412/2021 Sb., o rozpočtové skladbě, ve znění pozdějších předpisů
+- [[226-2026|226/2026 Sb.]] Vyhláška, kterou se mění vyhláška č. 130/2024 Sb., o stanovení obecních stavebních úřadů, ve znění pozdějších předpisů
+- [[227-2026|227/2026 Sb.]] Sdělení Českého statistického úřadu o aktualizaci Mezinárodní statistické klasifikace nemocí a přidružených zdravotních problémů (MKN-10)
+- [[228-2026|228/2026 Sb.]] Sdělení Českého statistického úřadu o aktualizaci Národní klasifikace postavení v zaměstnání (NKPZ)
+- [[229-2026|229/2026 Sb.]] Sdělení Českého statistického úřadu o aktualizaci Klasifikace ekonomických činností (CZ-NACE)
+- [[230-2026|230/2026 Sb.]] Sdělení Českého statistického úřadu o aktualizaci Klasifikace zaměstnání (CZ-ISCO)
+- [[231-2026|231/2026 Sb.]] Nařízení vlády, kterým se vydává cenový výměr regulující ceny některých pohonných hmot pro období od 1. prosince 2026 do 31. prosince 2026
+- [[232-2026|232/2026 Sb.]] Vyhláška, kterou se mění vyhláška č. 254/2015 Sb., o stanovení výše paušální náhrady pro účely rozhodování o náhradě nákladů řízení v případech podle § 151 odst. 3 občanského soudního řádu a podle § 89a exekučního řádu
+- [[233-2026|233/2026 Sb.]] Vyhláška o provedení některých ustanovení zákona o správě informací o stavbě a vystavěném prostředí týkajících se správy informací o stavbě
+- [[234-2026|234/2026 Sb.]] Sdělení Ministerstva vnitra o vyhlášení opakovaného hlasování do zastupitelstev obcí
+
+</details>
+
 ## 2026-11-23
 
 12 nových, 4 změněných.
