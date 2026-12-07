@@ -3,6 +3,121 @@
 Co se kdy změnilo ve sbírce. Zapisuje `tools/changelog.py` po každé aktualizaci;
 strojový tvar téhož je v `.zmeny/posledni.json`.
 
+## 2026-12-07
+
+14 nových, 91 změněných.
+
+- **[[32003L0063|32003L0063]]**
+- **[[32004L0024|32004L0024]]**
+- **[[32004L0027|32004L0027]]**
+- **[[32004R0726|32004R0726]]**
+- **[[32006R1902|32006R1902]]**
+- **[[32007R1394|32007R1394]]**
+- **[[32008L0029|32008L0029]]**
+- **[[32009L0035|32009L0035]]**
+- **[[32009L0120|32009L0120]]**
+- **[[32010L0084|32010L0084]]**
+- **[[32010R1235|32010R1235]]**
+- **[[32011L0062|32011L0062]]**
+- **[[32012L0026|32012L0026]]**
+- **[[32012R1027|32012R1027]]**
+- **[[32017R0745|32017R0745]]**
+- **[[32018R1718|32018R1718]]**
+- **[[32019R0005|32019R0005]]**
+- **[[32022L0642|32022L0642]]**
+- **[[32023R1182|32023R1182]]**
+- **[[32001L0083|u/2001/32001L0083.md]]**
+- **[[133-1985|133/1985 Sb.]]** Zákon České národní rady o požární ochraně — znění k 2025-08-30 (novelizuje: 425/1990 Sb., 203/1994 Sb., 40/1994 Sb., 163/1998 Sb., 237/2000 Sb., 71/2000 Sb.)
+- **[[20-1987|20/1987 Sb.]]** Zákon České národní rady o státní památkové péči — znění k 2025-07-01 (novelizuje: 242/1992 Sb., 361/1999 Sb., 132/2000 Sb., 146/2001 Sb., 320/2002 Sb., 18/2004 Sb.)
+- **[[44-1988|44/1988 Sb.]]** Zákon o ochraně a využití nerostného bohatství (horní zákon) — znění k 2025-07-01 (novelizuje: 541/1991 Sb., 168/1993 Sb., 10/1993 Sb., 366/2000 Sb., 258/2000 Sb., 132/2000 Sb.)
+- **[[61-1988|61/1988 Sb.]]** Zákon České národní rady o hornické činnosti, výbušninách a o státní báňské správě — znění k 2026-11-01 (novelizuje: 425/1990 Sb., 542/1991 Sb., 169/1993 Sb., 128/1999 Sb., 71/2000 Sb., 124/2000 Sb.)
+- **[[62-1988|62/1988 Sb.]]** Zákon České národní rady o geologických pracích — znění k 2024-01-01 (novelizuje: 543/1991 Sb., 369/1992 Sb., 366/2000 Sb., 320/2002 Sb., 18/2004 Sb., 444/2005 Sb.)
+- **[[114-1992|114/1992 Sb.]]** Zákon České národní rady o ochraně přírody a krajiny — znění k 2026-12-01 (novelizuje: 347/1992 Sb., 289/1995 Sb., 16/1997 Sb., 3/1997 Sb., 123/1998 Sb., 161/1999 Sb.)
+- **[[334-1992|334/1992 Sb.]]** Zákon České národní rady o ochraně zemědělského půdního fondu — znění k 2026-12-01 (novelizuje: 10/1993 Sb., 98/1999 Sb., 132/2000 Sb., 76/2002 Sb., 320/2002 Sb., 444/2005 Sb.)
+- **[[338-1992|338/1992 Sb.]]** Zákon České národní rady o dani z nemovitých věcí — znění k 2025-10-01 (novelizuje: 315/1993 Sb., 242/1994 Sb., 248/1995 Sb., 65/2000 Sb., 492/2000 Sb., 239/2001 Sb.)
+- **[[360-1992|360/1992 Sb.]]** Zákon České národní rady  o výkonu povolání autorizovaných architektů a o výkonu povolání autorizovaných inženýrů a techniků činných ve výstavbě — znění k 2024-01-01 (novelizuje: 164/1993 Sb., 275/1994 Sb., 224/2003 Sb., 189/2008 Sb., 153/2011 Sb., 350/2012 Sb.)
+- **[[200-1994|200/1994 Sb.]]** Zákon o zeměměřictví a o změně a doplnění některých zákonů souvisejících s jeho zavedením — znění k 2026-11-01 (novelizuje: 120/2000 Sb., 186/2001 Sb., 319/2004 Sb., 413/2005 Sb., 444/2005 Sb., 124/2008 Sb.)
+- **[[266-1994|266/1994 Sb.]]** Zákon o dráhách — znění k 2026-11-01 (novelizuje: 189/1999 Sb., 23/2000 Sb., 71/2000 Sb., 132/2000 Sb., 77/2002 Sb., 175/2002 Sb.)
+- **[[114-1995|114/1995 Sb.]]** Zákon o vnitrozemské plavbě — znění k 2026-11-01 (novelizuje: 358/1999 Sb., 320/2002 Sb., 118/2004 Sb., 186/2006 Sb., 309/2008 Sb., 124/2008 Sb.)
+- **[[177-1995|177/1995 Sb.]]** Vyhláška Ministerstva dopravy, kterou se vydává stavební a technický řád drah — znění k 2023-07-01 (novelizuje: 243/1996 Sb., 346/2000 Sb., 413/2001 Sb., 577/2004 Sb., 58/2013 Sb., 8/2015 Sb.)
+- **[[49-1997|49/1997 Sb.]]** Zákon o civilním letectví a o změně a doplnění zákona č. 455/1991 Sb., o živnostenském podnikání (živnostenský zákon), ve znění pozdějších předpisů — znění k 2026-11-01 (novelizuje: 189/1999 Sb., 146/2000 Sb., 258/2002 Sb., 167/2004 Sb., 413/2005 Sb., 225/2006 Sb.)
+- **[[82-1998|82/1998 Sb.]]** Zákon o odpovědnosti za škodu způsobenou při výkonu veřejné moci rozhodnutím nebo nesprávným úředním postupem a o změně zákona České národní rady č. 358/1992 Sb., o notářích a jejich činnosti (notářský řád) — znění k 2026-12-01 (novelizuje: 120/2001 Sb., 539/2004 Sb., 160/2006 Sb., 41/2009 Sb., 41/2011 Sb., 396/2012 Sb.)
+- **[[166-1999|166/1999 Sb.]]** Zákon o veterinární péči a o změně některých souvisejících zákonů (veterinární zákon) — znění k 2026-11-01 (novelizuje: 29/2000 Sb., 102/2001 Sb., 76/2002 Sb., 120/2002 Sb., 320/2002 Sb., 131/2003 Sb.)
+- **[[222-1999|222/1999 Sb.]]** Zákon o zajišťování obrany České republiky — znění k 2026-12-01; dotčeno: § 6a (novelizuje: 320/2002 Sb., 436/2004 Sb., 413/2005 Sb., 112/2006 Sb., 186/2006 Sb., 306/2008 Sb.)
+- **[[239-2000|239/2000 Sb.]]** Zákon o integrovaném záchranném systému a o změně některých zákonů — znění k 2025-08-19 (novelizuje: 320/2002 Sb., 20/2004 Sb., 186/2006 Sb., 306/2008 Sb., 151/2010 Sb., 375/2011 Sb.)
+- **[[100-2001|100/2001 Sb.]]** Zákon o posuzování vlivů na životní prostředí a o změně některých souvisejících zákonů (zákon o posuzování vlivů na životní prostředí) — znění k 2026-12-01 (novelizuje: 93/2004 Sb., 163/2006 Sb., 186/2006 Sb., 216/2007 Sb., 124/2008 Sb., 436/2009 Sb.)
+- **[[254-2001|254/2001 Sb.]]** Zákon o vodách a o změně některých zákonů (vodní zákon) — znění k 2026-12-01; dotčeno: § 126c (novelizuje: 76/2002 Sb., 320/2002 Sb., 274/2003 Sb., 20/2004 Sb., 444/2005 Sb., 413/2005 Sb.)
+- **[[256-2001|256/2001 Sb.]]** Zákon o pohřebnictví a o změně některých zákonů — znění k 2025-07-01 (novelizuje: 479/2001 Sb., 320/2002 Sb., 274/2003 Sb., 122/2004 Sb., 67/2006 Sb., 375/2011 Sb.)
+- **[[274-2001|274/2001 Sb.]]** Zákon o vodovodech a kanalizacích pro veřejnou potřebu a o změně některých zákonů (zákon o vodovodech a kanalizacích) — znění k 2025-07-01 (novelizuje: 320/2002 Sb., 274/2003 Sb., 167/2004 Sb., 20/2004 Sb., 76/2006 Sb., 222/2006 Sb.)
+- **[[139-2002|139/2002 Sb.]]** Zákon o pozemkových úpravách a pozemkových úřadech a o změně zákona č. 229/1991 Sb., o úpravě vlastnických vztahů k půdě a jinému zemědělskému majetku, ve znění pozdějších předpisů — znění k 2025-10-01 (novelizuje: 53/2004 Sb., 186/2006 Sb., 124/2008 Sb., 503/2012 Sb., 280/2013 Sb., 185/2016 Sb.)
+- **[[150-2002|150/2002 Sb.]]** Zákon soudní řád správní — znění k 2026-12-01 (novelizuje: 192/2003 Sb., 22/2004 Sb., 237/2004 Sb., 555/2004 Sb., 436/2004 Sb., 127/2005 Sb.)
+- **[[326-2004|326/2004 Sb.]]** Zákon o rostlinolékařské péči a o změně některých souvisejících zákonů — znění k 2026-11-01 (novelizuje: 626/2004 Sb., 444/2005 Sb., 131/2006 Sb., 249/2008 Sb., 189/2008 Sb., 291/2009 Sb.)
+- **[[499-2004|499/2004 Sb.]]** Zákon o archivnictví a spisové službě a o změně některých zákonů — znění k 2026-11-01 (novelizuje: 444/2005 Sb., 413/2005 Sb., 112/2006 Sb., 181/2007 Sb., 32/2008 Sb., 190/2009 Sb.)
+- **[[634-2004|634/2004 Sb.]]** Zákon o správních poplatcích — znění k 2026-09-01 (novelizuje: 217/2005 Sb., 228/2005 Sb., 361/2005 Sb., 553/2005 Sb., 545/2005 Sb., 357/2005 Sb.)
+- **[[107-2005|107/2005 Sb.]]** Vyhláška o školním stravování — znění k 2025-09-01 (novelizuje: 107/2008 Sb., 463/2011 Sb., 17/2015 Sb., 210/2017 Sb., 272/2021 Sb., 13/2023 Sb.)
+- **[[179-2006|179/2006 Sb.]]** Zákon o ověřování a uznávání výsledků dalšího vzdělávání a o změně některých zákonů (zákon o uznávání výsledků dalšího vzdělávání) — znění k 2023-04-01 (novelizuje: 110/2007 Sb., 362/2007 Sb., 223/2009 Sb., 375/2011 Sb., 53/2012 Sb., 471/2022 Sb.)
+- **[[261-2007|261/2007 Sb.]]** Zákon o stabilizaci veřejných rozpočtů — znění k 2025-08-01 (novelizuje: 2/2009 Sb., 281/2009 Sb., 282/2009 Sb., 292/2009 Sb., 206/2009 Sb., 366/2011 Sb.)
+- **[[416-2009|416/2009 Sb.]]** Zákon o urychlení výstavby dopravní infrastruktury — znění k 2026-12-01 (novelizuje: 209/2011 Sb., 405/2012 Sb., 178/2014 Sb., 49/2016 Sb., 194/2017 Sb., 225/2017 Sb.)
+- **[[165-2012|165/2012 Sb.]]** Zákon o podporovaných zdrojích energie a o změně některých zákonů — znění k 2026-08-01 (novelizuje: 407/2012 Sb., 310/2013 Sb., 90/2014 Sb., 131/2015 Sb., 107/2016 Sb., 190/2016 Sb.)
+- **[[201-2012|201/2012 Sb.]]** Zákon o ochraně ovzduší — znění k 2026-01-01 (novelizuje: 87/2014 Sb., 64/2014 Sb., 382/2015 Sb., 369/2016 Sb., 225/2017 Sb., 172/2018 Sb.)
+- **[[419-2012|419/2012 Sb.]]** Vyhláška o ochraně pokusných zvířat — znění k 2026-12-04 (novelizuje: 299/2014 Sb., 158/2021 Sb., 496/2025 Sb., 31/2026 Sb.)
+- **[[470-2012|470/2012 Sb.]]** Vyhláška o užívání pozemních komunikací zpoplatněných mýtným — znění k 2026-01-01 (novelizuje: 307/2015 Sb., 434/2016 Sb., 458/2017 Sb., 247/2018 Sb., 243/2019 Sb., 485/2020 Sb.)
+- **[[224-2015|224/2015 Sb.]]** Zákon o prevenci závažných havárií způsobených vybranými nebezpečnými chemickými látkami nebo chemickými směsmi a o změně zákona č. 634/2004 Sb., o správních poplatcích, ve znění pozdějších předpisů, (zákon o prevenci závažných havárií) — znění k 2025-07-01 (novelizuje: 225/2017 Sb., 284/2021 Sb., 149/2023 Sb., 218/2025 Sb., 215/2026 Sb.)
+- **[[263-2016|263/2016 Sb.]]** Zákon atomový zákon — znění k 2026-11-01 (novelizuje: 403/2020 Sb., 284/2021 Sb., 465/2023 Sb., 83/2025 Sb., 197/2026 Sb., 215/2026 Sb.)
+- **[[271-2016|271/2016 Sb.]]** Nález Ústavního soudu ze dne 28. června 2016 sp. zn. Pl. ÚS 18/15 ve věci návrhu na zrušení § 4 odst. 3 zákona č. 586/1992 Sb., o daních z příjmů, ve znění pozdějších předpisů — znění k 0000-00-00
+- **[[347-2016|347/2016 Sb.]]** Nařízení vlády o sazbách poplatků na odbornou činnost Státního úřadu pro jadernou bezpečnost — znění k 2025-07-01 (novelizuje: 273/2019 Sb., 199/2025 Sb., 241/2026 Sb.)
+- **[[480-2020|480/2020 Sb.]]** Vyhláška o užívání pozemních komunikací zpoplatněných časovým poplatkem — znění k 2026-01-01 (novelizuje: 510/2021 Sb., 367/2022 Sb., 35/2024 Sb., 353/2024 Sb., 502/2025 Sb., 246/2026 Sb.)
+- **[[541-2020|541/2020 Sb.]]** Zákon o odpadech — znění k 2025-07-01 (novelizuje: 284/2021 Sb., 149/2023 Sb., 218/2025 Sb., 215/2026 Sb.)
+- **[[583-2020|583/2020 Sb.]]** Vyhláška, kterou se stanoví podrobnosti obsahu dokumentace pro vydání společného povolení u staveb dopravní infrastruktury — znění k 2021-01-01
+- **[[283-2021|283/2021 Sb.]]** Zákon stavební zákon — znění k 2026-12-01; dotčeno: § 190a, § 194, § 194a, § 201, § 202, § 214, § 243, § 244, § 308a (novelizuje: 195/2022 Sb., 465/2023 Sb., 152/2023 Sb., 126/2024 Sb., 183/2024 Sb., 437/2024 Sb.)
+- **[[197-2022|197/2022 Sb.]]** Zákon o zvláštních postupech v oblasti územního plánování a stavebního řádu v souvislosti s ozbrojeným konfliktem na území Ukrajiny vyvolaným invazí vojsk Ruské federace — znění k 2022-07-01 (novelizuje: 215/2026 Sb.)
+- **[[308-2022|308/2022 Sb.]]** Nařízení vlády o stanovení výjimky z nepřijatelnosti žádostí o udělení oprávnění k pobytu na území České republiky podávaných na zastupitelských úřadech — znění k 2026-11-10 (novelizuje: 79/2023 Sb., 455/2023 Sb., 216/2026 Sb.)
+- **[[114-2023|114/2023 Sb.]]** Vyhláška o požadavcích na bezpečnou instalaci výrobny elektřiny využívající obnovitelné zdroje energie s instalovaným výkonem do 50 kW — znění k 2023-05-01
+- **[[148-2023|148/2023 Sb.]]** Zákon o jednotném environmentálním stanovisku — znění k 2025-08-01 (novelizuje: 465/2023 Sb., 223/2025 Sb., 249/2025 Sb.)
+- **[[149-2023|149/2023 Sb.]]** Zákon, kterým se mění některé zákony v souvislosti s přijetím zákona o jednotném environmentálním stanovisku — znění k 2025-01-01 (novelizuje: 465/2023 Sb., 215/2026 Sb.)
+- **[[130-2024|130/2024 Sb.]]** Vyhláška o stanovení obecních stavebních úřadů — znění k 2026-01-01 (novelizuje: 421/2024 Sb., 281/2025 Sb.)
+- **[[131-2024|131/2024 Sb.]]** Vyhláška o dokumentaci staveb — znění k 2024-07-01
+- **[[146-2024|146/2024 Sb.]]** Vyhláška o požadavcích na výstavbu — znění k 2026-07-01
+- **[[149-2024|149/2024 Sb.]]** Vyhláška o provedení některých ustanovení stavebního zákona — znění k 2024-07-01
+- **[[157-2024|157/2024 Sb.]]** Vyhláška o územně analytických podkladech, územně plánovací dokumentaci a jednotném standardu — znění k 2026-01-01 (novelizuje: 457/2025 Sb.)
+- **[[182-2024|182/2024 Sb.]]** Zákon, kterým se mění zákon č. 254/2001 Sb., o vodách a o změně některých zákonů (vodní zákon), ve znění pozdějších předpisů, zákon č. 114/1992 Sb., o ochraně přírody a krajiny, ve znění pozdějších předpisů, a zákon č. 465/2023 Sb., kterým se mění zákon č. 416/2009 Sb., o urychlení výstavby dopravní, vodní a energetické infrastruktury a infrastruktury elektronických komunikací (liniový zákon), ve znění pozdějších předpisů, a další související zákony — znění k 2026-12-01
+- **[[190-2024|190/2024 Sb.]]** Vyhláška o podrobnostech provozu některých informačních systémů stavební správy — znění k 2024-07-01
+- **[[227-2024|227/2024 Sb.]]** Vyhláška o rozsahu a obsahu projektové dokumentace staveb dopravní infrastruktury — znění k 2024-08-01
+- **[[413-2024|413/2024 Sb.]]** Vyhláška o zvláštní odborné způsobilosti, zkoušce vstupního vzdělávání a náležitostech osvědčení o vzdělávání úředníků územních samosprávných celků — znění k 2025-01-01 (novelizuje: 238/2026 Sb.)
+- **[[414-2024|414/2024 Sb.]]** Vyhláška o rovnocennosti vzdělání úředníků územních samosprávných celků — znění k 2026-01-01 (novelizuje: 480/2025 Sb., 239/2026 Sb.)
+- **[[421-2024|421/2024 Sb.]]** Vyhláška, kterou se mění vyhláška č. 130/2024 Sb., o stanovení obecních stavebních úřadů — znění k 2025-01-01
+- **[[55-2024|55/2024 Sb.]]** Nařízení vlády o nepřijatelnosti žádostí občanů třetích zemí o udělení oprávnění k pobytu na území České republiky podávaných na zastupitelských úřadech — znění k 2026-11-10 (novelizuje: 216/2026 Sb.)
+- **[[63-2024|63/2024 Sb.]]** Nařízení vlády o některých podrobnostech poskytování ubytování a souvisejících služeb osobám s udělenou dočasnou ochranou — znění k 2027-01-01 (novelizuje: 408/2024 Sb., 216/2026 Sb.)
+- **[[223-2025|223/2025 Sb.]]** Zákon, kterým se mění zákon č. 458/2000 Sb., o podmínkách podnikání a o výkonu státní správy v energetických odvětvích a o změně některých zákonů (energetický zákon), ve znění pozdějších předpisů, a další související zákony — znění k 2026-08-01
+- **[[249-2025|249/2025 Sb.]]** Zákon o urychlení využívání některých obnovitelných zdrojů energie a o změně souvisejících zákonů (zákon o urychlení využívání obnovitelných zdrojů energie) — znění k 2025-08-01 (novelizuje: 215/2026 Sb.)
+- **[[281-2025|281/2025 Sb.]]** Vyhláška, kterou se mění vyhláška č. 130/2024 Sb., o stanovení obecních stavebních úřadů, ve znění vyhlášky č. 421/2024 Sb. — znění k 2026-01-01
+- **[[417-2025|417/2025 Sb.]]** Nařízení vlády k provedení zákona o jednotném měsíčním hlášení zaměstnavatele — znění k 2026-01-01 (novelizuje: 235/2026 Sb.)
+- **[[457-2025|457/2025 Sb.]]** Vyhláška, kterou se mění vyhláška č. 157/2024 Sb., o územně analytických podkladech, územně plánovací dokumentaci a jednotném standardu — znění k 2026-01-01
+- **[[205-2026|205/2026 Sb.]]** Vyhláška o stanovení hodnot bodu, výše úhrad hrazených služeb, výše záloh na úhradu hrazených služeb a regulačních omezení pro rok 2027 — znění k 2026-10-30; dotčeno: § 1, § 2, § 3, § 4, § 5, § 6, § 7, § 8, § 9, § 10, § 11, § 12 a dalších 9
+- **[[215-2026|215/2026 Sb.]]** Zákon, kterým se mění zákon č. 283/2021 Sb., stavební zákon, ve znění pozdějších předpisů, a další související zákony — znění k 0000-00-00; dotčeno: Čl. I, § 1b, § 17, § 17b, § 20, § 26, § 32, § 34, § 47, § 144c, § 144d, § 194a a dalších 98
+- **[[216-2026|216/2026 Sb.]]** Nařízení vlády, kterým se mění některá nařízení vlády související s opatřeními přijatými v souvislosti s ozbrojeným konfliktem na území Ukrajiny vyvolaným invazí vojsk Ruské federace — znění k 2026-11-10; dotčeno: Čl. I, Čl. II, Čl. III, Čl. IV
+- **[[231-2026|231/2026 Sb.]]** Nařízení vlády, kterým se vydává cenový výměr regulující ceny některých pohonných hmot pro období od 1. prosince 2026 do 31. prosince 2026 — znění k 2026-12-01
+- **[[31-2026|31/2026 Sb.]]** Vyhláška, kterou se mění vyhláška č. 419/2012 Sb., o ochraně pokusných zvířat, ve znění pozdějších předpisů — znění k 2026-12-04
+
+<details><summary>Nově přidáno (14)</summary>
+
+- [[235-2026|235/2026 Sb.]] Nařízení vlády, kterým se mění nařízení vlády č. 417/2025 Sb., k provedení zákona o jednotném měsíčním hlášení zaměstnavatele
+- [[236-2026|236/2026 Sb.]] Nález Ústavního soudu sp. zn. Pl. ÚS 33/25 ve věci návrhu na zrušení obecně závazné vyhlášky obce Čelechovice na Hané č. 2/2022 o místním poplatku za zhodnocení stavebního pozemku možností jeho připojení na stavbu vodovodu nebo kanalizace, ve znění obecně závazné vyhlášky č. 1/2025
+- [[237-2026|237/2026 Sb.]] Vyhláška, kterou se mění vyhláška č. 177/1995 Sb., kterou se vydává stavební a technický řád drah, ve znění pozdějších předpisů
+- [[238-2026|238/2026 Sb.]] Vyhláška, kterou se mění vyhláška č. 413/2024 Sb., o zvláštní odborné způsobilosti, zkoušce vstupního vzdělávání a náležitostech osvědčení o vzdělávání úředníků územních samosprávných celků
+- [[239-2026|239/2026 Sb.]] Vyhláška, kterou se mění vyhláška č. 414/2024 Sb., o rovnocennosti vzdělání úředníků územních samosprávných celků, ve znění vyhlášky č. 480/2025 Sb.
+- [[240-2026|240/2026 Sb.]] Zákon o vstupu a pobytu cizinců (cizinecký zákon)
+- [[241-2026|241/2026 Sb.]] Nařízení vlády, kterým se mění nařízení vlády č. 347/2016 Sb., o sazbách poplatků na odbornou činnost Státního úřadu pro jadernou bezpečnost, ve znění pozdějších předpisů
+- [[242-2026|242/2026 Sb.]] Sdělení Ministerstva zahraničních věcí o sjednání Dohody mezi Ministerstvem školství, mládeže a tělovýchovy České republiky a Ministerstvem školství Mongolska o spolupráci v oblasti školství
+- [[243-2026|243/2026 Sb.]] Sdělení Ministerstva vnitra o vyhlášení nových a doplňovacích voleb
+- [[244-2026|244/2026 Sb.]] Sdělení Ministerstva zahraničních věcí o sjednání Dohody mezi vládou České republiky a vládou Vietnamské socialistické republiky o spolupráci v oblasti školství
+- [[245-2026|245/2026 Sb.]] Vyhláška, kterou se mění vyhláška č. 470/2012 Sb., o užívání pozemních komunikací zpoplatněných mýtným, ve znění pozdějších předpisů
+- [[246-2026|246/2026 Sb.]] Vyhláška, kterou se mění vyhláška č. 480/2020 Sb., o užívání pozemních komunikací zpoplatněných časovým poplatkem, ve znění pozdějších předpisů
+- [[247-2026|247/2026 Sb.]] Vyhláška, kterou se mění vyhláška č. 107/2005 Sb., o školním stravování, ve znění pozdějších předpisů
+- [[248-2026|248/2026 Sb.]] Sdělení Českého úřadu zeměměřického a katastrálního Seznam katastrálních pracovišť katastrálních úřadů, jejich názvy, sídla a územní obvody, ve kterých vykonávají působnost příslušného katastrálního úřadu k 1. únoru 2027
+
+</details>
+
 ## 2026-11-30
 
 11 nových, 15 změněných.

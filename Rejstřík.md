@@ -5,7 +5,7 @@ tags:
 
 # Rejstřík předpisů
 
-Celkem 27,141 předpisů, z toho 10,372 zrušených — ty jsou označené ~~přeškrtnutím~~ a datem. **Nepracuj s nimi jako s platným právem.**
+Celkem 27,155 předpisů, z toho 10,387 zrušených — ty jsou označené ~~přeškrtnutím~~ a datem. **Nepracuj s nimi jako s platným právem.**
 
 Generuje `tools/rejstrik.py`, needituj ručně.
 
@@ -247,6 +247,20 @@ Nejnovější změny jsou v [[CHANGELOG]].
 - [[232-2026|232/2026 Sb.]] Vyhláška, kterou se mění vyhláška č. 254/2015 Sb., o stanovení výše paušální náhrady pro účely rozhodování o náhradě nákladů řízení v případech podle § 151 odst. 3 občanského soudního řádu a podle § 89a exekučního řádu
 - [[233-2026|233/2026 Sb.]] Vyhláška o provedení některých ustanovení zákona o správě informací o stavbě a vystavěném prostředí týkajících se správy informací o stavbě
 - [[234-2026|234/2026 Sb.]] Sdělení Ministerstva vnitra o vyhlášení opakovaného hlasování do zastupitelstev obcí
+- [[235-2026|235/2026 Sb.]] Nařízení vlády, kterým se mění nařízení vlády č. 417/2025 Sb., k provedení zákona o jednotném měsíčním hlášení zaměstnavatele
+- [[236-2026|236/2026 Sb.]] Nález Ústavního soudu sp. zn. Pl. ÚS 33/25 ve věci návrhu na zrušení obecně závazné vyhlášky obce Čelechovice na Hané č. 2/2022 o místním poplatku za zhodnocení stavebního pozemku možností jeho připojení na stavbu vodovodu nebo kanalizace, ve znění obecně závazné vyhlášky č. 1/2025
+- [[237-2026|237/2026 Sb.]] Vyhláška, kterou se mění vyhláška č. 177/1995 Sb., kterou se vydává stavební a technický řád drah, ve znění pozdějších předpisů
+- [[238-2026|238/2026 Sb.]] Vyhláška, kterou se mění vyhláška č. 413/2024 Sb., o zvláštní odborné způsobilosti, zkoušce vstupního vzdělávání a náležitostech osvědčení o vzdělávání úředníků územních samosprávných celků
+- [[239-2026|239/2026 Sb.]] Vyhláška, kterou se mění vyhláška č. 414/2024 Sb., o rovnocennosti vzdělání úředníků územních samosprávných celků, ve znění vyhlášky č. 480/2025 Sb.
+- [[240-2026|240/2026 Sb.]] Zákon o vstupu a pobytu cizinců (cizinecký zákon)
+- [[241-2026|241/2026 Sb.]] Nařízení vlády, kterým se mění nařízení vlády č. 347/2016 Sb., o sazbách poplatků na odbornou činnost Státního úřadu pro jadernou bezpečnost, ve znění pozdějších předpisů
+- ~~[[242-2026|242/2026 Sb.]]~~ Sdělení Ministerstva zahraničních věcí o sjednání Dohody mezi Ministerstvem školství, mládeže a tělovýchovy České republiky a Ministerstvem školství Mongolska o spolupráci v oblasti školství — *zrušeno 2028-12-31*
+- [[243-2026|243/2026 Sb.]] Sdělení Ministerstva vnitra o vyhlášení nových a doplňovacích voleb
+- ~~[[244-2026|244/2026 Sb.]]~~ Sdělení Ministerstva zahraničních věcí o sjednání Dohody mezi vládou České republiky a vládou Vietnamské socialistické republiky o spolupráci v oblasti školství — *zrušeno 2029-12-31*
+- [[245-2026|245/2026 Sb.]] Vyhláška, kterou se mění vyhláška č. 470/2012 Sb., o užívání pozemních komunikací zpoplatněných mýtným, ve znění pozdějších předpisů
+- [[246-2026|246/2026 Sb.]] Vyhláška, kterou se mění vyhláška č. 480/2020 Sb., o užívání pozemních komunikací zpoplatněných časovým poplatkem, ve znění pozdějších předpisů
+- [[247-2026|247/2026 Sb.]] Vyhláška, kterou se mění vyhláška č. 107/2005 Sb., o školním stravování, ve znění pozdějších předpisů
+- [[248-2026|248/2026 Sb.]] Sdělení Českého úřadu zeměměřického a katastrálního Seznam katastrálních pracovišť katastrálních úřadů, jejich názvy, sídla a územní obvody, ve kterých vykonávají působnost příslušného katastrálního úřadu k 1. únoru 2027
 
 ## 2025
 
@@ -530,7 +544,7 @@ Nejnovější změny jsou v [[CHANGELOG]].
 - [[278-2025|278/2025 Sb.]] Zákon, kterým se mění zákon č. 18/2004 Sb., o uznávání odborné kvalifikace a jiné způsobilosti státních příslušníků členských států Evropské unie a některých příslušníků jiných států a o změně některých zákonů (zákon o uznávání odborné kvalifikace), ve znění pozdějších předpisů
 - [[279-2025|279/2025 Sb.]] Sdělení Ministerstva vnitra o opravě tiskové chyby v nálezu Ústavního soudu č. 257/2025 Sb., sp. zn. Pl. ÚS 22/24 ve věci návrhu na zrušení některých ustanovení zákona č. 349/2023 Sb., kterým se mění některé zákony v souvislosti s konsolidací veřejných rozpočtů, resp. zákona č. 187/2016 Sb., o dani z hazardních her, ve znění pozdějších předpisů, zákona č. 13/1997 Sb., o pozemních komunikacích, ve znění pozdějších předpisů, zákona č. 563/1991 Sb., o účetnictví, ve znění pozdějších předpisů, zákona č. 93/2009 Sb., o auditorech a o změně některých zákonů (zákon o auditorech), ve znění pozdějších předpisů, a zákona č. 256/2004 Sb., o podnikání na kapitálovém trhu, ve znění pozdějších předpisů
 - [[280-2025|280/2025 Sb.]] Zákon, kterým se mění některé zákony v oblasti finančního trhu v souvislosti s úpravou činnosti poboček zahraničních bank z jiných než členských států, úpravou některých přestupků a v souvislosti s posílením pravomocí orgánu dohledu a jeho nezávislosti
-- [[281-2025|281/2025 Sb.]] Vyhláška, kterou se mění vyhláška č. 130/2024 Sb., o stanovení obecních stavebních úřadů, ve znění vyhlášky č. 421/2024 Sb.
+- ~~[[281-2025|281/2025 Sb.]]~~ Vyhláška, kterou se mění vyhláška č. 130/2024 Sb., o stanovení obecních stavebních úřadů, ve znění vyhlášky č. 421/2024 Sb. — *zrušeno 2027-01-01*
 - [[282-2025|282/2025 Sb.]] Zákon, kterým se mění zákon č. 96/2004 Sb., o podmínkách získávání a uznávání způsobilosti k výkonu nelékařských zdravotnických povolání a k výkonu činností souvisejících s poskytováním zdravotní péče a o změně některých souvisejících zákonů (zákon o nelékařských zdravotnických povoláních), ve znění pozdějších předpisů
 - [[283-2025|283/2025 Sb.]] Vyhláška o dokladech potvrzujících nabytá práva, které je třeba předložit současně s dokladem o dosažené kvalifikaci všeobecné sestry nebo porodní asistentky
 - [[284-2025|284/2025 Sb.]] Sdělení Ministerstva zahraničních věcí o přijetí změny článku 12.1 Dohody o založení Evropské banky pro obnovu a rozvoj
@@ -706,7 +720,7 @@ Nejnovější změny jsou v [[CHANGELOG]].
 - [[454-2025|454/2025 Sb.]] Vyhláška, kterou se mění vyhláška č. 528/2005 Sb., o fyzické bezpečnosti a certifikaci technických prostředků, ve znění pozdějších předpisů
 - [[455-2025|455/2025 Sb.]] Vyhláška, kterou se mění vyhláška č. 275/2022 Sb., o administrativní bezpečnosti a o registrech utajovaných informací, ve znění vyhlášky č. 364/2024 Sb.
 - [[456-2025|456/2025 Sb.]] Nařízení vlády o seznamu psychomodulačních látek
-- [[457-2025|457/2025 Sb.]] Vyhláška, kterou se mění vyhláška č. 157/2024 Sb., o územně analytických podkladech, územně plánovací dokumentaci a jednotném standardu
+- ~~[[457-2025|457/2025 Sb.]]~~ Vyhláška, kterou se mění vyhláška č. 157/2024 Sb., o územně analytických podkladech, územně plánovací dokumentaci a jednotném standardu  — *zrušeno 2027-01-01*
 - [[458-2025|458/2025 Sb.]] Vyhláška,  kterou se mění vyhláška č. 69/2024 Sb., k provedení zákona o pojištění odpovědnosti z provozu vozidla
 - [[459-2025|459/2025 Sb.]] Nařízení vlády,  kterým se mění nařízení vlády č. 9/2002 Sb., kterým se stanoví technické požadavky na výrobky z hlediska emisí hluku, ve znění pozdějších předpisů
 - [[460-2025|460/2025 Sb.]] Vyhláška o vymezení rozsahu činností asistence v bydlení
@@ -969,8 +983,8 @@ ke službě v bezpečnostních sborech
 - [[127-2024|127/2024 Sb.]] Vyhláška, kterou se mění vyhláška Ministerstva průmyslu a obchodu č. 345/2002 Sb., kterou se stanoví měřidla k povinnému ověřování a měřidla podléhající schválení typu, ve znění pozdějších předpisů
 - [[128-2024|128/2024 Sb.]] Sdělení Ministerstva práce a sociálních věcí o rozšíření závaznosti kolektivní smlouvy vyššího stupně
 - [[129-2024|129/2024 Sb.]] Vyhláška, kterou se mění vyhláška č. 306/2012 Sb., o podmínkách předcházení vzniku a šíření infekčních onemocnění a o hygienických požadavcích na provoz zdravotnických zařízení a vybraných zařízení sociálních služeb, ve znění pozdějších předpisů
-- [[130-2024|130/2024 Sb.]] Vyhláška o stanovení obecních stavebních úřadů
-- [[131-2024|131/2024 Sb.]] Vyhláška o dokumentaci staveb
+- ~~[[130-2024|130/2024 Sb.]]~~ Vyhláška o stanovení obecních stavebních úřadů — *zrušeno 2027-01-01*
+- ~~[[131-2024|131/2024 Sb.]]~~ Vyhláška o dokumentaci staveb — *zrušeno 2027-01-01*
 - [[132-2024|132/2024 Sb.]] Sdělení Ministerstva práce a sociálních věcí o uložení kolektivní smlouvy vyššího stupně
 - [[133-2024|133/2024 Sb.]] Sdělení Ministerstva zahraničních věcí o sjednání Dohody č. 3 mezi vládou České republiky, zastoupenou Ministerstvem financí, a vládou Švýcarské konfederace, zastoupenou Federálním úřadem pro spravedlnost, týkající se sdílení zabraných výnosů a majetku z trestné činnosti
 - [[134-2024|134/2024 Sb.]] Nařízení vlády, kterým se mění nařízení vlády č. 5/2023 Sb., o kompenzacích poskytovaných na dodávku elektřiny a plynu za stanovené ceny, ve znění pozdějších předpisů
@@ -985,10 +999,10 @@ ke službě v bezpečnostních sborech
 - [[143-2024|143/2024 Sb.]] Sdělení Ministerstva zahraničních věcí o sjednání Dohody mezi vládou České republiky a vládou Republiky Uzbekistán o zrušení vízové povinnosti pro držitele diplomatických pasů
 - [[144-2024|144/2024 Sb.]] Nález Ústavního soudu sp. zn. Pl. ÚS 52/23 ve věci návrhu na zrušení § 29 odst. 1 zákona č. 89/2012 Sb., občanský zákoník, § 21 a 23 zákona č. 373/2011 Sb., o specifických zdravotních službách, ve znění zákona č. 202/2017 Sb., a vyslovení neústavnosti § 62 odst. 1 a § 72 odst. 3 a 5 zákona č. 301/2000 Sb., o matrikách, jménu a příjmení a o změně některých souvisejících zákonů, ve znění účinném do 31. 12. 2023
 - [[145-2024|145/2024 Sb.]] Vyhláška, kterou se mění vyhláška č. 520/2005 Sb., o rozsahu hotových výdajů a ušlého výdělku, které správní orgán hradí jiným osobám, a o výši paušální částky nákladů řízení, ve znění vyhlášky č. 112/2017 Sb.
-- [[146-2024|146/2024 Sb.]] Vyhláška o požadavcích na výstavbu
+- ~~[[146-2024|146/2024 Sb.]]~~ Vyhláška o požadavcích na výstavbu — *zrušeno 2027-01-01*
 - [[147-2024|147/2024 Sb.]] Rozhodnutí prezidenta republiky o vyhlášení voleb do Senátu Parlamentu České republiky a o vyhlášení voleb do zastupitelstev krajů
 - [[148-2024|148/2024 Sb.]] Sdělení Státní volební komise o vyhlášení a uveřejnění celkových výsledků voleb do Evropského parlamentu konaných na území České republiky ve dnech 7. a 8. června 2024
-- [[149-2024|149/2024 Sb.]] Vyhláška o provedení některých ustanovení stavebního zákona
+- ~~[[149-2024|149/2024 Sb.]]~~ Vyhláška o provedení některých ustanovení stavebního zákona — *zrušeno 2027-01-01*
 - [[150-2024|150/2024 Sb.]] Vyhláška, kterou se mění vyhláška č. 189/2015 Sb., o postupu při služebním hodnocení vojáků a jeho hlediscích
 - [[151-2024|151/2024 Sb.]] Vyhláška o stanovení přírodních léčebných lázní Frymburk
 - [[152-2024|152/2024 Sb.]] Zákon o mimořádném odpuštění penále z pojistného na veřejné zdravotní pojištění
@@ -996,7 +1010,7 @@ ke službě v bezpečnostních sborech
 - [[154-2024|154/2024 Sb.]] Vyhláška o požadavcích na strukturu a náležitosti záznamů o poskytnutí a využití údajů a o přístupu do informačního systému veřejné správy
 - [[155-2024|155/2024 Sb.]] Sdělení Energetického regulačního úřadu o vydání cenového rozhodnutí
 - [[156-2024|156/2024 Sb.]] Vyhláška, kterou se mění vyhláška č. 408/2015 Sb., o Pravidlech trhu s elektřinou, ve znění pozdějších předpisů, a vyhláška č. 6/2024 Sb., kterou se mění vyhláška č. 408/2015 Sb., o Pravidlech trhu s elektřinou, ve znění pozdějších předpisů, a vyhláška č. 490/2021 Sb., kterou se mění vyhláška č. 408/2015 Sb., o Pravidlech trhu s elektřinou, ve znění pozdějších předpisů
-- [[157-2024|157/2024 Sb.]] Vyhláška o územně analytických podkladech, územně plánovací dokumentaci a jednotném standardu
+- ~~[[157-2024|157/2024 Sb.]]~~ Vyhláška o územně analytických podkladech, územně plánovací dokumentaci a jednotném standardu — *zrušeno 2027-01-01*
 - [[158-2024|158/2024 Sb.]] Nařízení vlády o stanovení seznamu států, u jejichž občanů se nevyžaduje k zaměstnání nebo výkonu práce povolení k zaměstnání, zaměstnanecká karta, karta vnitropodnikově převedeného zaměstnance nebo modrá karta
 - [[159-2024|159/2024 Sb.]] Sdělení Ministerstva vnitra o vyhlášení nových voleb do zastupitelstev obcí
 - [[160-2024|160/2024 Sb.]] Vyhláška o hygienických požadavcích na prostory a provoz zařízení a provozoven pro výchovu a vzdělávání dětí a mladistvých a dětských skupin
@@ -1029,7 +1043,7 @@ ke službě v bezpečnostních sborech
 - [[187-2024|187/2024 Sb.]] Nařízení vlády, kterým se mění nařízení vlády č. 220/2019 Sb., o maximálním počtu žádostí o vízum k pobytu nad 90 dnů za účelem podnikání, žádostí o povolení k dlouhodobému pobytu za účelem investování a žádostí o zaměstnaneckou kartu, které lze podat na zastupitelském úřadu, ve znění pozdějších předpisů
 - [[188-2024|188/2024 Sb.]] Vyhláška, kterou se mění vyhláška č. 260/2023 Sb., o stanovení podmínek zdravotní způsobilosti osob k provozování dráhy a drážní dopravy
 - ~~[[189-2024|189/2024 Sb.]]~~ Vyhláška, kterou se mění vyhláška č. 454/2002 Sb., kterou se stanoví doklady pro výběr, postup při výběru a vzor osobního dotazníku uchazeče o povolání do služebního poměru vojáka z povolání, ve znění pozdějších předpisů — *zrušeno 2025-07-01*
-- [[190-2024|190/2024 Sb.]] Vyhláška o podrobnostech provozu některých informačních systémů stavební správy
+- ~~[[190-2024|190/2024 Sb.]]~~ Vyhláška o podrobnostech provozu některých informačních systémů stavební správy — *zrušeno 2027-01-01*
 - [[191-2024|191/2024 Sb.]] Sdělení Státní volební komise o vyhlášení a uveřejnění celkových výsledků nových a dodatečných voleb do zastupitelstev obcí konaných dne 22. června 2024
 - [[192-2024|192/2024 Sb.]] Vyhláška, kterou se mění vyhláška č. 389/2011 Sb., o provedení některých ustanovení zákona o pomoci v hmotné nouzi, ve znění vyhlášky č. 277/2022 Sb., vyhláška č. 410/2023 Sb., o stanovení elektronické komunikace pro účely humanitární dávky, a vyhláška č. 411/2023 Sb., o stanovení elektronické komunikace v oblasti státní sociální podpory
 - [[193-2024|193/2024 Sb.]] Nařízení vlády, kterým se mění nařízení vlády č. 262/2012 Sb., o stanovení zranitelných oblastí a akčním programu, ve znění pozdějších předpisů
@@ -1066,7 +1080,7 @@ ke službě v bezpečnostních sborech
 - [[224-2024|224/2024 Sb.]] Nařízení vlády, kterým se mění nařízení vlády č. 481/2012 Sb., o omezení používání některých nebezpečných látek v elektrických a elektronických zařízeních, ve znění pozdějších předpisů
 - [[225-2024|225/2024 Sb.]] Nález Ústavního soudu sp. zn. Pl. ÚS 32/23 ve věci návrhu na zrušení některých ustanovení zákona č. 115/2001 Sb., o podpoře sportu, ve znění pozdějších předpisů, některých ustanovení zákona č. 234/2014 Sb., o státní službě, ve znění pozdějších předpisů, některých ustanovení zákona č. 236/1995 Sb., o platu a dalších náležitostech spojených s výkonem funkce představitelů státní moci a některých státních orgánů a soudců a poslanců Evropského parlamentu, ve znění pozdějších předpisů, a zákona č. 49/2023 Sb., kterým se mění zákon č. 115/2001 Sb., o podpoře sportu, ve znění pozdějších předpisů, a některé další zákony
 - [[226-2024|226/2024 Sb.]] Sdělení Ministerstva vnitra o vyhlášení nových a dodatečných voleb
-- [[227-2024|227/2024 Sb.]] Vyhláška o rozsahu a obsahu projektové dokumentace staveb dopravní infrastruktury
+- ~~[[227-2024|227/2024 Sb.]]~~ Vyhláška o rozsahu a obsahu projektové dokumentace staveb dopravní infrastruktury — *zrušeno 2027-01-01*
 - [[228-2024|228/2024 Sb.]] Nařízení vlády o započitatelných nákladech na bydlení a ubytování pro účely stanovení nároku na humanitární dávku a její výše
 - [[229-2024|229/2024 Sb.]] Sdělení Energetického regulačního úřadu o vydání cenových rozhodnutí
 - [[230-2024|230/2024 Sb.]] Zákon, kterým se mění zákon č. 262/2006 Sb., zákoník práce, ve znění pozdějších předpisů, a některé další zákony
@@ -1260,7 +1274,7 @@ ke službě v bezpečnostních sborech
 - [[418-2024|418/2024 Sb.]] Nařízení vlády o stanovení lázeňského místa Teplice a statutu lázeňského místa Teplice
 - [[419-2024|419/2024 Sb.]] Nařízení vlády, kterým se mění nařízení vlády č. 463/2013 Sb., o seznamech návykových látek, ve znění pozdějších předpisů
 - [[420-2024|420/2024 Sb.]] Vyhláška o formátu a struktuře podání Finančnímu analytickému úřadu obsahujícího informace o kontaktní osobě
-- [[421-2024|421/2024 Sb.]] Vyhláška, kterou se mění vyhláška č. 130/2024 Sb., o stanovení obecních stavebních úřadů
+- ~~[[421-2024|421/2024 Sb.]]~~ Vyhláška, kterou se mění vyhláška č. 130/2024 Sb., o stanovení obecních stavebních úřadů — *zrušeno 2027-01-01*
 - [[422-2024|422/2024 Sb.]] Sdělení Českého statistického úřadu o aktualizaci číselníku Seznam zboží, které není určeno pro zjednodušené vykazování do systému Intrastat (ZJEDVYK)
 - [[423-2024|423/2024 Sb.]] Sdělení Českého statistického úřadu o aktualizaci číselníku Seznam vybraného zboží s doplňkovými statistickými znaky (DOPL_KN)
 - [[424-2024|424/2024 Sb.]] Sdělení Českého statistického úřadu o aktualizaci Číselníku zemí (CZEM)
@@ -1486,7 +1500,7 @@ ke službě v bezpečnostních sborech
 - [[111-2023|111/2023 Sb.]] Sdělení Ministerstva školství, mládeže a tělovýchovy o vyhlášení aktualizovaného seznamu výzkumných organizací schválených pro přijímání výzkumných pracovníků ze třetích zemí
 - ~~[[112-2023|112/2023 Sb.]]~~ Vyhláška, kterou se mění vyhláška č. 457/2020 Sb., o formulářových podáních pro daň z přidané hodnoty, ve znění vyhlášky č. 358/2021 Sb., a vyhláška č. 525/2020 Sb., o formulářových podáních pro daně z příjmů, ve znění pozdějších předpisů — *zrušeno 2026-01-01*
 - ~~[[113-2023|113/2023 Sb.]]~~ Nařízení vlády, kterým se mění nařízení vlády č. 187/2018 Sb., o vyhlášení evropsky významných lokalit zařazených do evropského seznamu, ve znění nařízení vlády č. 152/2022 Sb. — *zrušeno 2026-09-30*
-- [[114-2023|114/2023 Sb.]] Vyhláška o požadavcích na bezpečnou instalaci výrobny elektřiny využívající obnovitelné zdroje energie s instalovaným výkonem do 50 kW
+- ~~[[114-2023|114/2023 Sb.]]~~ Vyhláška o požadavcích na bezpečnou instalaci výrobny elektřiny využívající obnovitelné zdroje energie s instalovaným výkonem do 50 kW — *zrušeno 2027-01-01*
 - [[115-2023|115/2023 Sb.]] Sdělení Ministerstva pro místní rozvoj o rozhodnutí o pověření provozovatelů jednotlivých částí informačního systému o veřejných zakázkách
 - [[116-2023|116/2023 Sb.]] Sdělení Ministerstva vnitra o vyhlášení nových voleb do zastupitelstev obcí
 - [[117-2023|117/2023 Sb.]] Sdělení Národní rozpočtové rady o výši dluhu sektoru veřejných institucí po odečtení rezervy peněžních prostředků při financování státního dluhu
@@ -1520,7 +1534,7 @@ ke službě v bezpečnostních sborech
 - [[145-2023|145/2023 Sb.]] Vyhláška, kterou se mění vyhláška č. 289/2007 Sb., o veterinárních a hygienických požadavcích na živočišné produkty, které nejsou upraveny přímo použitelnými předpisy Evropských společenství, ve znění pozdějších předpisů
 - [[146-2023|146/2023 Sb.]] Vyhláška, kterou se mění vyhláška č. 309/2011 Sb., o stanovení podmínek vyšetřování skotu na bovinní spongiformní encefalopatii v rámci prohlídky jatečných zvířat a masa, ve znění vyhlášky č. 136/2013 Sb.
 - [[147-2023|147/2023 Sb.]] Vyhláška, kterou se mění vyhláška č. 464/2012 Sb., o stanovení specifikace jednotlivých základních služeb a základních kvalitativních požadavků na jejich poskytování, ve znění vyhlášky č. 203/2016 Sb.
-- [[148-2023|148/2023 Sb.]] Zákon o jednotném environmentálním stanovisku
+- ~~[[148-2023|148/2023 Sb.]]~~ Zákon o jednotném environmentálním stanovisku — *zrušeno 2028-01-01*
 - [[149-2023|149/2023 Sb.]] Zákon, kterým se mění některé zákony v souvislosti s přijetím zákona o jednotném environmentálním stanovisku
 - [[150-2023|150/2023 Sb.]] Zákon, kterým se mění zákon č. 361/2000 Sb., o provozu na pozemních komunikacích a o změnách některých zákonů (zákon o silničním provozu), ve znění pozdějších předpisů, a zákon č. 220/2021 Sb., kterým se mění zákon č. 141/1961 Sb., o trestním řízení soudním (trestní řád), ve znění pozdějších předpisů, zákon č. 40/2009 Sb., trestní zákoník, ve znění pozdějších předpisů, zákon č. 257/2000 Sb., o Probační a mediační službě a o změně zákona č. 2/1969 Sb., o zřízení ministerstev a jiných ústředních orgánů státní správy České republiky, ve znění pozdějších předpisů, zákona č. 65/1965 Sb., zákoník práce, ve znění pozdějších předpisů a zákona č. 359/1999 Sb., o sociálně-právní ochraně dětí (zákon o Probační a mediační službě), ve znění pozdějších předpisů, a některé další zákony
 - [[151-2023|151/2023 Sb.]] Zákon, kterým se mění zákon č. 251/2021 Sb., kterým se mění zákon č. 248/2000 Sb., o podpoře regionálního rozvoje, ve znění pozdějších předpisů, a další související zákony
@@ -3574,7 +3588,7 @@ ke službě v bezpečnostních sborech
 - [[580-2020|580/2020 Sb.]] Nařízení vlády, kterým se pro účely příspěvku na bydlení ze státní sociální podpory pro rok 2021 stanoví výše nákladů srovnatelných s nájemným, částek, které se započítávají za pevná paliva, a částek normativních nákladů na bydlení
 - [[581-2020|581/2020 Sb.]] Vyhláška, kterou se mění vyhláška č. 191/2017 Sb., o náležitostech podání a formulářů elektronických podání v insolvenčním řízení a o změně vyhlášky č. 311/2007 Sb., o jednacím řádu pro insolvenční řízení a kterou se provádějí některá ustanovení insolvenčního zákona, ve znění vyhlášky č. 131/2019 Sb.
 - [[582-2020|582/2020 Sb.]] Vyhláška o rozsahu, formě a způsobu předávání informací pro zajištění srovnávacího nástroje
-- [[583-2020|583/2020 Sb.]] Vyhláška, kterou se stanoví podrobnosti obsahu dokumentace pro vydání společného povolení u staveb dopravní infrastruktury
+- ~~[[583-2020|583/2020 Sb.]]~~ Vyhláška, kterou se stanoví podrobnosti obsahu dokumentace pro vydání společného povolení u staveb dopravní infrastruktury — *zrušeno 2027-01-01*
 - [[584-2020|584/2020 Sb.]] Zákon, kterým se mění zákon č. 353/2003 Sb., o spotřebních daních, ve znění pozdějších předpisů, a zákon č. 461/2020 Sb., o kompenzačním bonusu v souvislosti se zákazem nebo omezením podnikatelské činnosti v souvislosti s výskytem koronaviru SARS CoV-2
 - [[585-2020|585/2020 Sb.]] Zákon, kterým se mění zákon č. 96/2004 Sb., o podmínkách získávání a uznávání způsobilosti k výkonu nelékařských zdravotnických povolání a k výkonu činností souvisejících s poskytováním zdravotní péče a o změně některých souvisejících zákonů (zákon o nelékařských zdravotnických povoláních), ve znění pozdějších předpisů
 - [[586-2020|586/2020 Sb.]] Zákon, kterým se mění zákon č. 161/2020 Sb., o některých úpravách v oblasti zaměstnanosti v souvislosti s mimořádnými opatřeními při epidemii v roce 2020 a o změně zákona č. 435/2004 Sb., o zaměstnanosti, ve znění pozdějších předpisů
@@ -18089,7 +18103,7 @@ ke službě v bezpečnostních sborech
 - [[335-1992|335/1992 Sb.]] Sdělení federálního ministerstva zahraničních věcí o sjednání Ujednání o zrušení vízové povinnosti mezi Českou a Slovenskou Federativní Republikou a Španělským královstvím
 - [[336-1992|336/1992 Sb.]] Zákon Slovenskej národnej rady o banskej činnosti, výbušninách a o štátnej banskej správe (úplné znenie, ako vyplýva zo zmien a doplnení vykonaných zákonom Slovenskej národnej rady č. 499/1991 Zb.)
 - ~~[[337-1992|337/1992 Sb.]]~~ Zákon České národní rady o správě daní a poplatků — *zrušeno 2011-01-01*
-- [[338-1992|338/1992 Sb.]] Zákon České národní rady  o dani z nemovitostí
+- [[338-1992|338/1992 Sb.]] Zákon České národní rady o dani z nemovitých věcí
 - ~~[[339-1992|339/1992 Sb.]]~~ Zákon České národní rady o dani silniční — *zrušeno 1993-01-01*
 - ~~[[340-1992|340/1992 Sb.]]~~ Vyhláška Českého báňského úřadu o požadavcích na kvalifikaci a odbornou způsobilost a o ověřování odborné způsobilosti pracovníků k hornické činnosti a činnosti prováděné hornickým způsobem a o změně některých předpisů vydaných Českým báňským úřadem k zajištění bezpečnosti a ochrany zdraví při práci a bezpečnosti provozu při hornické činnosti a činnosti prováděné hornickým způsobem — *zrušeno 2005-08-01*
 - ~~[[341-1992|341/1992 Sb.]]~~ Vyhláška Českého báňského úřadu o báňské záchranné službě — *zrušeno 2002-01-01*
@@ -19870,7 +19884,7 @@ ke službě v bezpečnostních sborech
 - [[59-1988|59/1988 Sb.]] Vyhláška federálního ministerstva financí o vydání pamětních stříbrných stokorun k 100. výročí narození Martina Benky
 - [[60-1988|60/1988 Sb.]] Zákon České národní rady o změnách v organizaci a působnosti ministerstev a jiných ústředních orgánů státní správy České socialistické republiky
 - [[61-1988|61/1988 Sb.]] Zákon České národní rady o hornické činnosti, výbušninách a o státní báňské správě
-- [[62-1988|62/1988 Sb.]] Zákon České národní rady  o geologických pracích a o Českém geologickém úřadu
+- [[62-1988|62/1988 Sb.]] Zákon České národní rady o geologických pracích
 - ~~[[63-1988|63/1988 Sb.]]~~ Uznesenie Predsedníctva Slovenskej národnej rady o vyhlásení doplňovacích volieb do Východoslovenského krajského národného výboru vo volebných obvodoch č. 72 - Prešov a č. 73 - Prešov — *zrušeno 1990-08-29*
 - [[64-1988|64/1988 Sb.]] Vyhláška ministerstva vnitra České socialistické republiky, kterou se mění a doplňuje vyhláška ministerstva vnitra České socialistické republiky č. 118/1971 Sb., o hospodaření sběrnými surovinami, ve znění vyhlášky č. 109/1974 Sb. a vyhlášky č. 137/1978 Sb.
 - ~~[[65-1988|65/1988 Sb.]]~~ Vyhláška Ministerstva školstva, mládeže a telesnej výchovy Slovenskej socialistickej republiky o športových školách a stredných odborných učilištiach s triedami s vrcholovou športovou prípravou — *zrušeno 1993-01-02*

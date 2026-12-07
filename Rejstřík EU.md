@@ -845,7 +845,7 @@ Předpisy, které pozbyly platnosti, jsou ~~přeškrtnuté~~ s datem. **Nepracuj
 - ~~[[32023R1129|32023R1129]]~~ NAŘÍZENÍ KOMISE (EU) 2023/1129 ze dne 2. června 2023, kterým se stanoví zákaz rybolovu kranase v oblasti 8c pl — *pozbylo platnosti 2023-12-31*
 - [[32023R1132|32023R1132]] NAŘÍZENÍ KOMISE (EU) 2023/1132 ze dne 8. června 2023, kterým se mění nařízení Evropského parlamentu a Rady (ES
 - [[32023R1141|32023R1141]] NAŘÍZENÍ KOMISE (EU) 2023/1141 ze dne 1. června 2023 o neschválení určitých zdravotních tvrzení při označování
-- [[32023R1182|32023R1182]] NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (EU) 2023/1182 ze dne 14. června 2023 o zvláštních pravidlech týkajících
+- ~~[[32023R1182|32023R1182]]~~ NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (EU) 2023/1182 ze dne 14. června 2023 o zvláštních pravidlech týkajících — *pozbylo platnosti 2028-12-23*
 - [[32023R1190|32023R1190]] NAŘÍZENÍ RADY (EU) 2023/1190 ze dne 16. června 2023, kterým se mění nařízení (EU) 2021/2278, kterým se pozasta
 - [[32023R1191|32023R1191]] NAŘÍZENÍ RADY (EU) 2023/1191 ze dne 16. června 2023, kterým se mění nařízení (EU) 2021/2283 o otevření a způso
 - [[32023R1199|32023R1199]] NAŘÍZENÍ KOMISE (EU) 2023/… ze dne 21. června 2023, kterým se opravují některá jazyková znění nařízení Evropsk
@@ -1009,7 +1009,7 @@ Předpisy, které pozbyly platnosti, jsou ~~přeškrtnuté~~ s datem. **Nepracuj
 - [[32022L0431|32022L0431]] SMĚRNICE EVROPSKÉHO PARLAMENTU A RADY (EU) 2022/431 ze dne 9. března 2022, kterou se mění směrnice 2004/37/ES 
 - [[32022L0542|32022L0542]] SMĚRNICE RADY (EU) 2022/542 ze dne 5. dubna 2022, kterou se mění směrnice 2006/112/ES a (EU) 2020/285, pokud j
 - [[32022L0543|32022L0543]] SMĚRNICE RADY (EU) 2022/543 ze dne 5. dubna 2022, kterou se mění směrnice 2008/118/ES a (EU) 2020/262, pokud j
-- [[32022L0642|32022L0642]] SMĚRNICE EVROPSKÉHO PARLAMENTU A RADY (EU) 2022/642 ze dne 12. dubna 2022, kterou se mění směrnice 2001/20/ES 
+- ~~[[32022L0642|32022L0642]]~~ SMĚRNICE EVROPSKÉHO PARLAMENTU A RADY (EU) 2022/642 ze dne 12. dubna 2022, kterou se mění směrnice 2001/20/ES  — *pozbylo platnosti 2028-12-23*
 - [[32022L0738|32022L0738]] SMĚRNICE EVROPSKÉHO PARLAMENTU A RADY (EU) 2022/738 ze dne 6. dubna 2022, kterou se mění směrnice 2006/1/ES o 
 - [[32022L0890|32022L0890]] SMĚRNICE RADY (EU) 2022/890 ze dne 3. června 2022, kterou se mění směrnice 2006/112/ES, pokud jde o prodloužen
 - [[32022L0993|32022L0993]] SMĚRNICE EVROPSKÉHO PARLAMENTU A RADY (EU) 2022/993 ze dne 8. června 2022 o minimální úrovni výcviku námořníků
@@ -1825,7 +1825,7 @@ Předpisy, které pozbyly platnosti, jsou ~~přeškrtnuté~~ s datem. **Nepracuj
 - [[32019L2235|32019L2235]] SMĚRNICE RADY (EU) 2019/2235 ze dne 16. prosince 2019, kterou se mění směrnice 2006/112/ES o společném systému
 - [[32019R0002|32019R0002]] NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (EU) 2019/2 ze dne 11. prosince 2018, kterým se mění nařízení (ES) č. 10
 - [[32019R0004|32019R0004]] NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (EU) 2019/4 ze dne 11. prosince 2018 o výrobě, uvádění na trh a používán
-- [[32019R0005|32019R0005]] NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (EU) 2019/5 ze dne 11. prosince 2018, kterým se mění nařízení (ES) č. 72
+- ~~[[32019R0005|32019R0005]]~~ NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (EU) 2019/5 ze dne 11. prosince 2018, kterým se mění nařízení (ES) č. 72 — *pozbylo platnosti 2028-12-23*
 - [[32019R0006|32019R0006]] NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (EU) 2019/6 ze dne 11. prosince 2018 o veterinárních léčivých přípravcíc
 - [[32019R0026|32019R0026]] NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (EU) 2019/26 ze dne 8. ledna 2019, kterým se doplňují právní předpisy Un
 - [[32019R0026R(01)|32019R0026R(01)]] Oprava nařízení Evropského parlamentu a Rady (EU) 2019/26 ze dne 8. ledna 2019, kterým se doplňují právní před
@@ -2332,7 +2332,7 @@ Předpisy, které pozbyly platnosti, jsou ~~přeškrtnuté~~ s datem. **Nepracuj
 - ~~[[32018R1682|32018R1682]]~~ NAŘÍZENÍ KOMISE (EU) 2018/1682 ze dne 5. listopadu 2018, kterým se stanoví zákaz rybolovu kranase Murphyho v o — *pozbylo platnosti 2018-12-31*
 - ~~[[32018R1683|32018R1683]]~~ NAŘÍZENÍ KOMISE (EU) 2018/1683 ze dne 5. listopadu 2018, kterým se stanoví zákaz rybolovu kranase Murphyho v o — *pozbylo platnosti 2018-12-31*
 - [[32018R1717|32018R1717]] NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (EU) 2018/1717 ze dne 14. listopadu 2018 o změně nařízení (EU) č. 1093/2
-- [[32018R1718|32018R1718]] NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (EU) 2018/1718 ze dne 14. listopadu 2018 o změně nařízení (ES) č. 726/20
+- ~~[[32018R1718|32018R1718]]~~ NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (EU) 2018/1718 ze dne 14. listopadu 2018 o změně nařízení (ES) č. 726/20 — *pozbylo platnosti 2028-12-23*
 - [[32018R1719|32018R1719]] NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (EU) 2018/1719 ze dne 14. listopadu 2018, kterým se mění nařízení (EU) č
 - [[32018R1724|32018R1724]] NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (EU) 2018/1724 ze dne 2. října 2018, kterým se zřizuje jednotná digitáln
 - [[32018R1725|32018R1725]] NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (EU) 2018/1725 ze dne 23. října 2018 o ochraně fyzických osob v souvislo
@@ -2508,7 +2508,7 @@ Předpisy, které pozbyly platnosti, jsou ~~přeškrtnuté~~ s datem. **Nepracuj
 - [[32017R0712|32017R0712]] NAŘÍZENÍ KOMISE (EU) 2017/712 ze dne 20. dubna 2017, kterým se zavádí referenční rok a program statistických ú
 - [[32017R0719|32017R0719]] NAŘÍZENÍ RADY (EU) 2017/719 ze dne 7. dubna 2017, kterým se mění nařízení (EU) 2015/2192 o rozdělení rybolovný
 - [[32017R0735|32017R0735]] NAŘÍZENÍ KOMISE (EU) 2017/735 ze dne 14. února 2017, kterým se přizpůsobuje technickému pokroku příloha naříze
-- [[32017R0745|32017R0745]] NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (EU) 2017/745 ze dne 5. dubna 2017 o zdravotnických prostředcích, změně 
+- ~~[[32017R0745|32017R0745]]~~ NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (EU) 2017/745 ze dne 5. dubna 2017 o zdravotnických prostředcích, změně  — *pozbylo platnosti 2028-12-23*
 - [[32017R0745R(01)|32017R0745R(01)]] Oprava nařízení Evropského parlamentu a Rady (EU) 2017/745 ze dne 5. dubna 2017 o zdravotnických prostředcích,
 - [[32017R0745R(02)|32017R0745R(02)]] Oprava nařízení Evropského parlamentu a Rady (EU) 2017/745 ze dne 5. dubna 2017 o zdravotnických prostředcích,
 - [[32017R0745R(03)|32017R0745R(03)]] Oprava nařízení Evropského parlamentu a Rady (EU) 2017/745 ze dne 5. dubna 2017 o zdravotnických prostředcích,
@@ -4545,7 +4545,7 @@ Předpisy, které pozbyly platnosti, jsou ~~přeškrtnuté~~ s datem. **Nepracuj
 - ~~[[32012L0022|32012L0022]]~~ SMĚRNICE KOMISE 2012/22/EU ze dne 22. srpna 2012, kterou se mění směrnice Evropského parlamentu a Rady 98/8/ES — *pozbylo platnosti 2013-08-31*
 - [[32012L0023|32012L0023]] SMĚRNICE EVROPSKÉHO PARLAMENTU A RADY 2012/23/EU ze dne 12. září 2012, kterou se mění směrnice 2009/138/ES (So
 - ~~[[32012L0024|32012L0024]]~~ SMĚRNICE KOMISE 2012/24/EU ze dne 8. října 2012, kterou se za účelem přizpůsobení jejích technických ustanoven — *pozbylo platnosti 2015-12-31*
-- [[32012L0026|32012L0026]] SMĚRNICE EVROPSKÉHO PARLAMENTU A RADY 2012/26/EU ze dne 25. října 2012, kterou se mění směrnice 2001/83/ES, po
+- ~~[[32012L0026|32012L0026]]~~ SMĚRNICE EVROPSKÉHO PARLAMENTU A RADY 2012/26/EU ze dne 25. října 2012, kterou se mění směrnice 2001/83/ES, po — *pozbylo platnosti 2028-12-23*
 - ~~[[32012L0027|32012L0027]]~~ SMĚRNICE EVROPSKÉHO PARLAMENTU A RADY 2012/27/EU ze dne 25. října 2012 o energetické účinnosti, o změně směrni — *pozbylo platnosti 2025-10-11*
 - [[32012L0027R(01)|32012L0027R(01)]] Oprava směrnice Evropského parlamentu a Rady 2012/27/EU ze dne 25. října 2012 o energetické účinnosti, o změně
 - [[32012L0028|32012L0028]] SMĚRNICE EVROPSKÉHO PARLAMENTU A RADY 2012/28/EU ze dne 25. října 2012 o některých povolených způsobech užití 
@@ -4860,7 +4860,7 @@ Předpisy, které pozbyly platnosti, jsou ~~přeškrtnuté~~ s datem. **Nepracuj
 - [[32012R1024|32012R1024]] NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (EU) č. 1024/2012 ze dne 25. října 2012 o správní spolupráci prostřednic
 - [[32012R1025|32012R1025]] NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (EU) č. 1025/2012 ze dne 25. října 2012 o evropské normalizaci, změně sm
 - [[32012R1026|32012R1026]] NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (EU) č. 1026/2012 ze dne 25. října 2012 o některých opatřeních za účelem
-- [[32012R1027|32012R1027]] NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (EU) č. 1027/2012 ze dne 25. října 2012, kterým se mění nařízení (ES) č.
+- ~~[[32012R1027|32012R1027]]~~ NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (EU) č. 1027/2012 ze dne 25. října 2012, kterým se mění nařízení (ES) č. — *pozbylo platnosti 2028-12-23*
 - ~~[[32012R1028|32012R1028]]~~ NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (EU) č. 1028/2012 ze dne 25. října 2012, kterým se mění nařízení Rady (E — *pozbylo platnosti 2013-12-31*
 - ~~[[32012R1029|32012R1029]]~~ NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (EU) č. 1029/2012 ze dne 25. října 2012 o zavedení mimořádných autonomní — *pozbylo platnosti 2013-12-31*
 - [[32012R1040|32012R1040]] NAŘÍZENÍ RADY (EU) č. 1040/2012 ze dne 7. listopadu 2012, kterým se mění nařízení (EU) č. 754/2009, pokud jde 
@@ -4995,7 +4995,7 @@ Předpisy, které pozbyly platnosti, jsou ~~přeškrtnuté~~ s datem. **Nepracuj
 - ~~[[32011L0058|32011L0058]]~~ SMĚRNICE KOMISE 2011/58/EU ze dne 10. května 2011, kterou se mění směrnice Rady 91/414/EHS za účelem obnovení  — *pozbylo platnosti 2011-06-13*
 - ~~[[32011L0059|32011L0059]]~~ SMĚRNICE KOMISE 2011/59/EU ze dne 13. května 2011, kterou se pro účely přizpůsobení technickému pokroku mění p — *pozbylo platnosti 2013-07-11*
 - ~~[[32011L0061|32011L0061]]~~ SMĚRNICE EVROPSKÉHO PARLAMENTU A RADY 2011/61/EU ze dne 8. června 2011 o správcích alternativních investičních — *pozbylo platnosti 2019-01-12*
-- [[32011L0062|32011L0062]] SMĚRNICE EVROPSKÉHO PARLAMENTU A RADY 2011/62/EU ze dne 8. června 2011, kterou se mění směrnice 2001/83/ES o k
+- ~~[[32011L0062|32011L0062]]~~ SMĚRNICE EVROPSKÉHO PARLAMENTU A RADY 2011/62/EU ze dne 8. června 2011, kterou se mění směrnice 2001/83/ES o k — *pozbylo platnosti 2028-12-23*
 - [[32011L0063|32011L0063]] SMĚRNICE KOMISE 2011/63/EU ze dne 1. června 2011, kterou se pro účely přizpůsobení technickému pokroku mění sm
 - [[32011L0064|32011L0064]] SMĚRNICE RADY 2011/64/EU ze dne 21. června 2011 o struktuře a sazbách spotřební daně z tabákových výrobků (kod
 - [[32011L0065|32011L0065]] SMĚRNICE EVROPSKÉHO PARLAMENTU A RADY 2011/65/EU ze dne 8. června 2011 o omezení používání některých nebezpečn
@@ -5691,7 +5691,7 @@ Předpisy, které pozbyly platnosti, jsou ~~přeškrtnuté~~ s datem. **Nepracuj
 - ~~[[32010L0081|32010L0081]]~~ SMĚRNICE KOMISE 2010/81/EU ze dne 25. listopadu 2010, kterou se mění směrnice Rady 91/414/EHS, pokud jde o roz — *pozbylo platnosti 2011-06-13*
 - ~~[[32010L0082|32010L0082]]~~ SMĚRNICE KOMISE 2010/82/EU ze dne 29. listopadu 2010, kterou se mění směrnice Rady 91/414/EHS, pokud jde o roz — *pozbylo platnosti 2011-06-13*
 - ~~[[32010L0083|32010L0083]]~~ SMĚRNICE KOMISE 2010/83/EU ze dne 30. listopadu 2010, kterou se mění směrnice Rady 91/414/EHS za účelem zařaze — *pozbylo platnosti 2011-06-13*
-- [[32010L0084|32010L0084]] SMĚRNICE EVROPSKÉHO PARLAMENTU A RADY 2010/84/EU ze dne 15. prosince 2010, kterou se mění směrnice 2001/83/ES 
+- ~~[[32010L0084|32010L0084]]~~ SMĚRNICE EVROPSKÉHO PARLAMENTU A RADY 2010/84/EU ze dne 15. prosince 2010, kterou se mění směrnice 2001/83/ES  — *pozbylo platnosti 2028-12-23*
 - [[32010L0084R(01)|32010L0084R(01)]] Oprava směrnice Evropského parlamentu a Rady 2010/84/EU ze dne 15. prosince 2010, kterou se mění směrnice 2001
 - [[32010L0084R(02)|32010L0084R(02)]] Oprava směrnice Evropského parlamentu a Rady 2010/84/EU ze dne 15. prosince 2010, kterou se mění směrnice 2001
 - ~~[[32010L0085|32010L0085]]~~ SMĚRNICE KOMISE 2010/85/EU ze dne 2. prosince 2010, kterou se mění směrnice Rady 91/414/EHS za účelem zařazení — *pozbylo platnosti 2011-06-13*
@@ -6928,7 +6928,7 @@ Předpisy, které pozbyly platnosti, jsou ~~přeškrtnuté~~ s datem. **Nepracuj
 - ~~[[32010R1232|32010R1232]]~~ NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (EU) č. 1232/2010 ze dne 15. prosince 2010 o finančních příspěvcích Evro — *pozbylo platnosti 2010-12-31*
 - [[32010R1233|32010R1233]] NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (EU) č. 1233/2010 ze dne 15. prosince 2010, kterým se mění nařízení (ES)
 - ~~[[32010R1234|32010R1234]]~~ NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (EU) č. 1234/2010 ze dne 15. prosince 2010, kterým se mění nařízení Rady — *pozbylo platnosti 2013-12-31*
-- [[32010R1235|32010R1235]] NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (EU) č. 1235/2010 ze dne 15. prosince 2010, kterým se mění, pokud jde o 
+- ~~[[32010R1235|32010R1235]]~~ NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (EU) č. 1235/2010 ze dne 15. prosince 2010, kterým se mění, pokud jde o  — *pozbylo platnosti 2028-12-23*
 - [[32010R1235R(01)|32010R1235R(01)]] Oprava nařízení Evropského parlamentu a Rady (EU) č. 1235/2010 ze dne 15. prosince 2010, kterým se mění, pokud
 - ~~[[32010R1236|32010R1236]]~~ NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (EU) č. 1236/2010 ze dne 15. prosince 2010, kterým se stanoví systém kon — *pozbylo platnosti 2024-10-10*
 - ~~[[32010R1237|32010R1237]]~~ NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (EU) č. 1237/2010 ze dne 15. prosince 2010, kterým se mění nařízení Rady — *pozbylo platnosti 2019-08-13*
@@ -7000,7 +7000,7 @@ Předpisy, které pozbyly platnosti, jsou ~~přeškrtnuté~~ s datem. **Nepracuj
 - [[32009L0032R(02)|32009L0032R(02)]] Oprava směrnice Evropského parlamentu a Rady 2009/32/ES ze dne 23. dubna 2009 o sbližování právních předpisů č
 - [[32009L0033|32009L0033]] SMĚRNICE EVROPSKÉHO PARLAMENTU A RADY 2009/33/ES ze dne 23. dubna 2009 o podpoře čistých a energeticky účinnýc
 - [[32009L0034|32009L0034]] SMĚRNICE EVROPSKÉHO PARLAMENTU A RADY 2009/34/ES ze dne 23. dubna 2009 o společných ustanoveních pro měřicí př
-- [[32009L0035|32009L0035]] SMĚRNICE EVROPSKÉHO PARLAMENTU A RADY 2009/35/ES ze dne 23. dubna 2009 o barvivech, která mohou být přidávána 
+- ~~[[32009L0035|32009L0035]]~~ SMĚRNICE EVROPSKÉHO PARLAMENTU A RADY 2009/35/ES ze dne 23. dubna 2009 o barvivech, která mohou být přidávána  — *pozbylo platnosti 2028-12-23*
 - ~~[[32009L0036|32009L0036]]~~ SMĚRNICE KOMISE 2009/36/ES ze dne 16. dubna 2009, kterou se mění směrnice Rady 76/768/EHS týkající se kosmetic — *pozbylo platnosti 2013-07-11*
 - [[32009L0036R(01)|32009L0036R(01)]] Oprava Směrnice Komise 2009/36/ES ze dne 16. dubna 2009, kterou se mění směrnice Rady 76/768/EHS týkající se k
 - [[32009L0036R(02)|32009L0036R(02)]] Oprava směrnice Komise 2009/36/ES ze dne 16. dubna 2009, kterou se mění směrnice Rady 76/768/EHS týkající se k
@@ -7098,7 +7098,7 @@ Předpisy, které pozbyly platnosti, jsou ~~přeškrtnuté~~ s datem. **Nepracuj
 - ~~[[32009L0117|32009L0117]]~~ SMĚRNICE RADY 2009/117/ES ze dne 25. června 2009, kterou se mění směrnice 91/414/EHS za účelem zařazení parafi — *pozbylo platnosti 2011-06-13*
 - ~~[[32009L0118|32009L0118]]~~ SMĚRNICE KOMISE 2009/118/ES ze dne 9. září 2009, kterou se mění přílohy II až V směrnice Rady 2000/29/ES o och — *pozbylo platnosti 2019-12-13*
 - [[32009L0119|32009L0119]] SMĚRNICE RADY 2009/119/ES ze dne 14. září 2009, kterou se členským státům ukládá povinnost udržovat minimální 
-- [[32009L0120|32009L0120]] SMĚRNICE KOMISE 2009/120/ES ze dne 14. září 2009, kterou se mění směrnice Evropského parlamentu a Rady 2001/83
+- ~~[[32009L0120|32009L0120]]~~ SMĚRNICE KOMISE 2009/120/ES ze dne 14. září 2009, kterou se mění směrnice Evropského parlamentu a Rady 2001/83 — *pozbylo platnosti 2028-12-23*
 - ~~[[32009L0121|32009L0121]]~~ SMĚRNICE KOMISE 2009/121/ES ze dne 14. září 2009, kterou se mění přílohy I a V směrnice Evropského parlamentu  — *pozbylo platnosti 2012-05-07*
 - ~~[[32009L0122|32009L0122]]~~ SMĚRNICE KOMISE 2009/122/ES ze dne 14. září 2009, kterou se za účelem přizpůsobení technickému pokroku mění př — *pozbylo platnosti 2012-05-07*
 - ~~[[32009L0123|32009L0123]]~~ SMĚRNICE EVROPSKÉHO PARLAMENTU A RADY 2009/123/ES ze dne 21. října 2009, kterou se mění směrnice 2005/35/ES o  — *pozbylo platnosti 2024-05-19*
@@ -8559,7 +8559,7 @@ Předpisy, které pozbyly platnosti, jsou ~~přeškrtnuté~~ s datem. **Nepracuj
 - ~~[[32008L0026|32008L0026]]~~ SMĚRNICE EVROPSKÉHO PARLAMENTU A RADY 2008/26/ES ze dne 11. března 2008, kterou se mění směrnice 2003/6/ES o o — *pozbylo platnosti 2011-06-13*
 - [[32008L0027|32008L0027]] SMĚRNICE EVROPSKÉHO PARLAMENTU A RADY 2008/27/ES ze dne 11. března 2008, kterou se mění směrnice 2001/18/ES o 
 - ~~[[32008L0028|32008L0028]]~~ SMĚRNICE EVROPSKÉHO PARLAMENTU A RADY 2008/28/ES ze dne 11. března 2008, kterou se mění směrnice 2005/32/ES o  — *pozbylo platnosti 2010-06-30*
-- [[32008L0029|32008L0029]] SMĚRNICE EVROPSKÉHO PARLAMENTU A RADY 2008/29/ES ze dne 11. března 2008, kterou se mění směrnice 2001/83/ES o 
+- ~~[[32008L0029|32008L0029]]~~ SMĚRNICE EVROPSKÉHO PARLAMENTU A RADY 2008/29/ES ze dne 11. března 2008, kterou se mění směrnice 2001/83/ES o  — *pozbylo platnosti 2028-12-23*
 - [[32008L0030|32008L0030]] SMĚRNICE EVROPSKÉHO PARLAMENTU A RADY 2008/30/ES ze dne 11. března 2008, kterou se mění směrnice 2006/43/ES o 
 - ~~[[32008L0031|32008L0031]]~~ SMĚRNICE EVROPSKÉHO PARLAMENTU A RADY 2008/31/ES ze dne 11. března 2008, kterou se mění směrnice 98/8/ES o uvá — *pozbylo platnosti 2013-08-31*
 - [[32008L0032|32008L0032]] SMĚRNICE EVROPSKÉHO PARLAMENTU A RADY 2008/32/ES ze dne 11. března 2008, kterou se mění směrnice 2000/60/ES, k
@@ -11611,7 +11611,7 @@ Předpisy, které pozbyly platnosti, jsou ~~přeškrtnuté~~ s datem. **Nepracuj
 - [[32007R1391|32007R1391]] NAŘÍZENÍ KOMISE (ES) č. 1391/2007 ze dne 27. listopadu 2007, kterým se stanoví zvláštní opatření pro provádění
 - ~~[[32007R1392|32007R1392]]~~ NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (ES) č. 1392/2007 ze dne 13. listopadu 2007, kterým se mění nařízení Rad — *pozbylo platnosti 2024-08-31*
 - ~~[[32007R1393|32007R1393]]~~ NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (ES) č. 1393/2007 ze dne 13. listopadu 2007 o doručování soudních a mimo — *pozbylo platnosti 2022-06-30*
-- [[32007R1394|32007R1394]] NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (ES) č. 1394/2007 ze dne 13. listopadu 2007 o léčivých přípravcích pro m
+- ~~[[32007R1394|32007R1394]]~~ NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (ES) č. 1394/2007 ze dne 13. listopadu 2007 o léčivých přípravcích pro m — *pozbylo platnosti 2028-12-23*
 - [[32007R1394R(01)|32007R1394R(01)]] Oprava nařízení Evropského parlamentu a Rady (ES) č. 1394/2007 ze dne 13. listopadu 2007 o léčivých přípravcíc
 - [[32007R1395|32007R1395]] NAŘÍZENÍ KOMISE (ES) č. 1395/2007 ze dne 28. listopadu 2007 o stanovení standardních dovozních hodnot pro určo
 - ~~[[32007R1396|32007R1396]]~~ NAŘÍZENÍ KOMISE (ES) č. 1396/2007 ze dne 28. listopadu 2007, kterým se opravuje nařízení (ES) č. 1975/2006, kt — *pozbylo platnosti 2010-12-31*
@@ -13899,7 +13899,7 @@ Předpisy, které pozbyly platnosti, jsou ~~přeškrtnuté~~ s datem. **Nepracuj
 - [[32006R1899|32006R1899]] NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (ES) č. 1899/2006 ze dne 12. prosince 2006, kterým se mění nařízení Rady
 - [[32006R1900|32006R1900]] NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (ES) č. 1900/2006 ze dne 20. prosince 2006, kterým se mění nařízení Rady
 - ~~[[32006R1901|32006R1901]]~~ NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (ES) č. 1901/2006 ze dne 12. prosince 2006 o léčivých přípravcích pro pe — *pozbylo platnosti 2009-07-05*
-- [[32006R1902|32006R1902]] NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (ES) č. 1902/2006 ze dne 20. prosince 2006, kterým se mění nařízení č. 1
+- ~~[[32006R1902|32006R1902]]~~ NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (ES) č. 1902/2006 ze dne 20. prosince 2006, kterým se mění nařízení č. 1 — *pozbylo platnosti 2028-12-23*
 - ~~[[32006R1905|32006R1905]]~~ NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (ES) č. 1905/2006 ze dne 18. prosince 2006 kterým se zřizuje finanční ná — *pozbylo platnosti 2013-12-31*
 - [[32006R1905R(01)|32006R1905R(01)]] Oprava nařízení Evropského parlamentu a Rady (ES) č. 1905/2006 ze dne 18. prosince 2006, kterým se zřizuje fin
 - ~~[[32006R1906|32006R1906]]~~ NAŘÍZENÍ EVROPSKÉHO PARLAMENTU A RADY (ES) č. 1906/2006 ze dne 18. prosince 2006, kterým se stanoví pravidla p — *pozbylo platnosti 2013-12-31*
@@ -16448,10 +16448,10 @@ Předpisy, které pozbyly platnosti, jsou ~~přeškrtnuté~~ s datem. **Nepracuj
 - ~~[[32004L0021|32004L0021]]~~ Směrnice Komise 2004/21/ES — ze dne 24. února 2004 — *pozbylo platnosti 2009-05-31*
 - ~~[[32004L0022|32004L0022]]~~ Směrnice Evropského parlamentu a Rady 2004/22/ES ze dne 31. března 2004 o měřicích přístrojíchText s významem  — *pozbylo platnosti 2016-04-20*
 - ~~[[32004L0023|32004L0023]]~~ Směrnice Evropského parlamentu a Rady 2004/23/ES — ze dne 31. března 2004 — *pozbylo platnosti 2027-08-06*
-- [[32004L0024|32004L0024]] Směrnice Evropského parlamentu a Rady 2004/24/ES — ze dne 31. března 2004,
+- ~~[[32004L0024|32004L0024]]~~ Směrnice Evropského parlamentu a Rady 2004/24/ES — ze dne 31. března 2004, — *pozbylo platnosti 2028-12-23*
 - [[32004L0025|32004L0025]] Směrnice Evropského parlamentu a Rady 2004/25/ES — ze dne 21. dubna 2004
 - ~~[[32004L0026|32004L0026]]~~ Směrnice Evropského parlamentu a Rady 2004/26/ES ze dne 21. dubna 2004, kterou se mění směrnice 97/68/ES o sbl — *pozbylo platnosti 2016-12-31*
-- [[32004L0027|32004L0027]] Směrnice Evropského parlamentu a Rady 2004/27/ES — ze dne 31. března 2004,
+- ~~[[32004L0027|32004L0027]]~~ Směrnice Evropského parlamentu a Rady 2004/27/ES — ze dne 31. března 2004, — *pozbylo platnosti 2028-12-23*
 - ~~[[32004L0028|32004L0028]]~~ Směrnice Evropského parlamentu a Rady 2004/28/ES — ze dne 31. března 2004, — *pozbylo platnosti 2022-01-27*
 - [[32004L0029|32004L0029]] Směrnice Komise 2004/29/ES — ze dne 4. března 2004
 - ~~[[32004L0030|32004L0030]]~~ Směrnice Komise 2004/30/ES — ze dne 10. března 2004, — *pozbylo platnosti 2011-06-13*
@@ -16779,7 +16779,7 @@ Předpisy, které pozbyly platnosti, jsou ~~přeškrtnuté~~ s datem. **Nepracuj
 - [[32004R0723R(08)|32004R0723R(08)]] Oprava nařízení Rady (ES, Euratom) č. 723/2004 ze dne 22. března 2004, kterým se mění služební řád úředníků a 
 - ~~[[32004R0724|32004R0724]]~~ Nařízení Evropského parlamentu a Rady (ES) č. 724/2004 — ze dne 31. března 2004, — *pozbylo platnosti 2026-01-17*
 - [[32004R0725|32004R0725]] Nařízení Evropského parlamentu a Rady (ES) č. 725/2004 ze dne 31. března 2004, o zvýšení bezpečnosti lodí a př
-- [[32004R0726|32004R0726]] Nařízení Evropského parlamentu a Rady (ES) č. 726/2004 — ze dne 31. března 2004,
+- ~~[[32004R0726|32004R0726]]~~ Nařízení Evropského parlamentu a Rady (ES) č. 726/2004 — ze dne 31. března 2004, — *pozbylo platnosti 2028-12-23*
 - [[32004R0728|32004R0728]] Nařízení Komise (ES) č. 728/2004 — ze dne 15. dubna 2004
 - [[32004R0729|32004R0729]] Nařízení Komise (ES) č. 729/2004 — ze dne 15. dubna 2004
 - ~~[[32004R0730|32004R0730]]~~ Nařízení Komise (ES) č. 730/2004 — ze dne 19. dubna 2004, — *pozbylo platnosti 2010-06-30*
@@ -18378,7 +18378,7 @@ Předpisy, které pozbyly platnosti, jsou ~~přeškrtnuté~~ s datem. **Nepracuj
 - ~~[[32003L0060|32003L0060]]~~ Směrnice Komise 2003/60/ES — ze dne 18. června 2003, — *pozbylo platnosti 2008-08-31*
 - ~~[[32003L0061|32003L0061]]~~ Směrnice Rady 2003/61/ES — ze dne 18. června 2003, — *pozbylo platnosti 2012-09-29*
 - ~~[[32003L0062|32003L0062]]~~ Směrnice Komise 2003/62/ES — ze dne 20. června 2003, — *pozbylo platnosti 2008-08-31*
-- [[32003L0063|32003L0063]] Směrnice Komise 2003/63/ES — ze dne 25. června 2003,
+- ~~[[32003L0063|32003L0063]]~~ Směrnice Komise 2003/63/ES — ze dne 25. června 2003, — *pozbylo platnosti 2028-12-23*
 - ~~[[32003L0065|32003L0065]]~~ Směrnice Evropského parlamentu a Rady 2003/65/ES — ze dne 22. července 2003, — *pozbylo platnosti 2013-05-09*
 - ~~[[32003L0066|32003L0066]]~~ Směrnice komise 2003/66/ES ze dne 3. července 2003, kterou se mění směrnice 94/2/ES, kterou se provádí směrnic — *pozbylo platnosti 2011-11-29*
 - ~~[[32003L0068|32003L0068]]~~ Směrnice Komise 2003/68/ES — ze dne 11. července 2003, — *pozbylo platnosti 2011-06-13*
@@ -19553,7 +19553,7 @@ Předpisy, které pozbyly platnosti, jsou ~~přeškrtnuté~~ s datem. **Nepracuj
 - [[32001L0080R(03)|32001L0080R(03)]] Oprava směrnice Evropského parlamentu a Rady 2001/80/ES ze dne 23. října 2001 o omezení emisí některých znečiš
 - ~~[[32001L0081|32001L0081]]~~ Směrnice Evropského parlamentu a Rady č. 2001/81/ES — ze dne 23. října 2001 — *pozbylo platnosti 2019-12-31*
 - ~~[[32001L0082|32001L0082]]~~ Směrnice Evropského parlamentu a Rady 2001/82/ES — ze dne 6. listopadu 2001 — *pozbylo platnosti 2022-01-27*
-- [[32001L0083|32001L0083]] Směrnice Evropského parlamentu a Rady 2001/83/ES — ze dne 6. listopadu 2001
+- ~~[[32001L0083|32001L0083]]~~ Směrnice Evropského parlamentu a Rady 2001/83/ES — ze dne 6. listopadu 2001 — *pozbylo platnosti 2028-12-23*
 - [[32001L0084|32001L0084]] Směrnice Evropského parlamentu a Rady 2001/84/ES — ze dne 27. září 2001
 - [[32001L0084R(01)|32001L0084R(01)]] Oprava směrnice Evropského parlamentu a Rady 2001/84/ES ze dne 27. září 2001 o právu na opětný prodej ve prosp
 - ~~[[32001L0085|32001L0085]]~~ Směrnice Evropského parlamentu a Rady 2001/85/ES — ze dne 20. listopadu 2001 — *pozbylo platnosti 2014-10-31*
