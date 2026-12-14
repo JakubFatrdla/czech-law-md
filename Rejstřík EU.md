@@ -14083,7 +14083,7 @@ Předpisy, které pozbyly platnosti, jsou ~~přeškrtnuté~~ s datem. **Nepracuj
 - ~~[[32005L0025|32005L0025]]~~ SMĚRNICE RADY 2005/25/ES ze dne 14. března 2005, kterou se mění příloha VI směrnice 91/414/EHS, pokud jde o př — *pozbylo platnosti 2011-06-13*
 - ~~[[32005L0026|32005L0026]]~~ SMĚRNICE KOMISE 2005/26/ES ze dne 21. března 2005, kterou se stanoví seznam složek potravin nebo látek prozatí — *pozbylo platnosti 2007-11-25*
 - ~~[[32005L0027|32005L0027]]~~ SMĚRNICE KOMISE 2005/27/ES ze dne 29. března 2005, kterou se z důvodu přizpůsobení technickému pokroku mění sm — *pozbylo platnosti 2014-10-31*
-- [[32005L0028|32005L0028]] SMĚRNICE KOMISE 2005/28/ES ze dne 8. dubna 2005, kterou se stanoví zásady a podrobné pokyny pro správnou klini
+- ~~[[32005L0028|32005L0028]]~~ SMĚRNICE KOMISE 2005/28/ES ze dne 8. dubna 2005, kterou se stanoví zásady a podrobné pokyny pro správnou klini — *pozbylo platnosti 2025-01-31*
 - ~~[[32005L0029|32005L0029]]~~ SMĚRNICE EVROPSKÉHO PARLAMENTU A RADY 2005/29/ES ze dne 11. května 2005 o nekalých obchodních praktikách vůči  — *pozbylo platnosti 2026-06-18*
 - ~~[[32005L0030|32005L0030]]~~ SMĚRNICE KOMISE 2005/30/ES ze dne 22. dubna 2005, kterou se z důvodu přizpůsobení technickému pokroku mění smě — *pozbylo platnosti 2015-12-31*
 - [[32005L0031|32005L0031]] SMĚRNICE KOMISE 2005/31/ES ze dne 29. dubna 2005, kterou se mění směrnice Rady 84/500/EHS, pokud jde o prohláš
@@ -19504,7 +19504,7 @@ Předpisy, které pozbyly platnosti, jsou ~~přeškrtnuté~~ s datem. **Nepracuj
 - ~~[[32001L0017|32001L0017]]~~ Směrnice Evropského parlamentu a Rady 2001/17/ES — ze dne 19. března 2001 — *pozbylo platnosti 2015-12-31*
 - [[32001L0018|32001L0018]] Směrnice Evropského parlamentu a Rady 2001/18/ES — ze dne 12. března 2001
 - ~~[[32001L0019|32001L0019]]~~ Směrnice Evropského parlamentu a Rady 2001/19/ES — ze dne 14. května 2001, — *pozbylo platnosti 2007-10-19*
-- [[32001L0020|32001L0020]] Směrnice Evropského parlamentu a Rady 2001/20/ES — ze dne 4. dubna 2001
+- ~~[[32001L0020|32001L0020]]~~ Směrnice Evropského parlamentu a Rady 2001/20/ES — ze dne 4. dubna 2001 — *pozbylo platnosti 2025-01-31*
 - ~~[[32001L0021|32001L0021]]~~ Směrnice Komise 2001/21/ES — ze dne 5. března 2001, — *pozbylo platnosti 2011-06-13*
 - ~~[[32001L0022|32001L0022]]~~ Směrnice komise 2001/22/ES ze dne 8. března 2001, kterou se stanoví metody odběru vzorků a metody analýzy pro  — *pozbylo platnosti 2007-05-31*
 - [[32001L0023|32001L0023]] Směrnice Rady 2001/23/ES — ze dne 12. března 2001

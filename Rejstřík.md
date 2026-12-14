@@ -5,7 +5,7 @@ tags:
 
 # Rejstřík předpisů
 
-Celkem 27,155 předpisů, z toho 10,387 zrušených — ty jsou označené ~~přeškrtnutím~~ a datem. **Nepracuj s nimi jako s platným právem.**
+Celkem 27,173 předpisů, z toho 10,390 zrušených — ty jsou označené ~~přeškrtnutím~~ a datem. **Nepracuj s nimi jako s platným právem.**
 
 Generuje `tools/rejstrik.py`, needituj ručně.
 
@@ -261,6 +261,21 @@ Nejnovější změny jsou v [[CHANGELOG]].
 - [[246-2026|246/2026 Sb.]] Vyhláška, kterou se mění vyhláška č. 480/2020 Sb., o užívání pozemních komunikací zpoplatněných časovým poplatkem, ve znění pozdějších předpisů
 - [[247-2026|247/2026 Sb.]] Vyhláška, kterou se mění vyhláška č. 107/2005 Sb., o školním stravování, ve znění pozdějších předpisů
 - [[248-2026|248/2026 Sb.]] Sdělení Českého úřadu zeměměřického a katastrálního Seznam katastrálních pracovišť katastrálních úřadů, jejich názvy, sídla a územní obvody, ve kterých vykonávají působnost příslušného katastrálního úřadu k 1. únoru 2027
+- [[249-2026|249/2026 Sb.]] Vyhláška, kterou se mění vyhláška č. 514/2025 Sb., o stanovení vzoru služebního průkazu, vzoru průkazu zaměstnance a způsobu prokázání příslušnosti služebním průkazem k Hasičskému záchrannému sboru České republiky a o změně vyhlášky č. 407/2015 Sb. (vyhláška o průkazech hasičského záchranného sboru)
+- [[250-2026|250/2026 Sb.]] Nařízení vlády o úpravě náhrady za ztrátu na služebním příjmu po skončení neschopnosti ke službě vzniklé služebním úrazem nebo nemocí z povolání a o úpravě náhrady nákladů na výživu pozůstalých
+- [[251-2026|251/2026 Sb.]] Nařízení vlády o úpravě náhrady za ztrátu na výdělku po skončení pracovní neschopnosti nebo při invaliditě vzniklé služebním úrazem nebo nemocí z povolání vojáků při výkonu vojenské základní nebo náhradní služby a výkonu vojenských cvičení, o úpravě náhrady za ztrátu na platu po skončení neschopnosti výkonu služby nebo při invaliditě vzniklé služebním úrazem nebo nemocí z povolání vojáků z povolání a o úpravě náhrady nákladů na výživu pozůstalých (nařízení o úpravě náhrady poskytované vojákům a pozůstalým)
+- [[252-2026|252/2026 Sb.]] Rozhodnutí prezidenta republiky o vyhlášení opakovaného hlasování ve volbách do Senátu Parlamentu České republiky
+- [[253-2026|253/2026 Sb.]] Vyhláška, kterou se mění vyhláška č. 362/2020 Sb., kterou se mění vyhláška č. 345/1999 Sb., kterou se vydává řád výkonu trestu odnětí svobody, ve znění pozdějších předpisů, ve znění vyhlášky č. 380/2023 Sb., a vyhláška č. 363/2020 Sb., kterou se mění vyhláška č. 109/1994 Sb., kterou se vydává řád výkonu vazby, ve znění pozdějších předpisů, ve znění vyhlášky č. 380/2023 Sb.
+- [[254-2026|254/2026 Sb.]] Vyhláška, kterou se mění některé vyhlášky o formulářových podáních při správě daní pro rok 2027
+- [[255-2026|255/2026 Sb.]] Vyhláška o úřednické zkoušce
+- [[256-2026|256/2026 Sb.]] Vyhláška o některých formulářových podáních v oblasti působnosti orgánů Celní správy České republiky
+- [[257-2026|257/2026 Sb.]] Sdělení Ústavního soudu o přijetí stanoviska pléna sp. zn. Pl. ÚS-st. 63/26 ke snižování náhrady nemajetkové újmy úmyslně způsobené škůdcem zásahem do duševní a tělesné integrity poškozeného trestným činem
+- [[258-2026|258/2026 Sb.]] Nařízení vlády o úpravě náhrady za ztrátu na výdělku po skončení pracovní neschopnosti vzniklé pracovním úrazem nebo nemocí z povolání a o úpravě náhrady nákladů na výživu pozůstalých podle pracovněprávních předpisů (nařízení o úpravě náhrady)
+- [[259-2026|259/2026 Sb.]] Sdělení Českého statistického úřadu o aktualizaci Číselníku zemí (CZEM)
+- [[260-2026|260/2026 Sb.]] Sdělení Českého statistického úřadu o aktualizaci číselníku Seznam zboží, které není určeno pro zjednodušené vykazování do systému Intrastat (ZJEDVYK)
+- [[261-2026|261/2026 Sb.]] Sdělení Českého statistického úřadu o aktualizaci Klasifikace produkce (CZ-CPA)
+- [[262-2026|262/2026 Sb.]] Sdělení Ministerstva práce a sociálních věcí, kterým se vyhlašuje částka průměrné hrubé měsíční mzdy v národním hospodářství podle zákona o dávce státní sociální pomoci pro rok 2027
+- [[263-2026|263/2026 Sb.]] Sdělení Ministerstva zahraničních věcí o sjednání Protokolu o spolupráci mezi Ministerstvem průmyslu a obchodu České republiky a Ministerstvem hospodářství a obchodu Moldavské republiky
 
 ## 2025
 
@@ -714,7 +729,7 @@ Nejnovější změny jsou v [[CHANGELOG]].
 - [[448-2025|448/2025 Sb.]] Vyhláška o psychomodulačních látkách
 - [[449-2025|449/2025 Sb.]] Vyhláška, kterou se mění vyhláška č. 79/2013 Sb., o provedení některých ustanovení zákona č. 373/2011 Sb., o specifických zdravotních službách, (vyhláška o pracovnělékařských službách a některých druzích posudkové péče), ve znění pozdějších předpisů
 - [[450-2025|450/2025 Sb.]] Vyhláška, kterou se mění vyhláška č. 281/2021 Sb., k provedení zákona o občanských průkazech a některých ustanovení zákona o cestovních dokladech a zákona o základních registrech, ve znění pozdějších předpisů
-- [[451-2025|451/2025 Sb.]] Vyhláška o některých formulářových podáních v oblasti působnosti orgánů Celní správy České republiky
+- ~~[[451-2025|451/2025 Sb.]]~~ Vyhláška o některých formulářových podáních v oblasti působnosti orgánů Celní správy České republiky — *zrušeno 2027-01-01*
 - [[452-2025|452/2025 Sb.]] Vyhláška o stanovení podmínek, při jejichž splnění přestává být kapalné a plynné palivo z odpadu odpadem
 - [[453-2025|453/2025 Sb.]] Nález Ústavního soudu sp. zn. Pl. ÚS 16/25 ve věci návrhu na zrušení obecně závazné vyhlášky obce Cebiv č. 2/2023 o chovu a držení hospodářských zvířat na území obce Cebiv
 - [[454-2025|454/2025 Sb.]] Vyhláška, kterou se mění vyhláška č. 528/2005 Sb., o fyzické bezpečnosti a certifikaci technických prostředků, ve znění pozdějších předpisů
@@ -1305,7 +1320,7 @@ ke službě v bezpečnostních sborech
 - [[449-2024|449/2024 Sb.]] Nařízení vlády, kterým se mění nařízení vlády č. 136/2015 Sb., o rovnocennosti některých zkoušek a odborných kvalifikací zvláštní části úřednické zkoušky, ve znění pozdějších předpisů, a nařízení vlády č. 1/2019 Sb., o oborech státní služby, ve znění nařízení vlády č. 62/2022 Sb.
 - ~~[[450-2024|450/2024 Sb.]]~~ Nařízení vlády, kterým se mění nařízení vlády č. 92/2015 Sb., o pravidlech pro organizaci služebního úřadu, ve znění nařízení vlády č. 463/2023 Sb. — *zrušeno 2026-11-01*
 - [[451-2024|451/2024 Sb.]] Nařízení vlády, kterým se mění nařízení vlády č. 36/2019 Sb., o podrobnostech služebního hodnocení státních zaměstnanců a vazbě osobního příplatku státního zaměstnance na výsledek služebního hodnocení a o změně nařízení vlády č. 304/2014 Sb., o platových poměrech státních zaměstnanců, ve znění pozdějších předpisů, ve znění nařízení vlády č. 231/2024 Sb.
-- [[452-2024|452/2024 Sb.]] Vyhláška o úřednické zkoušce
+- ~~[[452-2024|452/2024 Sb.]]~~ Vyhláška o úřednické zkoušce — *zrušeno 2026-12-14*
 - [[453-2024|453/2024 Sb.]] Zákon, kterým se mění zákon č. 150/2017 Sb., o zahraniční službě a o změně některých zákonů (zákon o zahraniční službě), ve znění pozdějších předpisů, a další související zákony
 - [[454-2024|454/2024 Sb.]] Vyhláška o podrobnostech náležitostí náhradního cestovního dokladu Evropské unie a postupu při jeho vydávání
 - [[455-2024|455/2024 Sb.]] Vyhláška, kterou se mění vyhláška č. 186/2017 Sb., o stanovení formulářů pro závazek k úhradě nákladů na konzulární ochranu a formuláře žádosti o náhradu výdajů
@@ -27380,6 +27395,8 @@ ke službě v bezpečnostních sborech
 - [[51-1921|51/1921 Sb.]] Vyhláška ministerstva financí, že pozbyly platnosti úmluvy k zamezení dvojího zdanění, uzavřené mezi bývalým Rakouskem a Uhrami.
 - [[108-1921|108/1921 Sb.]] Zákon, kterým se mění a doplňuje zákon ze dne 16. dubna 1919, č. 215 Sb. z. a n., doplněný zákonem z 11. července 1919, č. 387 Sb. z. a n. (zákon záborový).
 - [[160-1921|160/1921 Sb.]] Nařízení vlády republiky Československé o prodloužení opční lhůty stanovené v § 4, č. 4., ústavního zákona ze dne 9. dubna 1920, č. 236 Sb. z. a n.
+- ~~[[173-1921|173/1921 Sb.]]~~ Nařízení vlády republiky Československé, podle kterého se přerušují spory o splnění peněžitých závazků ve starých korunách v poměru k republice Rakouské. — *zrušeno 1923-01-01*
+- [[177-1921|177/1921 Sb.]] Nařízení vlády republiky Československé, jímž se uvádějí v platnost obchodní úmluva a dopravní úmluva mezi Československem a Francií.
 - [[227-1921|227/1921 Sb.]] Vyhláška ministra průmyslu, obchodu a živností týkající se mimořádných opatření pro prioritní lhůty, stanovené v Pařížské smlouvě unijní k ochraně živnostenského vlastnictví ve prospěch příslušníků Spojených Států Amerických.
 - [[255-1921|255/1921 Sb.]] Zákon, kterým se zavádí 24hodinové počítání času.
 - [[279-1921|279/1921 Sb.]] Nařízení vlády republiky Československé o výplatě československých cenných papírů v Německu.
@@ -27437,6 +27454,7 @@ ke službě v bezpečnostních sborech
 - [[492-1920|492/1920 Sb.]] Vyhláška ministra vnitra v dohodě s ministrem věcí zahraničních o počátku účinnosti ústavního zákona ze dne 9. dubna 1920, č. 236 Sb. z. a n., o státním občanství a právu domovském.
 - [[513-1920|513/1920 Sb.]] Vyhláška ministerstva financí o úmluvě mezi vládami Československé a Rakouské republiky o uvolnění zadržených deposit a vzájemném uznání kontrolního označení cenných papírů.
 - ~~[[536-1920|536/1920 Sb.]]~~ Nařízení vlády republiky Československé, jímž upravuje se příspěvek uložený vlastníkům zabraného majetku pozemkového podle § 73, posl. odst.. zákona náhradového (zákona ze dne 8. dubna 1920, č. 329 Sb. zák. a nař.). — *zrušeno 2024-01-01*
+- [[601-1920|601/1920 Sb.]] Nařízení vlády republiky Československé ku provedení ústavního zákona ze dne 9. dubna 1920, č. 236 Sb. z. a n., o nabývání a pozbývání státního občanství.
 - [[629-1920|629/1920 Sb.]] Nařízení vlády republiky Československé, jímž se uvádí v platnost smlouva o prozatímní Úpravě obchodních styků mezi Československou republikou a Královstvím Srbů, Chorvatů a Slovinců.
 - ~~[[665-1920|665/1920 Sb.]]~~ Nařízení vlády republiky Československé, kterým prodlužuje se pravomoc Státního pozemkového úřadu podle přechodných ustanovení § 63 zákona ze dne 30. ledna 1920, č. 81 Sb. z. a n., na rok 1921, pokud jde o Slovensko a Podkarpatskou Rus. — *zrušeno 2024-01-01*
 

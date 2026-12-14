@@ -3,6 +3,118 @@
 Co se kdy změnilo ve sbírce. Zapisuje `tools/changelog.py` po každé aktualizaci;
 strojový tvar téhož je v `.zmeny/posledni.json`.
 
+## 2026-12-14
+
+18 nových, 84 změněných.
+
+- **[[32005L0028|32005L0028]]**
+- **[[32001L0020|u/2001/32001L0020.md]]**
+- **[[22-1977|22/1977 Sb.]]** Vyhláška federálního ministerstva vnitra, kterou se vydávají bližší předpisy k zákonu o matrikách — znění k 1998-07-24 (novelizuje: 4/1991 Sb., 52/1993 Sb., 175/1998 Sb.)
+- **[[54-1990|54/1990 Sb.]]** Zákon České národní rady o volbách do České národní rady — znění k 1994-07-01 (novelizuje: 221/1990 Sb., 435/1991 Sb., 94/1992 Sb.)
+- **[[4-1991|4/1991 Sb.]]** Vyhláška federálního ministerstva vnitra, kterou se mění vyhláška federálního ministerstva vnitra č. 22/1977 Sb., kterou se vydávají bližší předpisy k zákonu o matrikách — znění k 1991-02-01
+- **[[357-1992|357/1992 Sb.]]** Zákon České národní rady o dani dědické, dani darovací a dani z převodu nemovitostí — znění k 2013-02-01 (novelizuje: 18/1993 Sb., 322/1993 Sb., 42/1994 Sb., 72/1994 Sb., 85/1994 Sb., 113/1994 Sb.)
+- **[[12-1993|12/1993 Sb.]]** Vyhláška ministerstva financí České republiky, kterou se provádějí některá ustanovení zákona České národní rady č. 338/1992 Sb., o dani z nemovitostí — znění k 1993-01-01
+- **[[322-1993|322/1993 Sb.]]** Zákon, kterým se mění a doplňuje zákon České národní rady č. 357/1992 Sb., o dani dědické, dani darovací a dani z převodu nemovitostí, ve znění zákona České národní rady č. 18/1993 Sb. — znění k 1994-01-01
+- **[[52-1993|52/1993 Sb.]]** Vyhláška ministerstva vnitra, kterou se mění a doplňují vyhlášky ministerstva vnitra ve věcech vedení matrik, užívání a změny jména a užívání státního znaku a vlajky — znění k 1993-01-29
+- **[[109-1994|109/1994 Sb.]]** Vyhláška Ministerstva spravedlnosti, kterou se vydává řád výkonu vazby — znění k 2025-01-01 (novelizuje: 292/2001 Sb., 377/2004 Sb., 242/2006 Sb., 18/2015 Sb., 280/2017 Sb., 363/2020 Sb.)
+- **[[200-1994|200/1994 Sb.]]** Zákon o zeměměřictví a o změně a doplnění některých zákonů souvisejících s jeho zavedením — znění k 2026-12-03; dotčeno: § 17d (novelizuje: 120/2000 Sb., 186/2001 Sb., 319/2004 Sb., 413/2005 Sb., 444/2005 Sb., 124/2008 Sb.)
+- **[[96-1996|96/1996 Sb.]]** Zákon, kterým se mění a doplňuje zákon České národní rady č. 357/1992 Sb., o dani dědické, dani darovací a dani z převodu nemovitostí, ve znění pozdějších předpisů — znění k 1996-04-26
+- **[[203-1997|203/1997 Sb.]]** Zákon, kterým se mění a doplňuje zákon České národní rady č. 357/1992 Sb., o dani dědické, dani darovací a dani z převodu nemovitostí, ve znění pozdějších předpisů — znění k 1997-08-28
+- **[[169-1998|169/1998 Sb.]]** Zákon, kterým se mění zákon č. 357/1992 Sb., o dani dědické, daní darovací a dani z převodu nemovitostí, ve znění pozdějších předpisů — znění k 1998-08-15
+- **[[175-1998|175/1998 Sb.]]** Vyhláška Ministerstva vnitra, kterou se mění vyhláška Federálního ministerstva vnitra č. 22/1977 Sb., kterou se vydávají bližší předpisy k zákonu o matrikách, ve znění pozdějších předpisů — znění k 1998-07-24
+- **[[345-1999|345/1999 Sb.]]** Vyhláška Ministerstva spravedlnosti, kterou se vydává řád výkonu trestu odnětí svobody — znění k 2025-01-01 (novelizuje: 378/2004 Sb., 243/2006 Sb., 19/2015 Sb., 279/2017 Sb., 362/2020 Sb., 225/2021 Sb.)
+- **[[124-2002|124/2002 Sb.]]** Zákon o převodech peněžních prostředků, elektronických platebních prostředcích a platebních systémech (zákon o platebním styku) — znění k 2008-09-01 (novelizuje: 257/2004 Sb., 62/2006 Sb., 70/2006 Sb., 120/2007 Sb., 254/2008 Sb.)
+- **[[548-2002|548/2002 Sb.]]** Vyhláška, kterou se stanoví podmínky pro principy zúčtování v platebních systémech a náležitosti žádosti o licenci k provozování platebního systému — znění k 2003-01-01
+- **[[634-2004|634/2004 Sb.]]** Zákon o správních poplatcích — znění k 2026-12-03 (novelizuje: 217/2005 Sb., 228/2005 Sb., 361/2005 Sb., 553/2005 Sb., 545/2005 Sb., 357/2005 Sb.)
+- **[[n7-2004|n7/2004 Sb.]]** Sdělení Ministerstva vnitra o opravě tiskové chyby v úplném znění zákona č. 133/2000 Sb., o evidenci obyvatel a rodných číslech a o změně některých zákonů (zákon o evidenci obyvatel), jak vyplývá z pozdějších změn, vyhlášeném pod č. 302/2004 Sb. — znění k 0000-00-00
+- **[[127-2005|127/2005 Sb.]]** Zákon o elektronických komunikacích a o změně některých souvisejících zákonů (zákon o elektronických komunikacích) — znění k 2026-12-03 (novelizuje: 361/2005 Sb., 290/2005 Sb., 235/2006 Sb., 310/2006 Sb., 186/2006 Sb., 110/2007 Sb.)
+- **[[91-2006|91/2006 Sb.]]** Vyhláška, kterou se provádí zákon o platebním styku — znění k 2006-03-20
+- **[[92-2006|92/2006 Sb.]]** Vyhláška, kterou se stanoví náležitosti žádosti o povolení k vydávání elektronických peněz — znění k 2006-03-20
+- **[[n7-2006|n7/2006 Sb.]]** Sdělení Ministerstva vnitra o opravě tiskové chyby ve vyhlášce č. 485/2006 Sb., kterou se mění vyhláška Českého báňského úřadu č. 35/1998 Sb., o požadavcích k zajištění bezpečnosti a ochrany zdraví při práci a bezpečnosti provozu důlní dráhy hnědouhelného lomu — znění k 0000-00-00
+- **[[476-2008|476/2008 Sb.]]** Zákon, kterým se mění zákon č. 357/1992 Sb., o dani dědické, dani darovací a dani z převodu nemovitostí, ve znění pozdějších předpisů — znění k 2009-01-01
+- **[[277-2009|277/2009 Sb.]]** Zákon o pojišťovnictví — znění k 2025-07-01 (novelizuje: 409/2010 Sb., 188/2011 Sb., 428/2011 Sb., 420/2011 Sb., 18/2012 Sb., 399/2012 Sb.)
+- **[[374-2009|374/2009 Sb.]]** Vyhláška o výkonu činnosti platebních institucí, institucí elektronických peněz, poskytovatelů platebních služeb malého rozsahu a vydavatelů elektronických peněz malého rozsahu — znění k 2009-11-04
+- **[[375-2009|375/2009 Sb.]]** Vyhláška o předkládání informací platebními institucemi, poskytovateli platebních služeb malého rozsahu a institucemi elektronických peněz České národní bance — znění k 2009-11-04
+- **[[32-2010|32/2010 Sb.]]** Vyhláška o platebních systémech s neodvolatelností zúčtování — znění k 2010-02-03
+- **[[372-2011|372/2011 Sb.]]** Zákon o zdravotních službách a podmínkách jejich poskytování (zákon o zdravotních službách) — znění k 2026-01-01 (novelizuje: 167/2012 Sb., 437/2012 Sb., 66/2013 Sb., 303/2013 Sb., 60/2014 Sb., 205/2015 Sb.)
+- **[[113-2017|113/2017 Sb.]]** Vyhláška o vzoru formuláře pro zveřejnění zprávy o financování volební kampaně — znění k 2017-04-15
+- **[[194-2017|194/2017 Sb.]]** Zákon o opatřeních ke snížení nákladů na zavádění vysokorychlostních sítí elektronických komunikací a o změně některých souvisejících zákonů — znění k 2026-12-03; dotčeno: § 1, § 2, § 2a, § 2b, § 2c, § 2d, § 2e, § 3, § 4, § 5, § 6, § 7 a dalších 14 (novelizuje: 403/2020 Sb., 374/2021 Sb., 284/2021 Sb., 202/2023 Sb.)
+- **[[346-2017|346/2017 Sb.]]** Vyhláška o závazném vzoru potvrzení o dočasné neschopnosti uchazeče o zaměstnání plnit povinnosti uchazeče o zaměstnání z důvodu nemoci nebo úrazu a o závazném vzoru potvrzení o ošetření nebo vyšetření uchazeče o zaměstnání ve zdravotnickém zařízení — znění k 2017-10-20
+- **[[61-2018|61/2018 Sb.]]** Vyhláška o seznamu nebezpečných chemických látek, směsí a prachů a podmínkách nakládání s nebezpečnými chemickými látkami a směsmi a podmínkách výkonu činností spojených s nebezpečnou expozicí prachů — znění k 2018-04-27
+- **[[362-2020|362/2020 Sb.]]** Vyhláška, kterou se mění vyhláška č. 345/1999 Sb., kterou se vydává řád výkonu trestu odnětí svobody, ve znění pozdějších předpisů — znění k 2026-12-09 (novelizuje: 380/2023 Sb., 253/2026 Sb.)
+- **[[363-2020|363/2020 Sb.]]** Vyhláška, kterou se mění vyhláška č. 109/1994 Sb., kterou se vydává řád výkonu vazby, ve znění pozdějších předpisů — znění k 2026-12-09 (novelizuje: 380/2023 Sb., 253/2026 Sb.)
+- **[[403-2020|403/2020 Sb.]]** Zákon, kterým se mění zákon č. 416/2009 Sb., o urychlení výstavby dopravní, vodní a energetické infrastruktury a infrastruktury elektronických komunikací, ve znění pozdějších předpisů, a další související zákony — znění k 2026-12-03; dotčeno: Čl. XXIX
+- **[[456-2020|456/2020 Sb.]]** Vyhláška o formulářových podáních pro daň z nemovitých věcí — znění k 2025-01-01 (novelizuje: 437/2021 Sb., 328/2023 Sb., 297/2024 Sb.)
+- **[[457-2020|457/2020 Sb.]]** Vyhláška o formulářových podáních pro daň z přidané hodnoty — znění k 2025-01-01 (novelizuje: 358/2021 Sb., 112/2023 Sb., 368/2023 Sb., 391/2024 Sb.)
+- **[[525-2020|525/2020 Sb.]]** Vyhláška o formulářových podáních pro daně z příjmů — znění k 2025-05-01 (novelizuje: 335/2021 Sb., 437/2021 Sb., 312/2022 Sb., 385/2023 Sb., 112/2023 Sb., 391/2024 Sb.)
+- **[[583-2020|583/2020 Sb.]]** Vyhláška, kterou se stanoví podrobnosti obsahu dokumentace pro vydání společného povolení u staveb dopravní infrastruktury — znění k 2021-01-01
+- **[[284-2021|284/2021 Sb.]]** Zákon, kterým se mění některé zákony v souvislosti s přijetím stavebního zákona — znění k 2026-12-03; dotčeno: Čl. XCIII (novelizuje: 152/2023 Sb., 465/2023 Sb.)
+- **[[335-2021|335/2021 Sb.]]** Vyhláška, kterou se mění vyhláška č. 525/2020 Sb., o formulářových podáních pro daně z příjmů — znění k 2021-09-14
+- **[[374-2021|374/2021 Sb.]]** Zákon, kterým se mění zákon č. 127/2005 Sb., o elektronických komunikacích a o změně některých souvisejících zákonů (zákon o elektronických komunikacích), ve znění pozdějších předpisů, a některé další zákony — znění k 2026-12-03; dotčeno: Čl. XVI
+- **[[437-2021|437/2021 Sb.]]** Vyhláška, kterou se mění některé vyhlášky o formulářových podáních při správě daní — znění k 2022-01-01
+- **[[527-2021|527/2021 Sb.]]** Vyhláška o stanovení výše náhrady výdajů za odborné úkony a způsobu stanovení výše náhrad výdajů za odborné konzultace prováděné Státním ústavem pro kontrolu léčiv podle zákona o veřejném zdravotním pojištění — znění k 2022-01-01
+- **[[112-2023|112/2023 Sb.]]** Vyhláška, kterou se mění vyhláška č. 457/2020 Sb., o formulářových podáních pro daň z přidané hodnoty, ve znění vyhlášky č. 358/2021 Sb., a vyhláška č. 525/2020 Sb., o formulářových podáních pro daně z příjmů, ve znění pozdějších předpisů — znění k 2023-04-27
+- **[[114-2023|114/2023 Sb.]]** Vyhláška o požadavcích na bezpečnou instalaci výrobny elektřiny využívající obnovitelné zdroje energie s instalovaným výkonem do 50 kW — znění k 2023-05-01
+- **[[148-2023|148/2023 Sb.]]** Zákon o jednotném environmentálním stanovisku — znění k 2025-08-01 (novelizuje: 465/2023 Sb., 223/2025 Sb., 249/2025 Sb.)
+- **[[202-2023|202/2023 Sb.]]** Zákon, kterým se mění zákon č. 127/2005 Sb., o elektronických komunikacích a o změně některých souvisejících zákonů (zákon o elektronických komunikacích), ve znění pozdějších předpisů, zákon č. 231/2001 Sb., o provozování rozhlasového a televizního vysílání a o změně dalších zákonů, ve znění pozdějších předpisů, a další související zákony — znění k 2026-12-03; dotčeno: Čl. V, § 2a, § 2b, § 2c, § 2d, § 2e, Čl. VI (novelizuje: 330/2025 Sb.)
+- **[[209-2023|209/2023 Sb.]]** Nařízení vlády o započitatelných nákladech na bydlení a ubytování pro účely stanovení nároku na humanitární dávku a její výše — znění k 2023-07-01
+- **[[328-2023|328/2023 Sb.]]** Vyhláška, kterou se mění vyhláška č. 456/2020 Sb., o formulářových podáních pro daň z nemovitých věcí, ve znění vyhlášky č. 437/2021 Sb. — znění k 2024-01-01
+- **[[368-2023|368/2023 Sb.]]** Vyhláška, kterou se mění některé vyhlášky o formulářových podáních při správě daní pro rok 2024 — znění k 2024-01-01
+- **[[385-2023|385/2023 Sb.]]** Vyhláška, kterou se mění vyhláška č. 525/2020 Sb., o formulářových podáních pro daně z příjmů, ve znění pozdějších předpisů — znění k 2024-01-01
+- **[[424-2023|424/2023 Sb.]]** Zákon o požadavcích na přístupnost některých výrobků a služeb — znění k 2026-12-03; dotčeno: § 21a (novelizuje: 236/2024 Sb., 218/2025 Sb., 130/2025 Sb., 219/2026 Sb., 217/2026 Sb.)
+- **[[130-2024|130/2024 Sb.]]** Vyhláška o stanovení obecních stavebních úřadů — znění k 2026-01-01 (novelizuje: 421/2024 Sb., 281/2025 Sb.)
+- **[[131-2024|131/2024 Sb.]]** Vyhláška o dokumentaci staveb — znění k 2024-07-01
+- **[[146-2024|146/2024 Sb.]]** Vyhláška o požadavcích na výstavbu — znění k 2026-07-01 (novelizuje: 97/2026 Sb.)
+- **[[149-2024|149/2024 Sb.]]** Vyhláška o provedení některých ustanovení stavebního zákona — znění k 2024-07-01
+- **[[157-2024|157/2024 Sb.]]** Vyhláška o územně analytických podkladech, územně plánovací dokumentaci a jednotném standardu — znění k 2026-01-01 (novelizuje: 457/2025 Sb.)
+- **[[190-2024|190/2024 Sb.]]** Vyhláška o podrobnostech provozu některých informačních systémů stavební správy — znění k 2024-07-01
+- **[[227-2024|227/2024 Sb.]]** Vyhláška o rozsahu a obsahu projektové dokumentace staveb dopravní infrastruktury — znění k 2024-08-01
+- **[[297-2024|297/2024 Sb.]]** Vyhláška, kterou se mění vyhláška č. 456/2020 Sb., o formulářových podáních pro daň z nemovitých věcí, ve znění pozdějších předpisů — znění k 2025-01-01
+- **[[421-2024|421/2024 Sb.]]** Vyhláška, kterou se mění vyhláška č. 130/2024 Sb., o stanovení obecních stavebních úřadů — znění k 2025-01-01
+- **[[452-2024|452/2024 Sb.]]** Vyhláška o úřednické zkoušce — znění k 2025-01-01
+- **[[84-2024|84/2024 Sb.]]** Zákon o trhu s nevýkonnými úvěry — znění k 2026-09-01 (novelizuje: 217/2026 Sb.)
+- **[[281-2025|281/2025 Sb.]]** Vyhláška, kterou se mění vyhláška č. 130/2024 Sb., o stanovení obecních stavebních úřadů, ve znění vyhlášky č. 421/2024 Sb. — znění k 2026-01-01
+- **[[338-2025|338/2025 Sb.]]** Nařízení vlády o stanovení násobku částky životního minima pro účely zákona o podpoře bydlení — znění k 2026-07-01
+- **[[386-2025|386/2025 Sb.]]** Vyhláška o formulářových podáních pro daně z příjmů — znění k 2026-04-01 (novelizuje: 498/2025 Sb., 254/2026 Sb.)
+- **[[387-2025|387/2025 Sb.]]** Vyhláška o formulářových podáních pro daň z přidané hodnoty — znění k 2026-01-01 (novelizuje: 254/2026 Sb.)
+- **[[418-2025|418/2025 Sb.]]** Nařízení vlády o dalších kontaktních místech pro bydlení a o správních obvodech kontaktních míst pro bydlení — znění k 2026-01-01
+- **[[451-2025|451/2025 Sb.]]** Vyhláška o některých formulářových podáních v oblasti působnosti orgánů Celní správy České republiky — znění k 2026-01-01
+- **[[457-2025|457/2025 Sb.]]** Vyhláška, kterou se mění vyhláška č. 157/2024 Sb., o územně analytických podkladech, územně plánovací dokumentaci a jednotném standardu — znění k 2026-01-01
+- **[[514-2025|514/2025 Sb.]]** Vyhláška o stanovení vzoru služebního průkazu, vzoru průkazu zaměstnance a způsobu prokázání příslušnosti služebním průkazem k Hasičskému záchrannému sboru České republiky a o změně vyhlášky č. 407/2015 Sb. (vyhláška o průkazech hasičského záchranného sboru) — znění k 2026-12-08 (novelizuje: 249/2026 Sb.)
+- **[[65-2025|65/2025 Sb.]]** Vyhláška o způsobu oceňování nákladů na zdravotní služby pro účely přerozdělování pojistného na veřejné zdravotní pojištění — znění k 2025-04-01
+- **[[76-2025|76/2025 Sb.]]** Vyhláška, kterou se mění vyhláška č. 525/2020 Sb., o formulářových podáních pro daně z příjmů, ve znění pozdějších předpisů — znění k 2025-05-01
+- **[[217-2026|217/2026 Sb.]]** Zákon, kterým se mění zákon č. 257/2016 Sb., o spotřebitelském úvěru, ve znění pozdějších předpisů, a další související zákony — znění k 2026-11-18; dotčeno: Čl. I, § 77b, § 98, § 99, § 124b, Čl. II, Čl. III, Čl. IV, Čl. V, Čl. VI, Čl. VII, Čl. VIII a dalších 1
+- **[[218-2026|218/2026 Sb.]]** Zákon o opatřeních ke snížení nákladů na zavádění sítí elektronických komunikací s velmi vysokou kapacitou — znění k 2026-12-03; dotčeno: § 1, § 2, § 3, § 4, § 5, § 6, § 7, § 8, § 9, § 10, § 11, § 12 a dalších 9
+- **[[219-2026|219/2026 Sb.]]** Zákon, kterým se mění některé zákony v souvislosti s přijetím zákona o opatřeních ke snížení nákladů na zavádění sítí elektronických komunikací s velmi vysokou kapacitou — znění k 2026-12-03; dotčeno: Čl. I, Čl. II, Čl. III, Čl. IV, Čl. V, Čl. VI, Čl. VII
+- **[[226-2026|226/2026 Sb.]]** Vyhláška, kterou se mění vyhláška č. 130/2024 Sb., o stanovení obecních stavebních úřadů, ve znění pozdějších předpisů — znění k 2026-11-24; dotčeno: Čl. I, Čl. II, Čl. III
+- **[[231-2026|231/2026 Sb.]]** Nařízení vlády, kterým se vydává cenový výměr regulující ceny některých pohonných hmot pro období od 1. prosince 2026 do 31. prosince 2026 — znění k 2026-12-01
+- **[[242-2026|242/2026 Sb.]]** Sdělení Ministerstva zahraničních věcí o sjednání Dohody mezi Ministerstvem školství, mládeže a tělovýchovy České republiky a Ministerstvem školství Mongolska o spolupráci v oblasti školství — znění k 0000-00-00
+- **[[244-2026|244/2026 Sb.]]** Sdělení Ministerstva zahraničních věcí o sjednání Dohody mezi vládou České republiky a vládou Vietnamské socialistické republiky o spolupráci v oblasti školství — znění k 0000-00-00
+- **[[247-2026|247/2026 Sb.]]** Vyhláška, kterou se mění vyhláška č. 107/2005 Sb., o školním stravování, ve znění pozdějších předpisů — znění k 2026-12-04
+
+<details><summary>Nově přidáno (18)</summary>
+
+- [[601-1920|601/1920 Sb.]] Nařízení vlády republiky Československé ku provedení ústavního zákona ze dne 9. dubna 1920, č. 236 Sb. z. a n., o nabývání a pozbývání státního občanství.
+- [[173-1921|173/1921 Sb.]] Nařízení vlády republiky Československé, podle kterého se přerušují spory o splnění peněžitých závazků ve starých korunách v poměru k republice Rakouské.
+- [[177-1921|177/1921 Sb.]] Nařízení vlády republiky Československé, jímž se uvádějí v platnost obchodní úmluva a dopravní úmluva mezi Československem a Francií.
+- [[249-2026|249/2026 Sb.]] Vyhláška, kterou se mění vyhláška č. 514/2025 Sb., o stanovení vzoru služebního průkazu, vzoru průkazu zaměstnance a způsobu prokázání příslušnosti služebním průkazem k Hasičskému záchrannému sboru České republiky a o změně vyhlášky č. 407/2015 Sb. (vyhláška o průkazech hasičského záchranného sboru)
+- [[250-2026|250/2026 Sb.]] Nařízení vlády o úpravě náhrady za ztrátu na služebním příjmu po skončení neschopnosti ke službě vzniklé služebním úrazem nebo nemocí z povolání a o úpravě náhrady nákladů na výživu pozůstalých
+- [[251-2026|251/2026 Sb.]] Nařízení vlády o úpravě náhrady za ztrátu na výdělku po skončení pracovní neschopnosti nebo při invaliditě vzniklé služebním úrazem nebo nemocí z povolání vojáků při výkonu vojenské základní nebo náhradní služby a výkonu vojenských cvičení, o úpravě náhrady za ztrátu na platu po skončení neschopnosti výkonu služby nebo při invaliditě vzniklé služebním úrazem nebo nemocí z povolání vojáků z povolání a o úpravě náhrady nákladů na výživu pozůstalých (nařízení o úpravě náhrady poskytované vojákům a pozůstalým)
+- [[252-2026|252/2026 Sb.]] Rozhodnutí prezidenta republiky o vyhlášení opakovaného hlasování ve volbách do Senátu Parlamentu České republiky
+- [[253-2026|253/2026 Sb.]] Vyhláška, kterou se mění vyhláška č. 362/2020 Sb., kterou se mění vyhláška č. 345/1999 Sb., kterou se vydává řád výkonu trestu odnětí svobody, ve znění pozdějších předpisů, ve znění vyhlášky č. 380/2023 Sb., a vyhláška č. 363/2020 Sb., kterou se mění vyhláška č. 109/1994 Sb., kterou se vydává řád výkonu vazby, ve znění pozdějších předpisů, ve znění vyhlášky č. 380/2023 Sb.
+- [[254-2026|254/2026 Sb.]] Vyhláška, kterou se mění některé vyhlášky o formulářových podáních při správě daní pro rok 2027
+- [[255-2026|255/2026 Sb.]] Vyhláška o úřednické zkoušce
+- [[256-2026|256/2026 Sb.]] Vyhláška o některých formulářových podáních v oblasti působnosti orgánů Celní správy České republiky
+- [[257-2026|257/2026 Sb.]] Sdělení Ústavního soudu o přijetí stanoviska pléna sp. zn. Pl. ÚS-st. 63/26 ke snižování náhrady nemajetkové újmy úmyslně způsobené škůdcem zásahem do duševní a tělesné integrity poškozeného trestným činem
+- [[258-2026|258/2026 Sb.]] Nařízení vlády o úpravě náhrady za ztrátu na výdělku po skončení pracovní neschopnosti vzniklé pracovním úrazem nebo nemocí z povolání a o úpravě náhrady nákladů na výživu pozůstalých podle pracovněprávních předpisů (nařízení o úpravě náhrady)
+- [[259-2026|259/2026 Sb.]] Sdělení Českého statistického úřadu o aktualizaci Číselníku zemí (CZEM)
+- [[260-2026|260/2026 Sb.]] Sdělení Českého statistického úřadu o aktualizaci číselníku Seznam zboží, které není určeno pro zjednodušené vykazování do systému Intrastat (ZJEDVYK)
+- [[261-2026|261/2026 Sb.]] Sdělení Českého statistického úřadu o aktualizaci Klasifikace produkce (CZ-CPA)
+- [[262-2026|262/2026 Sb.]] Sdělení Ministerstva práce a sociálních věcí, kterým se vyhlašuje částka průměrné hrubé měsíční mzdy v národním hospodářství podle zákona o dávce státní sociální pomoci pro rok 2027
+- [[263-2026|263/2026 Sb.]] Sdělení Ministerstva zahraničních věcí o sjednání Protokolu o spolupráci mezi Ministerstvem průmyslu a obchodu České republiky a Ministerstvem hospodářství a obchodu Moldavské republiky
+
+</details>
+
 ## 2026-12-07
 
 14 nových, 91 změněných.

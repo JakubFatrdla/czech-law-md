@@ -7310,9 +7310,9 @@
   "zmena": "2024-05-22T20:00:25.100"
  },
  "109/1994 Sb.": {
-  "dokument_id": "393099",
+  "dokument_id": "9654",
   "nazev": "Vyhláška Ministerstva spravedlnosti, kterou se vydává řád výkonu vazby",
-  "pristi_zneni_od": "2027-01-01",
+  "pristi_zneni_od": "2030-01-01",
   "soubor": "zakony/1994/109-1994.md",
   "ucinnost_od": "2025-01-01",
   "zmena": "2024-12-19T17:41:10.087"
@@ -19081,12 +19081,12 @@
   "zmena": "2024-05-28T15:35:25.049"
  },
  "127/2005 Sb.": {
-  "dokument_id": "2081271",
+  "dokument_id": "2082677",
   "nazev": "Zákon o elektronických komunikacích a o změně některých souvisejících zákonů (zákon o elektronických komunikacích)",
   "pristi_zneni_od": "",
   "soubor": "zakony/2005/127-2005.md",
-  "ucinnost_od": "2026-11-01",
-  "zmena": "2026-11-09T08:41:00.382"
+  "ucinnost_od": "2026-12-03",
+  "zmena": "2026-12-08T21:17:11.658"
  },
  "127/2005 Sb. m. s.": {
   "dokument_id": "221209",
@@ -43477,6 +43477,14 @@
   "ucinnost_od": "2026-10-01",
   "zmena": "2026-09-29T08:59:05.992"
  },
+ "173/1921 Sb.": {
+  "dokument_id": "2082905",
+  "nazev": "Nařízení vlády republiky Československé, podle kterého se přerušují spory o splnění peněžitých závazků ve starých korunách v poměru k republice Rakouské.",
+  "pristi_zneni_od": "",
+  "soubor": "zakony/1921/173-1921.md",
+  "ucinnost_od": "1921-05-02",
+  "zmena": "2026-12-11T14:39:46.323"
+ },
  "173/1926 Sb.": {
   "dokument_id": "411",
   "nazev": "Vládní vyhláška, kterou se uvádí v prozatímní platnost dodatkový protokol k obchodní smlouvě mezi Československou republikou a Hospodářskou Unií belgo-lucemburskou z 28. prosince 1925, podepsaný v Praze dne 30. srpna 1926.",
@@ -44993,6 +45001,14 @@
   "soubor": "zakony/2026/176-2026.md",
   "ucinnost_od": "2026-09-29",
   "zmena": "2026-09-29T10:55:40.883"
+ },
+ "177/1921 Sb.": {
+  "dokument_id": "2082907",
+  "nazev": "Nařízení vlády republiky Československé, jímž se uvádějí v platnost obchodní úmluva a dopravní úmluva mezi Československem a Francií.",
+  "pristi_zneni_od": "",
+  "soubor": "zakony/1921/177-1921.md",
+  "ucinnost_od": "0000-00-00",
+  "zmena": "2026-12-11T15:13:48.815"
  },
  "177/1929 Sb.": {
   "dokument_id": "563",
@@ -52911,11 +52927,12 @@
   "zmena": "2025-09-29T20:46:40.409"
  },
  "194/2017 Sb.": {
-  "dokument_id": "147557",
+  "dokument_id": "2082635",
   "nazev": "Zákon o opatřeních ke snížení nákladů na zavádění vysokorychlostních sítí elektronických komunikací a o změně některých souvisejících zákonů",
+  "pristi_zneni_od": "",
   "soubor": "zakony/2017/194-2017.md",
-  "ucinnost_od": "2026-01-01",
-  "zmena": "2024-05-23T07:14:17.110"
+  "ucinnost_od": "2026-12-03",
+  "zmena": "2026-12-08T19:35:54.663"
  },
  "194/2018 Sb.": {
   "dokument_id": "149363",
@@ -56313,12 +56330,12 @@
   "zmena": "2024-05-22T10:02:08.733"
  },
  "200/1994 Sb.": {
-  "dokument_id": "2082147",
+  "dokument_id": "2082661",
   "nazev": "Zákon o zeměměřictví a o změně a doplnění některých zákonů souvisejících s jeho zavedením",
   "pristi_zneni_od": "2027-01-01",
   "soubor": "zakony/1994/200-1994.md",
-  "ucinnost_od": "2026-11-01",
-  "zmena": "2026-11-30T14:42:25.779"
+  "ucinnost_od": "2026-12-03",
+  "zmena": "2026-12-08T21:15:02.704"
  },
  "200/1995 Sb.": {
   "dokument_id": "32153",
@@ -57193,11 +57210,12 @@
   "zmena": "2024-05-23T08:08:03.367"
  },
  "202/2023 Sb.": {
-  "dokument_id": "2057717",
+  "dokument_id": "2082651",
   "nazev": "Zákon, kterým se mění zákon č. 127/2005 Sb., o elektronických komunikacích a o změně některých souvisejících zákonů (zákon o elektronických komunikacích), ve znění pozdějších předpisů, zákon č. 231/2001 Sb., o provozování rozhlasového a televizního vysílání a o změně dalších zákonů, ve znění pozdějších předpisů, a další související zákony",
+  "pristi_zneni_od": "",
   "soubor": "zakony/2023/202-2023.md",
-  "ucinnost_od": "2026-01-01",
-  "zmena": "2025-10-20T17:06:43.481"
+  "ucinnost_od": "2026-12-03",
+  "zmena": "2026-12-08T19:36:47.710"
  },
  "202/2024 Sb.": {
   "dokument_id": "390629",
@@ -62814,12 +62832,12 @@
   "zmena": "2025-07-10T14:50:44.907"
  },
  "217/2026 Sb.": {
-  "dokument_id": "2081577",
+  "dokument_id": "2082629",
   "nazev": "Zákon, kterým se mění zákon č. 257/2016 Sb., o spotřebitelském úvěru, ve znění pozdějších předpisů, a další související zákony",
-  "pristi_zneni_od": "",
+  "pristi_zneni_od": "2027-02-01",
   "soubor": "zakony/2026/217-2026.md",
-  "ucinnost_od": "0000-00-00",
-  "zmena": "2026-11-18T10:38:49.132"
+  "ucinnost_od": "2026-11-18",
+  "zmena": "2026-12-08T17:56:23.489"
  },
  "218/1935 Sb.": {
   "dokument_id": "971",
@@ -63119,12 +63137,12 @@
   "zmena": "2025-12-30T16:49:44.205"
  },
  "218/2026 Sb.": {
-  "dokument_id": "2081579",
+  "dokument_id": "2082657",
   "nazev": "Zákon o opatřeních ke snížení nákladů na zavádění sítí elektronických komunikací s velmi vysokou kapacitou",
   "pristi_zneni_od": "",
   "soubor": "zakony/2026/218-2026.md",
-  "ucinnost_od": "0000-00-00",
-  "zmena": "2026-11-18T10:48:05.504"
+  "ucinnost_od": "2026-12-03",
+  "zmena": "2026-12-08T19:36:55.440"
  },
  "219/1946 Sb.": {
   "dokument_id": "61101",
@@ -63415,12 +63433,12 @@
   "zmena": "2025-07-15T09:57:37.867"
  },
  "219/2026 Sb.": {
-  "dokument_id": "2081581",
+  "dokument_id": "2082687",
   "nazev": "Zákon, kterým se mění některé zákony v souvislosti s přijetím zákona o opatřeních ke snížení nákladů na zavádění sítí elektronických komunikací s velmi vysokou kapacitou",
   "pristi_zneni_od": "",
   "soubor": "zakony/2026/219-2026.md",
-  "ucinnost_od": "0000-00-00",
-  "zmena": "2026-11-18T10:58:52.583"
+  "ucinnost_od": "2026-12-03",
+  "zmena": "2026-12-08T21:17:43.574"
  },
  "22/1924 Sb.": {
   "dokument_id": "301",
@@ -66307,12 +66325,12 @@
   "zmena": "2025-07-17T22:11:08.444"
  },
  "226/2026 Sb.": {
-  "dokument_id": "2081831",
+  "dokument_id": "2082589",
   "nazev": "Vyhláška, kterou se mění vyhláška č. 130/2024 Sb., o stanovení obecních stavebních úřadů, ve znění pozdějších předpisů",
-  "pristi_zneni_od": "",
+  "pristi_zneni_od": "2027-01-01",
   "soubor": "zakony/2026/226-2026.md",
-  "ucinnost_od": "0000-00-00",
-  "zmena": "2026-11-24T14:37:05.764"
+  "ucinnost_od": "2026-11-24",
+  "zmena": "2026-12-08T16:57:19.392"
  },
  "227/1921 Sb.": {
   "dokument_id": "137",
@@ -71033,12 +71051,12 @@
   "zmena": "2025-08-15T19:33:58.955"
  },
  "239/2026 Sb.": {
-  "dokument_id": "9348",
+  "dokument_id": "2082563",
   "nazev": "Vyhláška, kterou se mění vyhláška č. 414/2024 Sb., o rovnocennosti vzdělání úředníků územních samosprávných celků, ve znění vyhlášky č. 480/2025 Sb.  ",
   "pristi_zneni_od": "2027-01-01",
   "soubor": "zakony/2026/239-2026.md",
   "ucinnost_od": "2026-12-02",
-  "zmena": "2026-12-02T09:05:34.306"
+  "zmena": "2026-12-07T14:43:24.767"
  },
  "24/1933 Sb.": {
   "dokument_id": "827",
@@ -74170,12 +74188,12 @@
   "zmena": "2025-07-22T09:03:00.656"
  },
  "247/2026 Sb.": {
-  "dokument_id": "9492",
+  "dokument_id": "2082557",
   "nazev": "Vyhláška, kterou se mění vyhláška č. 107/2005 Sb., o školním stravování, ve znění pozdějších předpisů ",
   "pristi_zneni_od": "2027-09-01",
   "soubor": "zakony/2026/247-2026.md",
   "ucinnost_od": "2026-12-04",
-  "zmena": "2026-12-04T08:50:11.971"
+  "zmena": "2026-12-07T14:07:48.081"
  },
  "248/1946 Sb.": {
   "dokument_id": "61001",
@@ -74739,6 +74757,14 @@
   "soubor": "zakony/2025/249-2025.md",
   "ucinnost_od": "2025-08-01",
   "zmena": "2026-11-30T15:00:47.956"
+ },
+ "249/2026 Sb.": {
+  "dokument_id": "9534",
+  "nazev": "Vyhláška, kterou se mění vyhláška č. 514/2025 Sb., o stanovení vzoru služebního průkazu, vzoru průkazu zaměstnance a způsobu prokázání příslušnosti služebním průkazem k Hasičskému záchrannému sboru České republiky a o změně vyhlášky č. 407/2015 Sb. (vyhláška o průkazech hasičského záchranného sboru)",
+  "pristi_zneni_od": "",
+  "soubor": "zakony/2026/249-2026.md",
+  "ucinnost_od": "2026-12-08",
+  "zmena": "2026-12-07T08:06:23.561"
  },
  "25/1928 Sb.": {
   "dokument_id": "60311",
@@ -75792,6 +75818,14 @@
   "ucinnost_od": "2026-01-01",
   "zmena": "2025-08-13T07:56:58.033"
  },
+ "250/2026 Sb.": {
+  "dokument_id": "9520",
+  "nazev": "Nařízení vlády o úpravě náhrady za ztrátu na služebním příjmu po skončení neschopnosti ke službě vzniklé služebním úrazem nebo nemocí z povolání a o úpravě náhrady nákladů na výživu pozůstalých",
+  "pristi_zneni_od": "2027-01-01",
+  "soubor": "zakony/2026/250-2026.md",
+  "ucinnost_od": "2026-12-07",
+  "zmena": "2026-12-07T07:59:13.264"
+ },
  "251/1920 Sb.": {
   "dokument_id": "60163",
   "nazev": "Zákon, kterým opravují se chyby v zákoně ze dne 12. února 1920, čís. 118 Sb. z. a n., o hospodaření na zabraném majetku pozemkovém.",
@@ -76082,6 +76116,14 @@
   "ucinnost_od": "2026-01-01",
   "zmena": "2025-08-18T07:58:56.708"
  },
+ "251/2026 Sb.": {
+  "dokument_id": "9548",
+  "nazev": "Nařízení vlády o úpravě náhrady za ztrátu na výdělku po skončení pracovní neschopnosti nebo při invaliditě vzniklé služebním úrazem nebo nemocí z povolání vojáků při výkonu vojenské základní nebo náhradní služby a výkonu vojenských cvičení, o úpravě náhrady za ztrátu na platu po skončení neschopnosti výkonu služby nebo při invaliditě vzniklé služebním úrazem nebo nemocí z povolání vojáků z povolání a o úpravě náhrady nákladů na výživu pozůstalých (nařízení o úpravě náhrady poskytované vojákům a pozůstalým)",
+  "pristi_zneni_od": "2027-01-01",
+  "soubor": "zakony/2026/251-2026.md",
+  "ucinnost_od": "2026-12-07",
+  "zmena": "2026-12-07T08:20:19.427"
+ },
  "252/1946 Sb.": {
   "dokument_id": "61013",
   "nazev": "Zákon o jednorázové výpomoci a o přídavcích k zaopatřovacím požitkům bývalých zaměstnanců na velkém majetku pozemkovém a jejich rodinných příslušníků",
@@ -76355,6 +76397,14 @@
   "soubor": "zakony/2025/252-2025.md",
   "ucinnost_od": "2025-08-01",
   "zmena": "2025-08-13T09:30:51.878"
+ },
+ "252/2026 Sb.": {
+  "dokument_id": "9560",
+  "nazev": "Rozhodnutí prezidenta republiky o vyhlášení opakovaného hlasování ve volbách do Senátu Parlamentu České republiky",
+  "pristi_zneni_od": "",
+  "soubor": "zakony/2026/252-2026.md",
+  "ucinnost_od": "0000-00-00",
+  "zmena": "2026-12-07T08:40:49.241"
  },
  "253/1935 Sb.": {
   "dokument_id": "977",
@@ -76638,6 +76688,14 @@
   "ucinnost_od": "2025-08-13",
   "zmena": "2025-08-13T10:22:52.937"
  },
+ "253/2026 Sb.": {
+  "dokument_id": "9630",
+  "nazev": "Vyhláška, kterou se mění vyhláška č. 362/2020 Sb., kterou se mění vyhláška č. 345/1999 Sb., kterou se vydává řád výkonu trestu odnětí svobody, ve znění pozdějších předpisů, ve znění vyhlášky č. 380/2023 Sb., a vyhláška č. 363/2020 Sb., kterou se mění vyhláška č. 109/1994 Sb., kterou se vydává řád výkonu vazby, ve znění pozdějších předpisů, ve znění vyhlášky č. 380/2023 Sb. ",
+  "pristi_zneni_od": "",
+  "soubor": "zakony/2026/253-2026.md",
+  "ucinnost_od": "2026-12-09",
+  "zmena": "2026-12-08T07:55:04.083"
+ },
  "254/1946 Sb.": {
   "dokument_id": "61019",
   "nazev": "Vyhláška o lhůtě k podávání žádostí o vrácení československého státního občanství manžely československých státních občanek",
@@ -76912,6 +76970,14 @@
   "soubor": "zakony/2025/254-2025.md",
   "ucinnost_od": "2025-09-01",
   "zmena": "2025-08-13T11:13:08.135"
+ },
+ "254/2026 Sb.": {
+  "dokument_id": "2082803",
+  "nazev": "Vyhláška, kterou se mění některé vyhlášky o formulářových podáních při správě daní pro rok 2027",
+  "pristi_zneni_od": "2027-01-01",
+  "soubor": "zakony/2026/254-2026.md",
+  "ucinnost_od": "2026-12-08",
+  "zmena": "2026-12-10T15:40:17.325"
  },
  "255/1921 Sb.": {
   "dokument_id": "60225",
@@ -77207,6 +77273,14 @@
   "ucinnost_od": "2025-08-20",
   "zmena": "2025-08-13T15:42:41.583"
  },
+ "255/2026 Sb.": {
+  "dokument_id": "9706",
+  "nazev": "Vyhláška o úřednické zkoušce ",
+  "pristi_zneni_od": "",
+  "soubor": "zakony/2026/255-2026.md",
+  "ucinnost_od": "2026-12-14",
+  "zmena": "2026-12-09T02:11:11.870"
+ },
  "256/1946 Sb.": {
   "dokument_id": "60981",
   "nazev": "Zákon o dočasných omezeních v živnostenském a jiném výdělečném podnikání",
@@ -77484,6 +77558,14 @@
   "ucinnost_od": "0000-00-00",
   "zmena": "2025-08-13T16:32:04.671"
  },
+ "256/2026 Sb.": {
+  "dokument_id": "2082697",
+  "nazev": "Vyhláška o některých formulářových podáních v oblasti působnosti orgánů Celní správy České republiky",
+  "pristi_zneni_od": "2027-01-01",
+  "soubor": "zakony/2026/256-2026.md",
+  "ucinnost_od": "2026-12-09",
+  "zmena": "2026-12-09T10:59:32.206"
+ },
  "257/1946 Sb.": {
   "dokument_id": "60983",
   "nazev": "Vyhláška o obvodech rozhodčích soudů pro úpravu pracovních poměrů dotčených důsledky národní revoluce",
@@ -77758,6 +77840,14 @@
   "ucinnost_od": "0000-00-00",
   "zmena": "2026-07-05T18:57:54.706"
  },
+ "257/2026 Sb.": {
+  "dokument_id": "9748",
+  "nazev": "Sdělení Ústavního soudu o přijetí stanoviska pléna sp. zn. Pl. ÚS-st. 63/26 ke snižování náhrady nemajetkové újmy úmyslně způsobené škůdcem zásahem do duševní a tělesné integrity poškozeného trestným činem",
+  "pristi_zneni_od": "",
+  "soubor": "zakony/2026/257-2026.md",
+  "ucinnost_od": "0000-00-00",
+  "zmena": "2026-12-10T08:17:01.213"
+ },
  "258/1948 Sb.": {
   "dokument_id": "3011",
   "nazev": "Vyhláška o Dodatkovém protokolu k londýnské Dohodě o německých patentech ze dne 27. července 1946, sjednaném v Londýně dne 17. července 1947",
@@ -78025,6 +78115,14 @@
   "ucinnost_od": "2026-07-10",
   "zmena": "2025-08-13T21:12:31.716"
  },
+ "258/2026 Sb.": {
+  "dokument_id": "2082911",
+  "nazev": "Nařízení vlády o úpravě náhrady za ztrátu na výdělku po skončení pracovní neschopnosti vzniklé pracovním úrazem nebo nemocí z povolání a o úpravě náhrady nákladů na výživu pozůstalých podle pracovněprávních předpisů (nařízení o úpravě náhrady)",
+  "pristi_zneni_od": "2027-01-01",
+  "soubor": "zakony/2026/258-2026.md",
+  "ucinnost_od": "2026-12-10",
+  "zmena": "2026-12-11T17:22:12.912"
+ },
  "259/1948 Sb.": {
   "dokument_id": "3013",
   "nazev": "Vyhláška o Dohodě o kulturní spolupráci mezi republikou Československou a republikou Polskou",
@@ -78290,6 +78388,14 @@
   "soubor": "zakony/2025/259-2025.md",
   "ucinnost_od": "2025-09-29",
   "zmena": "2025-08-14T08:21:04.229"
+ },
+ "259/2026 Sb.": {
+  "dokument_id": "9762",
+  "nazev": "Sdělení Českého statistického úřadu o aktualizaci Číselníku zemí (CZEM)",
+  "pristi_zneni_od": "",
+  "soubor": "zakony/2026/259-2026.md",
+  "ucinnost_od": "0000-00-00",
+  "zmena": "2026-12-10T08:24:25.215"
  },
  "26/1925 Sb.": {
   "dokument_id": "60287",
@@ -79314,6 +79420,14 @@
   "ucinnost_od": "2025-07-30",
   "zmena": "2025-07-29T09:22:20.555"
  },
+ "260/2026 Sb.": {
+  "dokument_id": "9764",
+  "nazev": "Sdělení Českého statistického úřadu o aktualizaci číselníku Seznam zboží, které není určeno pro zjednodušené vykazování do systému Intrastat (ZJEDVYK)",
+  "pristi_zneni_od": "",
+  "soubor": "zakony/2026/260-2026.md",
+  "ucinnost_od": "0000-00-00",
+  "zmena": "2026-12-10T08:27:20.228"
+ },
  "261/1948 Sb.": {
   "dokument_id": "3017",
   "nazev": "Vyhláška o Úmluvě mezi republikou Československou a republikou Polskou o sociálním pojištění",
@@ -79581,6 +79695,14 @@
   "soubor": "zakony/2025/261-2025.md",
   "ucinnost_od": "2025-08-13",
   "zmena": "2025-07-29T13:02:00.282"
+ },
+ "261/2026 Sb.": {
+  "dokument_id": "9768",
+  "nazev": "Sdělení Českého statistického úřadu o aktualizaci Klasifikace produkce (CZ-CPA)",
+  "pristi_zneni_od": "",
+  "soubor": "zakony/2026/261-2026.md",
+  "ucinnost_od": "0000-00-00",
+  "zmena": "2026-12-10T08:58:50.855"
  },
  "262/1925 Sb.": {
   "dokument_id": "371",
@@ -79857,6 +79979,14 @@
   "ucinnost_od": "2025-08-13",
   "zmena": "2025-07-29T13:04:40.255"
  },
+ "262/2026 Sb.": {
+  "dokument_id": "9766",
+  "nazev": "Sdělení Ministerstva práce a sociálních věcí, kterým se vyhlašuje částka průměrné hrubé měsíční mzdy v národním hospodářství podle zákona o dávce státní sociální pomoci pro rok 2027",
+  "pristi_zneni_od": "",
+  "soubor": "zakony/2026/262-2026.md",
+  "ucinnost_od": "0000-00-00",
+  "zmena": "2026-12-10T08:43:50.687"
+ },
  "263/1948 Sb.": {
   "dokument_id": "62521",
   "nazev": "Nariadenie, ktorým sa prenáša časť pôsobnosti Jednotného sväzu slovenských roľníkov na okresné národné výbory a krajské národné výbory",
@@ -80124,6 +80254,14 @@
   "soubor": "zakony/2025/263-2025.md",
   "ucinnost_od": "2025-08-01",
   "zmena": "2025-07-31T11:02:00.315"
+ },
+ "263/2026 Sb.": {
+  "dokument_id": "9790",
+  "nazev": "Sdělení Ministerstva zahraničních věcí o sjednání Protokolu o spolupráci mezi Ministerstvem průmyslu a obchodu České republiky a Ministerstvem hospodářství a obchodu Moldavské republiky",
+  "pristi_zneni_od": "",
+  "soubor": "zakony/2026/263-2026.md",
+  "ucinnost_od": "0000-00-00",
+  "zmena": "2026-12-11T10:18:21.312"
  },
  "264/1948 Sb.": {
   "dokument_id": "3023",
@@ -84551,12 +84689,12 @@
   "zmena": "2024-05-22T10:07:36.373"
  },
  "277/2009 Sb.": {
-  "dokument_id": "2056025",
+  "dokument_id": "2082603",
   "nazev": "Zákon o pojišťovnictví",
-  "pristi_zneni_od": "2028-01-10",
+  "pristi_zneni_od": "2027-02-01",
   "soubor": "zakony/2009/277-2009.md",
   "ucinnost_od": "2025-07-01",
-  "zmena": "2025-09-29T16:33:14.787"
+  "zmena": "2026-12-08T17:55:28.361"
  },
  "277/2010 Sb.": {
   "dokument_id": "134717",
@@ -87242,11 +87380,12 @@
   "zmena": "2025-09-01T11:22:59.930"
  },
  "284/2021 Sb.": {
-  "dokument_id": "2062681",
+  "dokument_id": "2082643",
   "nazev": "Zákon, kterým se mění některé zákony v souvislosti s přijetím stavebního zákona",
+  "pristi_zneni_od": "",
   "soubor": "zakony/2021/284-2021.md",
-  "ucinnost_od": "2024-01-01",
-  "zmena": "2025-12-30T16:45:02.088"
+  "ucinnost_od": "2026-12-03",
+  "zmena": "2026-12-08T19:36:11.184"
  },
  "284/2022 Sb.": {
   "dokument_id": "155483",
@@ -107344,9 +107483,9 @@
   "zmena": "2024-05-22T10:03:12.651"
  },
  "345/1999 Sb.": {
-  "dokument_id": "393105",
+  "dokument_id": "9656",
   "nazev": "Vyhláška Ministerstva spravedlnosti, kterou se vydává řád výkonu trestu odnětí svobody",
-  "pristi_zneni_od": "2027-01-01",
+  "pristi_zneni_od": "2030-01-01",
   "soubor": "zakony/1999/345-1999.md",
   "ucinnost_od": "2025-01-01",
   "zmena": "2024-12-19T17:41:12.492"
@@ -112565,12 +112704,12 @@
   "zmena": "2024-05-23T07:37:18.807"
  },
  "362/2020 Sb.": {
-  "dokument_id": "152027",
+  "dokument_id": "9632",
   "nazev": "Vyhláška, kterou se mění vyhláška č. 345/1999 Sb., kterou se vydává řád výkonu trestu odnětí svobody, ve znění pozdějších předpisů",
-  "pristi_zneni_od": "2027-01-01",
+  "pristi_zneni_od": "2030-01-01",
   "soubor": "zakony/2020/362-2020.md",
-  "ucinnost_od": "2023-12-23",
-  "zmena": "2024-05-23T07:44:23.169"
+  "ucinnost_od": "2026-12-09",
+  "zmena": "2026-12-08T07:55:04.083"
  },
  "362/2021 Sb.": {
   "dokument_id": "1157027",
@@ -112770,12 +112909,12 @@
   "zmena": "2024-05-23T07:37:20.136"
  },
  "363/2020 Sb.": {
-  "dokument_id": "152035",
+  "dokument_id": "9636",
   "nazev": "Vyhláška, kterou se mění vyhláška č. 109/1994 Sb., kterou se vydává řád výkonu vazby, ve znění pozdějších předpisů",
-  "pristi_zneni_od": "2027-01-01",
+  "pristi_zneni_od": "2030-01-01",
   "soubor": "zakony/2020/363-2020.md",
-  "ucinnost_od": "2023-12-23",
-  "zmena": "2024-05-23T07:44:24.872"
+  "ucinnost_od": "2026-12-09",
+  "zmena": "2026-12-08T07:55:04.083"
  },
  "363/2021 Sb.": {
   "dokument_id": "391095",
@@ -115311,12 +115450,12 @@
   "zmena": "2024-05-23T05:20:42.603"
  },
  "372/2011 Sb.": {
-  "dokument_id": "2071221",
+  "dokument_id": "2082887",
   "nazev": "Zákon o zdravotních službách a podmínkách jejich poskytování (zákon o zdravotních službách)",
   "pristi_zneni_od": "2027-01-01",
   "soubor": "zakony/2011/372-2011.md",
-  "ucinnost_od": "2026-07-01",
-  "zmena": "2026-06-11T18:08:52.525"
+  "ucinnost_od": "2026-01-01",
+  "zmena": "2026-12-11T09:43:02.210"
  },
  "372/2012 Sb.": {
   "dokument_id": "138905",
@@ -115755,11 +115894,12 @@
   "zmena": "2024-05-23T07:44:35.918"
  },
  "374/2021 Sb.": {
-  "dokument_id": "153957",
+  "dokument_id": "2082647",
   "nazev": "Zákon, kterým se mění zákon č. 127/2005 Sb., o elektronických komunikacích a o změně některých souvisejících zákonů (zákon o elektronických komunikacích), ve znění pozdějších předpisů, a některé další zákony",
+  "pristi_zneni_od": "",
   "soubor": "zakony/2021/374-2021.md",
-  "ucinnost_od": "2022-07-01",
-  "zmena": "2024-05-23T07:58:57.949"
+  "ucinnost_od": "2026-12-03",
+  "zmena": "2026-12-08T19:36:37.262"
  },
  "374/2022 Sb.": {
   "dokument_id": "155831",
@@ -118759,8 +118899,9 @@
   "zmena": "2025-01-02T13:42:10.669"
  },
  "386/2025 Sb.": {
-  "dokument_id": "2071147",
+  "dokument_id": "9686",
   "nazev": "Vyhláška o formulářových podáních pro daně z příjmů",
+  "pristi_zneni_od": "2027-01-01",
   "soubor": "zakony/2025/386-2025.md",
   "ucinnost_od": "2026-04-01",
   "zmena": "2026-05-28T11:15:08.648"
@@ -118955,11 +119096,12 @@
   "zmena": "2025-07-24T13:33:14.653"
  },
  "387/2025 Sb.": {
-  "dokument_id": "2071157",
+  "dokument_id": "2082725",
   "nazev": "Vyhláška o formulářových podáních pro daň z přidané hodnoty",
+  "pristi_zneni_od": "2027-01-01",
   "soubor": "zakony/2025/387-2025.md",
   "ucinnost_od": "2026-01-01",
-  "zmena": "2026-05-28T14:54:51.505"
+  "zmena": "2026-12-09T16:41:49.503"
  },
  "388/1990 Sb.": {
   "dokument_id": "85235",
@@ -124060,11 +124202,12 @@
   "zmena": "2024-05-23T07:18:50.058"
  },
  "403/2020 Sb.": {
-  "dokument_id": "2062621",
+  "dokument_id": "2082639",
   "nazev": "Zákon, kterým se mění zákon č. 416/2009 Sb., o urychlení výstavby dopravní, vodní a energetické infrastruktury a infrastruktury elektronických komunikací, ve znění pozdějších předpisů, a další související zákony",
+  "pristi_zneni_od": "",
   "soubor": "zakony/2020/403-2020.md",
-  "ucinnost_od": "2024-01-01",
-  "zmena": "2025-12-30T16:33:57.227"
+  "ucinnost_od": "2026-12-03",
+  "zmena": "2026-12-08T19:36:03.330"
  },
  "403/2021 Sb.": {
   "dokument_id": "154057",
@@ -129203,11 +129346,12 @@
   "zmena": "2024-05-23T08:12:20.512"
  },
  "424/2023 Sb.": {
-  "dokument_id": "1880713",
+  "dokument_id": "2082681",
   "nazev": "Zákon o požadavcích na přístupnost některých výrobků a služeb",
+  "pristi_zneni_od": "2027-02-01",
   "soubor": "zakony/2023/424-2023.md",
-  "ucinnost_od": "2025-07-01",
-  "zmena": "2025-07-24T13:32:52.200"
+  "ucinnost_od": "2026-12-03",
+  "zmena": "2026-12-08T21:17:37.263"
  },
  "424/2024 Sb.": {
   "dokument_id": "750412",
@@ -135957,11 +136101,12 @@
   "zmena": "2025-01-28T08:50:16.946"
  },
  "451/2025 Sb.": {
-  "dokument_id": "2061527",
+  "dokument_id": "2082693",
   "nazev": "Vyhláška o některých formulářových podáních v oblasti působnosti orgánů Celní správy České republiky",
+  "pristi_zneni_od": "",
   "soubor": "zakony/2025/451-2025.md",
   "ucinnost_od": "2026-01-01",
-  "zmena": "2025-12-01T08:33:55.318"
+  "zmena": "2026-12-09T09:41:36.677"
  },
  "452/1990 Sb.": {
   "dokument_id": "26875",
@@ -136111,11 +136256,12 @@
   "zmena": "2024-05-23T08:24:02.255"
  },
  "452/2024 Sb.": {
-  "dokument_id": "917354",
+  "dokument_id": "2082691",
   "nazev": "Vyhláška o úřednické zkoušce",
+  "pristi_zneni_od": "",
   "soubor": "zakony/2024/452-2024.md",
   "ucinnost_od": "2025-01-01",
-  "zmena": "2025-01-28T09:26:09.369"
+  "zmena": "2026-12-09T09:31:18.638"
  },
  "452/2025 Sb.": {
   "dokument_id": "2061275",
@@ -148707,11 +148853,12 @@
   "zmena": "2024-05-23T08:01:22.995"
  },
  "514/2025 Sb.": {
-  "dokument_id": "2506",
+  "dokument_id": "2082575",
   "nazev": "Vyhláška o stanovení vzoru služebního průkazu, vzoru průkazu zaměstnance a způsobu prokázání příslušnosti služebním průkazem k Hasičskému záchrannému sboru České republiky a o změně vyhlášky č. 407/2015 Sb. (vyhláška o průkazech hasičského záchranného sboru)",
+  "pristi_zneni_od": "",
   "soubor": "zakony/2025/514-2025.md",
-  "ucinnost_od": "2026-01-01",
-  "zmena": "2025-12-09T10:23:20.907"
+  "ucinnost_od": "2026-12-08",
+  "zmena": "2026-12-08T11:16:39.248"
  },
  "515/1990 Sb.": {
   "dokument_id": "27005",
@@ -160995,6 +161142,14 @@
   "ucinnost_od": "2021-03-01",
   "zmena": "2024-05-23T07:48:07.818"
  },
+ "601/1920 Sb.": {
+  "dokument_id": "2082897",
+  "nazev": "Nařízení vlády republiky Československé ku provedení ústavního zákona ze dne 9. dubna 1920, č. 236 Sb. z. a n., o nabývání a pozbývání státního občanství.",
+  "pristi_zneni_od": "",
+  "soubor": "zakony/1920/601-1920.md",
+  "ucinnost_od": "1920-11-09",
+  "zmena": "2026-12-11T13:45:00.967"
+ },
  "601/1990 Sb.": {
   "dokument_id": "27203",
   "nazev": "Oznámenie Ministerstva hospodárstva Slovenskej republiky o vydaní výnosu, ktorým sa dopĺňa úprava Federálneho ministerstva elektrotechnického priemyslu, ktorou sa vydáva rezortný zoznam zamestnaní zaradených na účely dôchodkového zabezpečenia do I. a II. pracovnej kategórie",
@@ -163931,12 +164086,12 @@
   "zmena": "2026-09-18T14:14:35.927"
  },
  "634/2004 Sb.": {
-  "dokument_id": "2082251",
+  "dokument_id": "2082667",
   "nazev": "Zákon o správních poplatcích",
   "pristi_zneni_od": "2027-01-01",
   "soubor": "zakony/2004/634-2004.md",
-  "ucinnost_od": "2026-09-01",
-  "zmena": "2026-11-30T14:50:30.829"
+  "ucinnost_od": "2026-12-03",
+  "zmena": "2026-12-08T21:15:12.011"
  },
  "635/1992 Sb.": {
   "dokument_id": "30087",
@@ -180343,11 +180498,12 @@
   "zmena": "2024-05-23T08:16:22.791"
  },
  "84/2024 Sb.": {
-  "dokument_id": "2074917",
+  "dokument_id": "2082627",
   "nazev": "Zákon o trhu s nevýkonnými úvěry",
+  "pristi_zneni_od": "2027-02-01",
   "soubor": "zakony/2024/84-2024.md",
   "ucinnost_od": "2026-09-01",
-  "zmena": "2026-08-07T09:00:55.414"
+  "zmena": "2026-12-08T17:56:15.845"
  },
  "84/2025 Sb.": {
   "dokument_id": "1101607",
@@ -228014,11 +228170,12 @@
   "zmena": "2024-05-22T10:05:26.478"
  },
  "n7/2004 Sb.": {
-  "dokument_id": "41299",
-  "nazev": "Sdělení Ministerstva vnitra o opravě tiskové chyby v úplném znění zákona č. 133/2000 Sb. vyhlášeném pod č. 302/2004 Sb.",
+  "dokument_id": "2082577",
+  "nazev": "Sdělení Ministerstva vnitra o opravě tiskové chyby v úplném znění zákona č. 133/2000 Sb., o evidenci obyvatel a rodných číslech a o změně některých zákonů (zákon o evidenci obyvatel), jak vyplývá z pozdějších změn, vyhlášeném pod č. 302/2004 Sb.",
+  "pristi_zneni_od": "",
   "soubor": "zakony/2004/n7-2004.md",
   "ucinnost_od": "0000-00-00",
-  "zmena": "2024-05-22T10:05:54.135"
+  "zmena": "2026-12-08T12:10:46.666"
  },
  "n7/2005 Sb.": {
   "dokument_id": "42469",
@@ -228028,11 +228185,12 @@
   "zmena": "2024-05-22T10:06:23.714"
  },
  "n7/2006 Sb.": {
-  "dokument_id": "43945",
-  "nazev": "Sdělení Ministerstva vnitra o opravě tiskové chyby ve vyhlášce č. 485/2006 Sb.",
+  "dokument_id": "2082719",
+  "nazev": "Sdělení Ministerstva vnitra o opravě tiskové chyby ve vyhlášce č. 485/2006 Sb., kterou se mění vyhláška Českého báňského úřadu č. 35/1998 Sb., o požadavcích k zajištění bezpečnosti a ochrany zdraví při práci a bezpečnosti provozu důlní dráhy hnědouhelného lomu",
+  "pristi_zneni_od": "",
   "soubor": "zakony/2006/n7-2006.md",
   "ucinnost_od": "0000-00-00",
-  "zmena": "2024-05-22T10:06:58.793"
+  "zmena": "2026-12-09T14:55:46.710"
  },
  "n7/2008 Sb.": {
   "dokument_id": "45721",
